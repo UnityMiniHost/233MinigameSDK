@@ -1,0 +1,20 @@
+{
+  "name": "cn.tuanjie.ersansan",
+  "displayName": "Ersansan Mini Host Tool",
+  "description":  "233小游戏宿主插件使得开发者可以上传自己构建好的游戏",
+  "author": { 
+    "name": "You San Di Technology (Shanghai) Co., LTd." 
+  },
+  "version": "1.0.0",
+  "unity": "2019.4",
+  "category": "minigame",
+  "keywords": [
+    "233",
+    "Tuanjie",
+    "WeixinMiniGame",
+    "Unity"
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}
