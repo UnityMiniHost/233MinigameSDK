@@ -9,7 +9,7 @@ using Wangsu.WcsLib.Core;
 using Wangsu.WcsLib.HTTP;
 using Wangsu.WcsLib.Utility;
 
-namespace ersansan.UosCdn
+namespace m233.UosCdn
 {
     public class WangsuUtils
     {

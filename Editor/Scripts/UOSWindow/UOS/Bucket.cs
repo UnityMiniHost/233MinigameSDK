@@ -6,7 +6,7 @@ using System.Net;
 using UnityEditor;
 using UnityEngine;
 
-namespace ersansan.UosCdn
+namespace m233.UosCdn
 {
     [Serializable]
     internal class Bucket

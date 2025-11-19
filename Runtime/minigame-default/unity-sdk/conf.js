@@ -1,1 +1,1 @@
-export const MODULE_NAMES = ['ESSSDKManagerHandler'];
+export const MODULE_NAMES = ['M233SDKManagerHandler'];

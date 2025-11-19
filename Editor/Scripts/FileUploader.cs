@@ -8,7 +8,7 @@ using Unity.CloudEditor.Template.Manager.Editor.InternalBridge;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public class FileUploader
     {

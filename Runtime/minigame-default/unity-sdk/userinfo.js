@@ -3,7 +3,7 @@ import { getListObject, uid } from './utils';
 const userInfoButtonList = {};
 const getObject = getListObject(userInfoButtonList, 'userInfoButton');
 export default {
-        ESSCreateUserInfoButton(x, y, width, height, lang, withCredentials) {
+        M233CreateUserInfoButton(x, y, width, height, lang, withCredentials) {
         const id = uid();
         const button = tj.createUserInfoButton({
             type: 'text',
@@ -28,14 +28,14 @@ export default {
         userInfoButtonList[id] = button;
         return id;
     },
-    ESSUserInfoButtonShow(id) {
+    M233UserInfoButtonShow(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.show();
     },
-    ESSUserInfoButtonDestroy(id) {
+    M233UserInfoButtonDestroy(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -45,21 +45,21 @@ export default {
             delete userInfoButtonList[id];
         }
     },
-    ESSUserInfoButtonHide(id) {
+    M233UserInfoButtonHide(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.hide();
     },
-    ESSUserInfoButtonOffTap(id) {
+    M233UserInfoButtonOffTap(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.offTap();
     },
-    ESSUserInfoButtonOnTap(id) {
+    M233UserInfoButtonOnTap(id) {
         const obj = getObject(id);
         if (!obj) {
             return;

@@ -2,10 +2,10 @@
 
 using System;
 using System.Text;
-using ersansan.UosCdn;
+using m233.UosCdn;
 using UnityEditor;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal static class UOSConfig
     {

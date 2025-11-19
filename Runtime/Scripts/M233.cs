@@ -1,19 +1,19 @@
 ﻿#if UNITY_WEBGL || WEIXINMINIGAME || UNITY_EDITOR
 using System;
 
-namespace ersansan
+namespace m233
 {
     /// <summary>
     /// 小游戏宿主SDK对外暴露的API
     /// </summary>
-    public partial class ESS: ESSBase
+    public partial class M233: M233Base
     {
         /// <summary>
         /// 批量添加卡券。只有通过认证的小程序或文化互动类目的小游戏才能使用。
         /// </summary>
         public static void AddCard(AddCardOption option)
         {
-            ESSSDKManagerHandler.Instance.AddCard(option);
+            M233SDKManagerHandler.Instance.AddCard(option);
         }
 
         /// <summary>
@@ -21,7 +21,7 @@ namespace ersansan
         /// </summary>
         public static void AuthPrivateMessage(AuthPrivateMessageOption option)
         {
-            ESSSDKManagerHandler.Instance.AuthPrivateMessage(option);
+            M233SDKManagerHandler.Instance.AuthPrivateMessage(option);
         }
 
         /// <summary>
@@ -32,7 +32,7 @@ namespace ersansan
         /// </summary>
         public static void Authorize(AuthorizeOption option)
         {
-            ESSSDKManagerHandler.Instance.Authorize(option);
+            M233SDKManagerHandler.Instance.Authorize(option);
         }
 
         /// <summary>
@@ -40,7 +40,7 @@ namespace ersansan
         /// </summary>
         public static void CheckIsAddedToMyMiniProgram(CheckIsAddedToMyMiniProgramOption option)
         {
-            ESSSDKManagerHandler.Instance.CheckIsAddedToMyMiniProgram(option);
+            M233SDKManagerHandler.Instance.CheckIsAddedToMyMiniProgram(option);
         }
 
         /// <summary>
@@ -49,7 +49,7 @@ namespace ersansan
         /// </summary>
         public static void CheckSession(CheckSessionOption option)
         {
-            ESSSDKManagerHandler.Instance.CheckSession(option);
+            M233SDKManagerHandler.Instance.CheckSession(option);
         }
 
         /// <summary>
@@ -57,7 +57,7 @@ namespace ersansan
         /// </summary>
         public static void ChooseImage(ChooseImageOption option)
         {
-            ESSSDKManagerHandler.Instance.ChooseImage(option);
+            M233SDKManagerHandler.Instance.ChooseImage(option);
         }
 
         /// <summary>
@@ -65,7 +65,7 @@ namespace ersansan
         /// </summary>
         public static void ChooseMedia(ChooseMediaOption option)
         {
-            ESSSDKManagerHandler.Instance.ChooseMedia(option);
+            M233SDKManagerHandler.Instance.ChooseMedia(option);
         }
 
         /// <summary>
@@ -73,7 +73,7 @@ namespace ersansan
         /// </summary>
         public static void ChooseMessageFile(ChooseMessageFileOption option)
         {
-            ESSSDKManagerHandler.Instance.ChooseMessageFile(option);
+            M233SDKManagerHandler.Instance.ChooseMessageFile(option);
         }
 
         /// <summary>
@@ -81,7 +81,7 @@ namespace ersansan
         /// </summary>
         public static void CloseBLEConnection(CloseBLEConnectionOption option)
         {
-            ESSSDKManagerHandler.Instance.CloseBLEConnection(option);
+            M233SDKManagerHandler.Instance.CloseBLEConnection(option);
         }
 
         /// <summary>
@@ -89,7 +89,7 @@ namespace ersansan
         /// </summary>
         public static void CloseBluetoothAdapter(CloseBluetoothAdapterOption option)
         {
-            ESSSDKManagerHandler.Instance.CloseBluetoothAdapter(option);
+            M233SDKManagerHandler.Instance.CloseBluetoothAdapter(option);
         }
 
         /// <summary>
@@ -97,7 +97,7 @@ namespace ersansan
         /// </summary>
         public static void CompressImage(CompressImageOption option)
         {
-            ESSSDKManagerHandler.Instance.CompressImage(option);
+            M233SDKManagerHandler.Instance.CompressImage(option);
         }
 
         /// <summary>
@@ -110,7 +110,7 @@ namespace ersansan
         /// </summary>
         public static void CreateBLEConnection(CreateBLEConnectionOption option)
         {
-            ESSSDKManagerHandler.Instance.CreateBLEConnection(option);
+            M233SDKManagerHandler.Instance.CreateBLEConnection(option);
         }
 
         /// <summary>
@@ -118,7 +118,7 @@ namespace ersansan
         /// </summary>
         public static void CreateBLEPeripheralServer(CreateBLEPeripheralServerOption option)
         {
-            ESSSDKManagerHandler.Instance.CreateBLEPeripheralServer(option);
+            M233SDKManagerHandler.Instance.CreateBLEPeripheralServer(option);
         }
 
         /// <summary>
@@ -126,7 +126,7 @@ namespace ersansan
         /// </summary>
         public static void ExitMiniProgram(ExitMiniProgramOption option)
         {
-            ESSSDKManagerHandler.Instance.ExitMiniProgram(option);
+            M233SDKManagerHandler.Instance.ExitMiniProgram(option);
         }
 
         /// <summary>
@@ -134,7 +134,7 @@ namespace ersansan
         /// </summary>
         public static void ExitVoIPChat(ExitVoIPChatOption option)
         {
-            ESSSDKManagerHandler.Instance.ExitVoIPChat(option);
+            M233SDKManagerHandler.Instance.ExitVoIPChat(option);
         }
 
         /// <summary>
@@ -142,7 +142,7 @@ namespace ersansan
         /// </summary>
         public static void FaceDetect(FaceDetectOption option)
         {
-            ESSSDKManagerHandler.Instance.FaceDetect(option);
+            M233SDKManagerHandler.Instance.FaceDetect(option);
         }
 
         /// <summary>
@@ -150,7 +150,7 @@ namespace ersansan
         /// </summary>
         public static void GetAvailableAudioSources(GetAvailableAudioSourcesOption option)
         {
-            ESSSDKManagerHandler.Instance.GetAvailableAudioSources(option);
+            M233SDKManagerHandler.Instance.GetAvailableAudioSources(option);
         }
 
         /// <summary>
@@ -158,7 +158,7 @@ namespace ersansan
         /// </summary>
         public static void GetBLEDeviceCharacteristics(GetBLEDeviceCharacteristicsOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBLEDeviceCharacteristics(option);
+            M233SDKManagerHandler.Instance.GetBLEDeviceCharacteristics(option);
         }
 
         /// <summary>
@@ -166,7 +166,7 @@ namespace ersansan
         /// </summary>
         public static void GetBLEDeviceRSSI(GetBLEDeviceRSSIOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBLEDeviceRSSI(option);
+            M233SDKManagerHandler.Instance.GetBLEDeviceRSSI(option);
         }
 
         /// <summary>
@@ -174,7 +174,7 @@ namespace ersansan
         /// </summary>
         public static void GetBLEDeviceServices(GetBLEDeviceServicesOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBLEDeviceServices(option);
+            M233SDKManagerHandler.Instance.GetBLEDeviceServices(option);
         }
 
         /// <summary>
@@ -185,7 +185,7 @@ namespace ersansan
         /// </summary>
         public static void GetBLEMTU(GetBLEMTUOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBLEMTU(option);
+            M233SDKManagerHandler.Instance.GetBLEMTU(option);
         }
 
         /// <summary>
@@ -194,7 +194,7 @@ namespace ersansan
         /// </summary>
         public static void GetBackgroundFetchData(GetBackgroundFetchDataOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBackgroundFetchData(option);
+            M233SDKManagerHandler.Instance.GetBackgroundFetchData(option);
         }
 
         /// <summary>
@@ -202,7 +202,7 @@ namespace ersansan
         /// </summary>
         public static void GetBackgroundFetchToken(GetBackgroundFetchTokenOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBackgroundFetchToken(option);
+            M233SDKManagerHandler.Instance.GetBackgroundFetchToken(option);
         }
 
         /// <summary>
@@ -210,7 +210,7 @@ namespace ersansan
         /// </summary>
         public static void GetBatteryInfo(GetBatteryInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBatteryInfo(option);
+            M233SDKManagerHandler.Instance.GetBatteryInfo(option);
         }
 
         /// <summary>
@@ -218,7 +218,7 @@ namespace ersansan
         /// </summary>
         public static void GetBeacons(GetBeaconsOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBeacons(option);
+            M233SDKManagerHandler.Instance.GetBeacons(option);
         }
 
         /// <summary>
@@ -226,7 +226,7 @@ namespace ersansan
         /// </summary>
         public static void GetBluetoothAdapterState(GetBluetoothAdapterStateOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBluetoothAdapterState(option);
+            M233SDKManagerHandler.Instance.GetBluetoothAdapterState(option);
         }
 
         /// <summary>
@@ -236,7 +236,7 @@ namespace ersansan
         /// </summary>
         public static void GetBluetoothDevices(GetBluetoothDevicesOption option)
         {
-            ESSSDKManagerHandler.Instance.GetBluetoothDevices(option);
+            M233SDKManagerHandler.Instance.GetBluetoothDevices(option);
         }
 
         /// <summary>
@@ -244,7 +244,7 @@ namespace ersansan
         /// </summary>
         public static void GetChannelsLiveInfo(GetChannelsLiveInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetChannelsLiveInfo(option);
+            M233SDKManagerHandler.Instance.GetChannelsLiveInfo(option);
         }
 
         /// <summary>
@@ -252,7 +252,7 @@ namespace ersansan
         /// </summary>
         public static void GetChannelsLiveNoticeInfo(GetChannelsLiveNoticeInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetChannelsLiveNoticeInfo(option);
+            M233SDKManagerHandler.Instance.GetChannelsLiveNoticeInfo(option);
         }
 
         /// <summary>
@@ -260,7 +260,7 @@ namespace ersansan
         /// </summary>
         public static void GetClipboardData(GetClipboardDataOption option)
         {
-            ESSSDKManagerHandler.Instance.GetClipboardData(option);
+            M233SDKManagerHandler.Instance.GetClipboardData(option);
         }
 
         /// <summary>
@@ -268,7 +268,7 @@ namespace ersansan
         /// </summary>
         public static void GetConnectedBluetoothDevices(GetConnectedBluetoothDevicesOption option)
         {
-            ESSSDKManagerHandler.Instance.GetConnectedBluetoothDevices(option);
+            M233SDKManagerHandler.Instance.GetConnectedBluetoothDevices(option);
         }
 
         /// <summary>
@@ -278,7 +278,7 @@ namespace ersansan
         /// </summary>
         public static void GetExtConfig(GetExtConfigOption option)
         {
-            ESSSDKManagerHandler.Instance.GetExtConfig(option);
+            M233SDKManagerHandler.Instance.GetExtConfig(option);
         }
 
         /// <summary>
@@ -286,7 +286,7 @@ namespace ersansan
         /// </summary>
         public static void GetFuzzyLocation(GetFuzzyLocationOption option)
         {
-            ESSSDKManagerHandler.Instance.GetFuzzyLocation(option);
+            M233SDKManagerHandler.Instance.GetFuzzyLocation(option);
         }
 
         /// <summary>
@@ -315,7 +315,7 @@ namespace ersansan
         /// </summary>
         public static void GetGameClubData(GetGameClubDataOption option)
         {
-            ESSSDKManagerHandler.Instance.GetGameClubData(option);
+            M233SDKManagerHandler.Instance.GetGameClubData(option);
         }
 
         /// <summary>
@@ -323,7 +323,7 @@ namespace ersansan
         /// </summary>
         public static void GetGroupEnterInfo(GetGroupEnterInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetGroupEnterInfo(option);
+            M233SDKManagerHandler.Instance.GetGroupEnterInfo(option);
         }
 
         /// <summary>
@@ -331,7 +331,7 @@ namespace ersansan
         /// </summary>
         public static void GetInferenceEnvInfo(GetInferenceEnvInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetInferenceEnvInfo(option);
+            M233SDKManagerHandler.Instance.GetInferenceEnvInfo(option);
         }
 
         /// <summary>
@@ -339,7 +339,7 @@ namespace ersansan
         /// </summary>
         public static void GetLocalIPAddress(GetLocalIPAddressOption option)
         {
-            ESSSDKManagerHandler.Instance.GetLocalIPAddress(option);
+            M233SDKManagerHandler.Instance.GetLocalIPAddress(option);
         }
 
         /// <summary>
@@ -347,7 +347,7 @@ namespace ersansan
         /// </summary>
         public static void GetNetworkType(GetNetworkTypeOption option)
         {
-            ESSSDKManagerHandler.Instance.GetNetworkType(option);
+            M233SDKManagerHandler.Instance.GetNetworkType(option);
         }
 
         /// <summary>
@@ -360,7 +360,7 @@ namespace ersansan
         /// </summary>
         public static void GetPrivacySetting(GetPrivacySettingOption option)
         {
-            ESSSDKManagerHandler.Instance.GetPrivacySetting(option);
+            M233SDKManagerHandler.Instance.GetPrivacySetting(option);
         }
 
         /// <summary>
@@ -370,7 +370,7 @@ namespace ersansan
         /// </summary>
         public static void GetScreenBrightness(GetScreenBrightnessOption option)
         {
-            ESSSDKManagerHandler.Instance.GetScreenBrightness(option);
+            M233SDKManagerHandler.Instance.GetScreenBrightness(option);
         }
 
         /// <summary>
@@ -378,7 +378,7 @@ namespace ersansan
         /// </summary>
         public static void GetScreenRecordingState(GetScreenRecordingStateOption option)
         {
-            ESSSDKManagerHandler.Instance.GetScreenRecordingState(option);
+            M233SDKManagerHandler.Instance.GetScreenRecordingState(option);
         }
 
         /// <summary>
@@ -386,7 +386,7 @@ namespace ersansan
         /// </summary>
         public static void GetSetting(GetSettingOption option)
         {
-            ESSSDKManagerHandler.Instance.GetSetting(option);
+            M233SDKManagerHandler.Instance.GetSetting(option);
         }
 
         /// <summary>
@@ -394,7 +394,7 @@ namespace ersansan
         /// </summary>
         public static void GetShareInfo(GetShareInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetShareInfo(option);
+            M233SDKManagerHandler.Instance.GetShareInfo(option);
         }
 
         /// <summary>
@@ -402,7 +402,7 @@ namespace ersansan
         /// </summary>
         public static void GetStorageInfo(GetStorageInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetStorageInfo(option);
+            M233SDKManagerHandler.Instance.GetStorageInfo(option);
         }
 
         /// <summary>
@@ -410,7 +410,7 @@ namespace ersansan
         /// </summary>
         public static void GetSystemInfo(GetSystemInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetSystemInfo(option);
+            M233SDKManagerHandler.Instance.GetSystemInfo(option);
         }
 
         /// <summary>
@@ -418,14 +418,14 @@ namespace ersansan
         /// </summary>
         public static void GetSystemInfoAsync(GetSystemInfoAsyncOption option)
         {
-            ESSSDKManagerHandler.Instance.GetSystemInfoAsync(option);
+            M233SDKManagerHandler.Instance.GetSystemInfoAsync(option);
         }
 
         /// <summary>
         /// 获取用户信息。
         public static void GetUserInfo(GetUserInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetUserInfo(option);
+            M233SDKManagerHandler.Instance.GetUserInfo(option);
         }
 
         /// <summary>
@@ -433,7 +433,7 @@ namespace ersansan
         /// </summary>
         public static void GetUserInteractiveStorage(GetUserInteractiveStorageOption option)
         {
-            ESSSDKManagerHandler.Instance.GetUserInteractiveStorage(option);
+            M233SDKManagerHandler.Instance.GetUserInteractiveStorage(option);
         }
 
         /// <summary>
@@ -446,7 +446,7 @@ namespace ersansan
         /// </summary>
         public static void GetWeRunData(GetWeRunDataOption option)
         {
-            ESSSDKManagerHandler.Instance.GetWeRunData(option);
+            M233SDKManagerHandler.Instance.GetWeRunData(option);
         }
 
         /// <summary>
@@ -454,7 +454,7 @@ namespace ersansan
         /// </summary>
         public static void HideKeyboard(HideKeyboardOption option)
         {
-            ESSSDKManagerHandler.Instance.HideKeyboard(option);
+            M233SDKManagerHandler.Instance.HideKeyboard(option);
         }
 
         /// <summary>
@@ -462,7 +462,7 @@ namespace ersansan
         /// </summary>
         public static void HideLoading(HideLoadingOption option)
         {
-            ESSSDKManagerHandler.Instance.HideLoading(option);
+            M233SDKManagerHandler.Instance.HideLoading(option);
         }
 
         /// <summary>
@@ -474,7 +474,7 @@ namespace ersansan
         /// </summary>
         public static void HideShareMenu(HideShareMenuOption option)
         {
-            ESSSDKManagerHandler.Instance.HideShareMenu(option);
+            M233SDKManagerHandler.Instance.HideShareMenu(option);
         }
 
         /// <summary>
@@ -482,7 +482,7 @@ namespace ersansan
         /// </summary>
         public static void HideToast(HideToastOption option)
         {
-            ESSSDKManagerHandler.Instance.HideToast(option);
+            M233SDKManagerHandler.Instance.HideToast(option);
         }
 
         /// <summary>
@@ -490,7 +490,7 @@ namespace ersansan
         /// </summary>
         public static void InitFaceDetect(InitFaceDetectOption option)
         {
-            ESSSDKManagerHandler.Instance.InitFaceDetect(option);
+            M233SDKManagerHandler.Instance.InitFaceDetect(option);
         }
 
         /// <summary>
@@ -498,7 +498,7 @@ namespace ersansan
         /// </summary>
         public static void IsBluetoothDevicePaired(IsBluetoothDevicePairedOption option)
         {
-            ESSSDKManagerHandler.Instance.IsBluetoothDevicePaired(option);
+            M233SDKManagerHandler.Instance.IsBluetoothDevicePaired(option);
         }
 
         /// <summary>
@@ -506,7 +506,7 @@ namespace ersansan
         /// </summary>
         public static void JoinVoIPChat(JoinVoIPChatOption option)
         {
-            ESSSDKManagerHandler.Instance.JoinVoIPChat(option);
+            M233SDKManagerHandler.Instance.JoinVoIPChat(option);
         }
 
         /// <summary>
@@ -514,7 +514,7 @@ namespace ersansan
         /// </summary>
         public static void Login(LoginOption option)
         {
-            ESSSDKManagerHandler.Instance.Login(option);
+            M233SDKManagerHandler.Instance.Login(option);
         }
 
         /// <summary>
@@ -523,7 +523,7 @@ namespace ersansan
         /// </summary>
         public static void MakeBluetoothPair(MakeBluetoothPairOption option)
         {
-            ESSSDKManagerHandler.Instance.MakeBluetoothPair(option);
+            M233SDKManagerHandler.Instance.MakeBluetoothPair(option);
         }
 
         /// <summary>
@@ -531,7 +531,7 @@ namespace ersansan
         /// </summary>
         public static void NavigateToMiniProgram(NavigateToMiniProgramOption option)
         {
-            ESSSDKManagerHandler.Instance.NavigateToMiniProgram(option);
+            M233SDKManagerHandler.Instance.NavigateToMiniProgram(option);
         }
 
         /// <summary>
@@ -543,14 +543,14 @@ namespace ersansan
         /// </summary>
         public static void NotifyBLECharacteristicValueChange(NotifyBLECharacteristicValueChangeOption option)
         {
-            ESSSDKManagerHandler.Instance.NotifyBLECharacteristicValueChange(option);
+            M233SDKManagerHandler.Instance.NotifyBLECharacteristicValueChange(option);
         }
 
         /// <summary>
         /// 跳转系统小游戏宿主授权管理页
         public static void OpenAppAuthorizeSetting(OpenAppAuthorizeSettingOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenAppAuthorizeSetting(option);
+            M233SDKManagerHandler.Instance.OpenAppAuthorizeSetting(option);
         }
 
         /// <summary>
@@ -569,7 +569,7 @@ namespace ersansan
         /// </summary>
         public static void OpenBluetoothAdapter(OpenBluetoothAdapterOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenBluetoothAdapter(option);
+            M233SDKManagerHandler.Instance.OpenBluetoothAdapter(option);
         }
 
         /// <summary>
@@ -577,7 +577,7 @@ namespace ersansan
         /// </summary>
         public static void OpenCard(OpenCardOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenCard(option);
+            M233SDKManagerHandler.Instance.OpenCard(option);
         }
 
         /// <summary>
@@ -585,7 +585,7 @@ namespace ersansan
         /// </summary>
         public static void OpenChannelsActivity(OpenChannelsActivityOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenChannelsActivity(option);
+            M233SDKManagerHandler.Instance.OpenChannelsActivity(option);
         }
 
         /// <summary>
@@ -593,7 +593,7 @@ namespace ersansan
         /// </summary>
         public static void OpenChannelsEvent(OpenChannelsEventOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenChannelsEvent(option);
+            M233SDKManagerHandler.Instance.OpenChannelsEvent(option);
         }
 
         /// <summary>
@@ -601,7 +601,7 @@ namespace ersansan
         /// </summary>
         public static void OpenChannelsLive(OpenChannelsLiveOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenChannelsLive(option);
+            M233SDKManagerHandler.Instance.OpenChannelsLive(option);
         }
 
         /// <summary>
@@ -609,7 +609,7 @@ namespace ersansan
         /// </summary>
         public static void OpenChannelsUserProfile(OpenChannelsUserProfileOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenChannelsUserProfile(option);
+            M233SDKManagerHandler.Instance.OpenChannelsUserProfile(option);
         }
 
         /// <summary>
@@ -617,7 +617,7 @@ namespace ersansan
         /// </summary>
         public static void OpenCustomerServiceChat(OpenCustomerServiceChatOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenCustomerServiceChat(option);
+            M233SDKManagerHandler.Instance.OpenCustomerServiceChat(option);
         }
 
         /// <summary>
@@ -627,7 +627,7 @@ namespace ersansan
         /// </summary>
         public static void OpenCustomerServiceConversation(OpenCustomerServiceConversationOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenCustomerServiceConversation(option);
+            M233SDKManagerHandler.Instance.OpenCustomerServiceConversation(option);
         }
 
         /// <summary>
@@ -639,7 +639,7 @@ namespace ersansan
         /// </summary>
         public static void OpenPrivacyContract(OpenPrivacyContractOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenPrivacyContract(option);
+            M233SDKManagerHandler.Instance.OpenPrivacyContract(option);
         }
 
         /// <summary>
@@ -649,7 +649,7 @@ namespace ersansan
         /// </summary>
         public static void OpenSetting(OpenSettingOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenSetting(option);
+            M233SDKManagerHandler.Instance.OpenSetting(option);
         }
 
         /// <summary>
@@ -657,7 +657,7 @@ namespace ersansan
         /// </summary>
         public static void OpenSystemBluetoothSetting(OpenSystemBluetoothSettingOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenSystemBluetoothSetting(option);
+            M233SDKManagerHandler.Instance.OpenSystemBluetoothSetting(option);
         }
 
         /// <summary>
@@ -665,7 +665,7 @@ namespace ersansan
         /// </summary>
         public static void PreviewImage(PreviewImageOption option)
         {
-            ESSSDKManagerHandler.Instance.PreviewImage(option);
+            M233SDKManagerHandler.Instance.PreviewImage(option);
         }
 
         /// <summary>
@@ -673,7 +673,7 @@ namespace ersansan
         /// </summary>
         public static void PreviewMedia(PreviewMediaOption option)
         {
-            ESSSDKManagerHandler.Instance.PreviewMedia(option);
+            M233SDKManagerHandler.Instance.PreviewMedia(option);
         }
 
         /// <summary>
@@ -684,7 +684,7 @@ namespace ersansan
         /// </summary>
         public static void ReadBLECharacteristicValue(ReadBLECharacteristicValueOption option)
         {
-            ESSSDKManagerHandler.Instance.ReadBLECharacteristicValue(option);
+            M233SDKManagerHandler.Instance.ReadBLECharacteristicValue(option);
         }
 
         /// <summary>
@@ -692,7 +692,7 @@ namespace ersansan
         /// </summary>
         public static void RemoveStorage(RemoveStorageOption option)
         {
-            ESSSDKManagerHandler.Instance.RemoveStorage(option);
+            M233SDKManagerHandler.Instance.RemoveStorage(option);
         }
 
         /// <summary>
@@ -700,7 +700,7 @@ namespace ersansan
         /// </summary>
         public static void RemoveUserCloudStorage(RemoveUserCloudStorageOption option)
         {
-            ESSSDKManagerHandler.Instance.RemoveUserCloudStorage(option);
+            M233SDKManagerHandler.Instance.RemoveUserCloudStorage(option);
         }
 
         /// <summary>
@@ -708,7 +708,7 @@ namespace ersansan
         /// </summary>
         public static void ReportScene(ReportSceneOption option)
         {
-            ESSSDKManagerHandler.Instance.ReportScene(option);
+            M233SDKManagerHandler.Instance.ReportScene(option);
         }
 
         /// <summary>
@@ -716,7 +716,7 @@ namespace ersansan
         /// </summary>
         public static void RequestMidasFriendPayment(RequestMidasFriendPaymentOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestMidasFriendPayment(option);
+            M233SDKManagerHandler.Instance.RequestMidasFriendPayment(option);
         }
 
         /// <summary>
@@ -724,7 +724,7 @@ namespace ersansan
         /// </summary>
         public static void RequestPayment(RequestPaymentOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestPayment(option);
+            M233SDKManagerHandler.Instance.RequestPayment(option);
         }
 
         /// <summary>
@@ -766,7 +766,7 @@ namespace ersansan
         /// </summary>
         public static void RequestMidasPayment(RequestMidasPaymentOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestMidasPayment(option);
+            M233SDKManagerHandler.Instance.RequestMidasPayment(option);
         }
 
         /// <summary>
@@ -793,7 +793,7 @@ namespace ersansan
         /// </summary>
         public static void RequestSubscribeMessage(RequestSubscribeMessageOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestSubscribeMessage(option);
+            M233SDKManagerHandler.Instance.RequestSubscribeMessage(option);
         }
 
         /// <summary>
@@ -814,7 +814,7 @@ namespace ersansan
         /// </summary>
         public static void RequestSubscribeSystemMessage(RequestSubscribeSystemMessageOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestSubscribeSystemMessage(option);
+            M233SDKManagerHandler.Instance.RequestSubscribeSystemMessage(option);
         }
 
         /// <summary>
@@ -831,7 +831,7 @@ namespace ersansan
         /// </summary>
         public static void RequirePrivacyAuthorize(RequirePrivacyAuthorizeOption option)
         {
-            ESSSDKManagerHandler.Instance.RequirePrivacyAuthorize(option);
+            M233SDKManagerHandler.Instance.RequirePrivacyAuthorize(option);
         }
 
         /// <summary>
@@ -839,7 +839,7 @@ namespace ersansan
         /// </summary>
         public static void RestartMiniProgram(RestartMiniProgramOption option)
         {
-            ESSSDKManagerHandler.Instance.RestartMiniProgram(option);
+            M233SDKManagerHandler.Instance.RestartMiniProgram(option);
         }
 
         /// <summary>
@@ -847,7 +847,7 @@ namespace ersansan
         /// </summary>
         public static void SaveFileToDisk(SaveFileToDiskOption option)
         {
-            ESSSDKManagerHandler.Instance.SaveFileToDisk(option);
+            M233SDKManagerHandler.Instance.SaveFileToDisk(option);
         }
 
         /// <summary>
@@ -855,7 +855,7 @@ namespace ersansan
         /// </summary>
         public static void SaveImageToPhotosAlbum(SaveImageToPhotosAlbumOption option)
         {
-            ESSSDKManagerHandler.Instance.SaveImageToPhotosAlbum(option);
+            M233SDKManagerHandler.Instance.SaveImageToPhotosAlbum(option);
         }
 
         /// <summary>
@@ -863,7 +863,7 @@ namespace ersansan
         /// </summary>
         public static void ScanCode(ScanCodeOption option)
         {
-            ESSSDKManagerHandler.Instance.ScanCode(option);
+            M233SDKManagerHandler.Instance.ScanCode(option);
         }
 
         /// <summary>
@@ -871,7 +871,7 @@ namespace ersansan
         /// </summary>
         public static void SetBLEMTU(SetBLEMTUOption option)
         {
-            ESSSDKManagerHandler.Instance.SetBLEMTU(option);
+            M233SDKManagerHandler.Instance.SetBLEMTU(option);
         }
 
         /// <summary>
@@ -879,7 +879,7 @@ namespace ersansan
         /// </summary>
         public static void SetBackgroundFetchToken(SetBackgroundFetchTokenOption option)
         {
-            ESSSDKManagerHandler.Instance.SetBackgroundFetchToken(option);
+            M233SDKManagerHandler.Instance.SetBackgroundFetchToken(option);
         }
 
         /// <summary>
@@ -887,7 +887,7 @@ namespace ersansan
         /// </summary>
         public static void SetClipboardData(SetClipboardDataOption option)
         {
-            ESSSDKManagerHandler.Instance.SetClipboardData(option);
+            M233SDKManagerHandler.Instance.SetClipboardData(option);
         }
 
         /// <summary>
@@ -895,7 +895,7 @@ namespace ersansan
         /// </summary>
         public static void SetDeviceOrientation(SetDeviceOrientationOption option)
         {
-            ESSSDKManagerHandler.Instance.SetDeviceOrientation(option);
+            M233SDKManagerHandler.Instance.SetDeviceOrientation(option);
         }
 
         /// <summary>
@@ -905,7 +905,7 @@ namespace ersansan
         /// </summary>
         public static void SetEnableDebug(SetEnableDebugOption option)
         {
-            ESSSDKManagerHandler.Instance.SetEnableDebug(option);
+            M233SDKManagerHandler.Instance.SetEnableDebug(option);
         }
 
         /// <summary>
@@ -918,7 +918,7 @@ namespace ersansan
         /// </summary>
         public static void SetInnerAudioOption(SetInnerAudioOption option)
         {
-            ESSSDKManagerHandler.Instance.SetInnerAudioOption(option);
+            M233SDKManagerHandler.Instance.SetInnerAudioOption(option);
         }
 
         /// <summary>
@@ -926,7 +926,7 @@ namespace ersansan
         /// </summary>
         public static void SetKeepScreenOn(SetKeepScreenOnOption option)
         {
-            ESSSDKManagerHandler.Instance.SetKeepScreenOn(option);
+            M233SDKManagerHandler.Instance.SetKeepScreenOn(option);
         }
 
         /// <summary>
@@ -934,7 +934,7 @@ namespace ersansan
         /// </summary>
         public static void SetMenuStyle(SetMenuStyleOption option)
         {
-            ESSSDKManagerHandler.Instance.SetMenuStyle(option);
+            M233SDKManagerHandler.Instance.SetMenuStyle(option);
         }
 
         /// <summary>
@@ -942,7 +942,7 @@ namespace ersansan
         /// </summary>
         public static void SetScreenBrightness(SetScreenBrightnessOption option)
         {
-            ESSSDKManagerHandler.Instance.SetScreenBrightness(option);
+            M233SDKManagerHandler.Instance.SetScreenBrightness(option);
         }
 
         /// <summary>
@@ -950,7 +950,7 @@ namespace ersansan
         /// </summary>
         public static void SetStatusBarStyle(SetStatusBarStyleOption option)
         {
-            ESSSDKManagerHandler.Instance.SetStatusBarStyle(option);
+            M233SDKManagerHandler.Instance.SetStatusBarStyle(option);
         }
 
         /// <summary>
@@ -962,7 +962,7 @@ namespace ersansan
         /// </summary>
         public static void SetUserCloudStorage(SetUserCloudStorageOption option)
         {
-            ESSSDKManagerHandler.Instance.SetUserCloudStorage(option);
+            M233SDKManagerHandler.Instance.SetUserCloudStorage(option);
         }
 
         /// <summary>
@@ -970,7 +970,7 @@ namespace ersansan
         /// </summary>
         public static void SetVisualEffectOnCapture(SetVisualEffectOnCaptureOption option)
         {
-            ESSSDKManagerHandler.Instance.SetVisualEffectOnCapture(option);
+            M233SDKManagerHandler.Instance.SetVisualEffectOnCapture(option);
         }
 
         /// <summary>
@@ -981,7 +981,7 @@ namespace ersansan
         /// </summary>
         public static void ShowActionSheet(ShowActionSheetOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowActionSheet(option);
+            M233SDKManagerHandler.Instance.ShowActionSheet(option);
         }
 
         /// <summary>
@@ -989,7 +989,7 @@ namespace ersansan
         /// </summary>
         public static void ShowKeyboard(ShowKeyboardOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowKeyboard(option);
+            M233SDKManagerHandler.Instance.ShowKeyboard(option);
         }
 
         /// <summary>
@@ -1000,7 +1000,7 @@ namespace ersansan
         /// </summary>
         public static void ShowLoading(ShowLoadingOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowLoading(option);
+            M233SDKManagerHandler.Instance.ShowLoading(option);
         }
 
         /// <summary>
@@ -1012,7 +1012,7 @@ namespace ersansan
         /// </summary>
         public static void ShowModal(ShowModalOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowModal(option);
+            M233SDKManagerHandler.Instance.ShowModal(option);
         }
 
         /// <summary>
@@ -1020,7 +1020,7 @@ namespace ersansan
         /// </summary>
         public static void ShowShareImageMenu(ShowShareImageMenuOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowShareImageMenu(option);
+            M233SDKManagerHandler.Instance.ShowShareImageMenu(option);
         }
 
         /// <summary>
@@ -1032,7 +1032,7 @@ namespace ersansan
         /// </summary>
         public static void ShowShareMenu(ShowShareMenuOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowShareMenu(option);
+            M233SDKManagerHandler.Instance.ShowShareMenu(option);
         }
 
         /// <summary>
@@ -1043,7 +1043,7 @@ namespace ersansan
         /// </summary>
         public static void ShowToast(ShowToastOption option)
         {
-            ESSSDKManagerHandler.Instance.ShowToast(option);
+            M233SDKManagerHandler.Instance.ShowToast(option);
         }
 
         /// <summary>
@@ -1053,7 +1053,7 @@ namespace ersansan
         /// </summary>
         public static void StartAccelerometer(StartAccelerometerOption option)
         {
-            ESSSDKManagerHandler.Instance.StartAccelerometer(option);
+            M233SDKManagerHandler.Instance.StartAccelerometer(option);
         }
 
         /// <summary>
@@ -1061,7 +1061,7 @@ namespace ersansan
         /// </summary>
         public static void StartBeaconDiscovery(StartBeaconDiscoveryOption option)
         {
-            ESSSDKManagerHandler.Instance.StartBeaconDiscovery(option);
+            M233SDKManagerHandler.Instance.StartBeaconDiscovery(option);
         }
 
         /// <summary>
@@ -1072,7 +1072,7 @@ namespace ersansan
         /// </summary>
         public static void StartBluetoothDevicesDiscovery(StartBluetoothDevicesDiscoveryOption option)
         {
-            ESSSDKManagerHandler.Instance.StartBluetoothDevicesDiscovery(option);
+            M233SDKManagerHandler.Instance.StartBluetoothDevicesDiscovery(option);
         }
 
         /// <summary>
@@ -1080,7 +1080,7 @@ namespace ersansan
         /// </summary>
         public static void StartCompass(StartCompassOption option)
         {
-            ESSSDKManagerHandler.Instance.StartCompass(option);
+            M233SDKManagerHandler.Instance.StartCompass(option);
         }
 
         /// <summary>
@@ -1088,7 +1088,7 @@ namespace ersansan
         /// </summary>
         public static void StartDeviceMotionListening(StartDeviceMotionListeningOption option)
         {
-            ESSSDKManagerHandler.Instance.StartDeviceMotionListening(option);
+            M233SDKManagerHandler.Instance.StartDeviceMotionListening(option);
         }
 
         /// <summary>
@@ -1096,7 +1096,7 @@ namespace ersansan
         /// </summary>
         public static void StopAccelerometer(StopAccelerometerOption option)
         {
-            ESSSDKManagerHandler.Instance.StopAccelerometer(option);
+            M233SDKManagerHandler.Instance.StopAccelerometer(option);
         }
 
         /// <summary>
@@ -1104,7 +1104,7 @@ namespace ersansan
         /// </summary>
         public static void StopBeaconDiscovery(StopBeaconDiscoveryOption option)
         {
-            ESSSDKManagerHandler.Instance.StopBeaconDiscovery(option);
+            M233SDKManagerHandler.Instance.StopBeaconDiscovery(option);
         }
 
         /// <summary>
@@ -1112,7 +1112,7 @@ namespace ersansan
         /// </summary>
         public static void StopBluetoothDevicesDiscovery(StopBluetoothDevicesDiscoveryOption option)
         {
-            ESSSDKManagerHandler.Instance.StopBluetoothDevicesDiscovery(option);
+            M233SDKManagerHandler.Instance.StopBluetoothDevicesDiscovery(option);
         }
 
         /// <summary>
@@ -1120,7 +1120,7 @@ namespace ersansan
         /// </summary>
         public static void StopCompass(StopCompassOption option)
         {
-            ESSSDKManagerHandler.Instance.StopCompass(option);
+            M233SDKManagerHandler.Instance.StopCompass(option);
         }
 
         /// <summary>
@@ -1128,7 +1128,7 @@ namespace ersansan
         /// </summary>
         public static void StopDeviceMotionListening(StopDeviceMotionListeningOption option)
         {
-            ESSSDKManagerHandler.Instance.StopDeviceMotionListening(option);
+            M233SDKManagerHandler.Instance.StopDeviceMotionListening(option);
         }
 
         /// <summary>
@@ -1136,7 +1136,7 @@ namespace ersansan
         /// </summary>
         public static void StopFaceDetect(StopFaceDetectOption option)
         {
-            ESSSDKManagerHandler.Instance.StopFaceDetect(option);
+            M233SDKManagerHandler.Instance.StopFaceDetect(option);
         }
 
         /// <summary>
@@ -1144,7 +1144,7 @@ namespace ersansan
         /// </summary>
         public static void UpdateKeyboard(UpdateKeyboardOption option)
         {
-            ESSSDKManagerHandler.Instance.UpdateKeyboard(option);
+            M233SDKManagerHandler.Instance.UpdateKeyboard(option);
         }
 
         /// <summary>
@@ -1155,7 +1155,7 @@ namespace ersansan
         /// </summary>
         public static void UpdateShareMenu(UpdateShareMenuOption option)
         {
-            ESSSDKManagerHandler.Instance.UpdateShareMenu(option);
+            M233SDKManagerHandler.Instance.UpdateShareMenu(option);
         }
 
         /// <summary>
@@ -1163,7 +1163,7 @@ namespace ersansan
         /// </summary>
         public static void UpdateVoIPChatMuteConfig(UpdateVoIPChatMuteConfigOption option)
         {
-            ESSSDKManagerHandler.Instance.UpdateVoIPChatMuteConfig(option);
+            M233SDKManagerHandler.Instance.UpdateVoIPChatMuteConfig(option);
         }
 
         ///// <summary>
@@ -1171,7 +1171,7 @@ namespace ersansan
         ///// </summary>
         //public static void UpdateMinihostApp(UpdateMinihostAppOption option)
         //{
-        //    ESSSDKManagerHandler.Instance.UpdateMinihostApp(option);
+        //    M233SDKManagerHandler.Instance.UpdateMinihostApp(option);
         //}
 
         /// <summary>
@@ -1179,7 +1179,7 @@ namespace ersansan
         /// </summary>
         public static void VibrateLong(VibrateLongOption option)
         {
-            ESSSDKManagerHandler.Instance.VibrateLong(option);
+            M233SDKManagerHandler.Instance.VibrateLong(option);
         }
 
         /// <summary>
@@ -1187,7 +1187,7 @@ namespace ersansan
         /// </summary>
         public static void VibrateShort(VibrateShortOption option)
         {
-            ESSSDKManagerHandler.Instance.VibrateShort(option);
+            M233SDKManagerHandler.Instance.VibrateShort(option);
         }
 
         /// <summary>
@@ -1200,16 +1200,16 @@ namespace ersansan
         /// </summary>
         public static void WriteBLECharacteristicValue(WriteBLECharacteristicValueOption option)
         {
-            ESSSDKManagerHandler.Instance.WriteBLECharacteristicValue(option);
+            M233SDKManagerHandler.Instance.WriteBLECharacteristicValue(option);
         }
 
         /// <summary>
         /// 小游戏内主动发起直播，开发者可在游戏内设置一键开播入口
-        /// startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTouchEnd事件中调用
+        /// startGameLive 接口需要用户产生点击行为后才能调用,要在M233.OnTouchEnd事件中调用
         /// </summary>
         public static void StartGameLive(StartGameLiveOption option)
         {
-            ESSSDKManagerHandler.Instance.StartGameLive(option);
+            M233SDKManagerHandler.Instance.StartGameLive(option);
         }
 
         /// <summary>
@@ -1217,7 +1217,7 @@ namespace ersansan
         /// </summary>
         public static void CheckGameLiveEnabled(CheckGameLiveEnabledOption option)
         {
-            ESSSDKManagerHandler.Instance.CheckGameLiveEnabled(option);
+            M233SDKManagerHandler.Instance.CheckGameLiveEnabled(option);
         }
 
         /// <summary>
@@ -1225,7 +1225,7 @@ namespace ersansan
         /// </summary>
         public static void GetUserCurrentGameliveInfo(GetUserCurrentGameliveInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetUserCurrentGameliveInfo(option);
+            M233SDKManagerHandler.Instance.GetUserCurrentGameliveInfo(option);
         }
 
         /// <summary>
@@ -1233,7 +1233,7 @@ namespace ersansan
         /// </summary>
         public static void GetUserRecentGameLiveInfo(GetUserRecentGameLiveInfoOption option)
         {
-            ESSSDKManagerHandler.Instance.GetUserRecentGameLiveInfo(option);
+            M233SDKManagerHandler.Instance.GetUserRecentGameLiveInfo(option);
         }
 
         /// <summary>
@@ -1258,16 +1258,16 @@ namespace ersansan
         /// </summary>
         public static void GetUserGameLiveDetails(GetUserGameLiveDetailsOption option)
         {
-            ESSSDKManagerHandler.Instance.GetUserGameLiveDetails(option);
+            M233SDKManagerHandler.Instance.GetUserGameLiveDetails(option);
         }
 
         /// <summary>
         /// 支持打开当前游戏的直播专区
-        /// 接口需要用户产生点击行为后才能调用,要在ESS.OnTouchEnd事件中调用
+        /// 接口需要用户产生点击行为后才能调用,要在M233.OnTouchEnd事件中调用
         /// </summary>
         public static void OpenChannelsLiveCollection(OpenChannelsLiveCollectionOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenChannelsLiveCollection(option);
+            M233SDKManagerHandler.Instance.OpenChannelsLiveCollection(option);
         }
 
         /// <summary>
@@ -1277,7 +1277,7 @@ namespace ersansan
         /// </summary>
         public static void OpenPage(OpenPageOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenPage(option);
+            M233SDKManagerHandler.Instance.OpenPage(option);
         }
 
         /// <summary>
@@ -1286,12 +1286,12 @@ namespace ersansan
         /// </summary>
         public static void RequestMidasPaymentGameItem(RequestMidasPaymentGameItemOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestMidasPaymentGameItem(option);
+            M233SDKManagerHandler.Instance.RequestMidasPaymentGameItem(option);
         }
 
         public static void RequestSubscribeLiveActivity(RequestSubscribeLiveActivityOption option)
         {
-            ESSSDKManagerHandler.Instance.RequestSubscribeLiveActivity(option);
+            M233SDKManagerHandler.Instance.RequestSubscribeLiveActivity(option);
         }
 
         /// <summary>
@@ -1300,7 +1300,7 @@ namespace ersansan
         /// </summary>
         public static void OpenBusinessView(OpenBusinessViewOption option)
         {
-            ESSSDKManagerHandler.Instance.OpenBusinessView(option);
+            M233SDKManagerHandler.Instance.OpenBusinessView(option);
         }
 
         /// <summary>
@@ -1308,7 +1308,7 @@ namespace ersansan
         /// </summary>
         public static void ExitPointerLock()
         {
-            ESSSDKManagerHandler.Instance.ExitPointerLock();
+            M233SDKManagerHandler.Instance.ExitPointerLock();
         }
 
         /// <summary>
@@ -1316,7 +1316,7 @@ namespace ersansan
         /// </summary>
         public static void OperateGameRecorderVideo(OperateGameRecorderVideoOption option)
         {
-            ESSSDKManagerHandler.Instance.OperateGameRecorderVideo(option);
+            M233SDKManagerHandler.Instance.OperateGameRecorderVideo(option);
         }
 
         /// <summary>
@@ -1325,7 +1325,7 @@ namespace ersansan
         /// </summary>
         public static void RemoveStorageSync(string key)
         {
-            ESSSDKManagerHandler.Instance.RemoveStorageSync(key);
+            M233SDKManagerHandler.Instance.RemoveStorageSync(key);
         }
 
         /// <summary>
@@ -1333,7 +1333,7 @@ namespace ersansan
         /// </summary>
         public static void ReportEvent<T>(string eventId, T data)
         {
-            ESSSDKManagerHandler.Instance.ReportEvent(eventId, data);
+            M233SDKManagerHandler.Instance.ReportEvent(eventId, data);
         }
 
         /// <summary>
@@ -1343,7 +1343,7 @@ namespace ersansan
         /// </summary>
         public static void ReportMonitor(string name, double value)
         {
-            ESSSDKManagerHandler.Instance.ReportMonitor(name, value);
+            M233SDKManagerHandler.Instance.ReportMonitor(name, value);
         }
 
         /// <summary>
@@ -1351,7 +1351,7 @@ namespace ersansan
         /// </summary>
         public static void ReportPerformance(double id, double value, string dimensions)
         {
-            ESSSDKManagerHandler.Instance.ReportPerformance(id, value, dimensions);
+            M233SDKManagerHandler.Instance.ReportPerformance(id, value, dimensions);
         }
 
         /// <summary>
@@ -1359,7 +1359,7 @@ namespace ersansan
         /// </summary>
         public static void ReportUserBehaviorBranchAnalytics(ReportUserBehaviorBranchAnalyticsOption option)
         {
-            ESSSDKManagerHandler.Instance.ReportUserBehaviorBranchAnalytics(option);
+            M233SDKManagerHandler.Instance.ReportUserBehaviorBranchAnalytics(option);
         }
 
         /// <summary>
@@ -1367,7 +1367,7 @@ namespace ersansan
         /// </summary>
         public static void RequestPointerLock()
         {
-            ESSSDKManagerHandler.Instance.RequestPointerLock();
+            M233SDKManagerHandler.Instance.RequestPointerLock();
         }
 
         /// <summary>
@@ -1375,7 +1375,7 @@ namespace ersansan
         /// </summary>
         public static void ReserveChannelsLive(ReserveChannelsLiveOption option)
         {
-            ESSSDKManagerHandler.Instance.ReserveChannelsLive(option);
+            M233SDKManagerHandler.Instance.ReserveChannelsLive(option);
         }
 
         /// <summary>
@@ -1383,7 +1383,7 @@ namespace ersansan
         /// </summary>
         public static void RevokeBufferURL(string url)
         {
-            ESSSDKManagerHandler.Instance.RevokeBufferURL(url);
+            M233SDKManagerHandler.Instance.RevokeBufferURL(url);
         }
 
         /// <summary>
@@ -1391,7 +1391,7 @@ namespace ersansan
         /// </summary>
         public static void SetPreferredFramesPerSecond(double fps)
         {
-            ESSSDKManagerHandler.Instance.SetPreferredFramesPerSecond(fps);
+            M233SDKManagerHandler.Instance.SetPreferredFramesPerSecond(fps);
         }
 
         /// <summary>
@@ -1401,7 +1401,7 @@ namespace ersansan
         /// </summary>
         public static void SetStorageSync<T>(string key, T data)
         {
-            ESSSDKManagerHandler.Instance.SetStorageSync(key, data);
+            M233SDKManagerHandler.Instance.SetStorageSync(key, data);
         }
 
         /// <summary>
@@ -1409,7 +1409,7 @@ namespace ersansan
         /// </summary>
         public static void ShareAppMessage(ShareAppMessageOption option)
         {
-            ESSSDKManagerHandler.Instance.ShareAppMessage(option);
+            M233SDKManagerHandler.Instance.ShareAppMessage(option);
         }
 
         /// <summary>
@@ -1417,7 +1417,7 @@ namespace ersansan
         /// </summary>
         public static void TriggerGC()
         {
-            ESSSDKManagerHandler.Instance.TriggerGC();
+            M233SDKManagerHandler.Instance.TriggerGC();
         }
 
         /// <summary>
@@ -1425,12 +1425,12 @@ namespace ersansan
         /// </summary>
         public static void OnAccelerometerChange(Action<OnAccelerometerChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnAccelerometerChange(result);
+            M233SDKManagerHandler.Instance.OnAccelerometerChange(result);
         }
 
         public static void OffAccelerometerChange(Action<OnAccelerometerChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffAccelerometerChange(result);
+            M233SDKManagerHandler.Instance.OffAccelerometerChange(result);
         }
 
         /// <summary>
@@ -1438,12 +1438,12 @@ namespace ersansan
         /// </summary>
         public static void OnAudioInterruptionBegin(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OnAudioInterruptionBegin(res);
+            M233SDKManagerHandler.Instance.OnAudioInterruptionBegin(res);
         }
 
         public static void OffAudioInterruptionBegin(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OffAudioInterruptionBegin(res);
+            M233SDKManagerHandler.Instance.OffAudioInterruptionBegin(res);
         }
 
         /// <summary>
@@ -1451,12 +1451,12 @@ namespace ersansan
         /// </summary>
         public static void OnAudioInterruptionEnd(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OnAudioInterruptionEnd(res);
+            M233SDKManagerHandler.Instance.OnAudioInterruptionEnd(res);
         }
 
         public static void OffAudioInterruptionEnd(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OffAudioInterruptionEnd(res);
+            M233SDKManagerHandler.Instance.OffAudioInterruptionEnd(res);
         }
 
         /// <summary>
@@ -1464,12 +1464,12 @@ namespace ersansan
         /// </summary>
         public static void OnBLEConnectionStateChange(Action<OnBLEConnectionStateChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBLEConnectionStateChange(result);
+            M233SDKManagerHandler.Instance.OnBLEConnectionStateChange(result);
         }
 
         public static void OffBLEConnectionStateChange(Action<OnBLEConnectionStateChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBLEConnectionStateChange(result);
+            M233SDKManagerHandler.Instance.OffBLEConnectionStateChange(result);
         }
 
         /// <summary>
@@ -1477,12 +1477,12 @@ namespace ersansan
         /// </summary>
         public static void OnBLEMTUChange(Action<OnBLEMTUChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBLEMTUChange(result);
+            M233SDKManagerHandler.Instance.OnBLEMTUChange(result);
         }
 
         public static void OffBLEMTUChange(Action<OnBLEMTUChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBLEMTUChange(result);
+            M233SDKManagerHandler.Instance.OffBLEMTUChange(result);
         }
 
         /// <summary>
@@ -1490,12 +1490,12 @@ namespace ersansan
         /// </summary>
         public static void OnBLEPeripheralConnectionStateChanged(Action<OnBLEPeripheralConnectionStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBLEPeripheralConnectionStateChanged(result);
+            M233SDKManagerHandler.Instance.OnBLEPeripheralConnectionStateChanged(result);
         }
 
         public static void OffBLEPeripheralConnectionStateChanged(Action<OnBLEPeripheralConnectionStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBLEPeripheralConnectionStateChanged(result);
+            M233SDKManagerHandler.Instance.OffBLEPeripheralConnectionStateChanged(result);
         }
 
         /// <summary>
@@ -1503,7 +1503,7 @@ namespace ersansan
         /// </summary>
         public static void OnBackgroundFetchData(Action<OnBackgroundFetchDataListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBackgroundFetchData(result);
+            M233SDKManagerHandler.Instance.OnBackgroundFetchData(result);
         }
 
 
@@ -1512,12 +1512,12 @@ namespace ersansan
         /// </summary>
         public static void OnBeaconServiceChange(Action<OnBeaconServiceChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBeaconServiceChange(result);
+            M233SDKManagerHandler.Instance.OnBeaconServiceChange(result);
         }
 
         public static void OffBeaconServiceChange(Action<OnBeaconServiceChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBeaconServiceChange(result);
+            M233SDKManagerHandler.Instance.OffBeaconServiceChange(result);
         }
 
         /// <summary>
@@ -1525,12 +1525,12 @@ namespace ersansan
         /// </summary>
         public static void OnBeaconUpdate(Action<OnBeaconUpdateListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBeaconUpdate(result);
+            M233SDKManagerHandler.Instance.OnBeaconUpdate(result);
         }
 
         public static void OffBeaconUpdate(Action<OnBeaconUpdateListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBeaconUpdate(result);
+            M233SDKManagerHandler.Instance.OffBeaconUpdate(result);
         }
 
         /// <summary>
@@ -1538,12 +1538,12 @@ namespace ersansan
         /// </summary>
         public static void OnBluetoothAdapterStateChange(Action<OnBluetoothAdapterStateChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBluetoothAdapterStateChange(result);
+            M233SDKManagerHandler.Instance.OnBluetoothAdapterStateChange(result);
         }
 
         public static void OffBluetoothAdapterStateChange(Action<OnBluetoothAdapterStateChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBluetoothAdapterStateChange(result);
+            M233SDKManagerHandler.Instance.OffBluetoothAdapterStateChange(result);
         }
 
         /// <summary>
@@ -1556,12 +1556,12 @@ namespace ersansan
         /// </summary>
         public static void OnBluetoothDeviceFound(Action<OnBluetoothDeviceFoundListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnBluetoothDeviceFound(result);
+            M233SDKManagerHandler.Instance.OnBluetoothDeviceFound(result);
         }
 
         public static void OffBluetoothDeviceFound(Action<OnBluetoothDeviceFoundListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffBluetoothDeviceFound(result);
+            M233SDKManagerHandler.Instance.OffBluetoothDeviceFound(result);
         }
 
         /// <summary>
@@ -1581,12 +1581,12 @@ namespace ersansan
         /// </summary>
         public static void OnCompassChange(Action<OnCompassChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnCompassChange(result);
+            M233SDKManagerHandler.Instance.OnCompassChange(result);
         }
 
         public static void OffCompassChange(Action<OnCompassChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffCompassChange(result);
+            M233SDKManagerHandler.Instance.OffCompassChange(result);
         }
 
         /// <summary>
@@ -1594,12 +1594,12 @@ namespace ersansan
         /// </summary>
         public static void OnDeviceMotionChange(Action<OnDeviceMotionChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnDeviceMotionChange(result);
+            M233SDKManagerHandler.Instance.OnDeviceMotionChange(result);
         }
 
         public static void OffDeviceMotionChange(Action<OnDeviceMotionChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffDeviceMotionChange(result);
+            M233SDKManagerHandler.Instance.OffDeviceMotionChange(result);
         }
 
         /// <summary>
@@ -1611,12 +1611,12 @@ namespace ersansan
         /// </summary>
         public static void OnDeviceOrientationChange(Action<OnDeviceOrientationChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnDeviceOrientationChange(result);
+            M233SDKManagerHandler.Instance.OnDeviceOrientationChange(result);
         }
 
         public static void OffDeviceOrientationChange(Action<OnDeviceOrientationChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffDeviceOrientationChange(result);
+            M233SDKManagerHandler.Instance.OffDeviceOrientationChange(result);
         }
 
         /// <summary>
@@ -1624,12 +1624,12 @@ namespace ersansan
         /// </summary>
         public static void OnError(Action<Error> error)
         {
-            ESSSDKManagerHandler.Instance.OnError(error);
+            M233SDKManagerHandler.Instance.OnError(error);
         }
 
         public static void OffError(Action<Error> error)
         {
-            ESSSDKManagerHandler.Instance.OffError(error);
+            M233SDKManagerHandler.Instance.OffError(error);
         }
 
         /// <summary>
@@ -1637,12 +1637,12 @@ namespace ersansan
         /// </summary>
         public static void OnHide(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OnHide(res);
+            M233SDKManagerHandler.Instance.OnHide(res);
         }
 
         public static void OffHide(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OffHide(res);
+            M233SDKManagerHandler.Instance.OffHide(res);
         }
 
         /// <summary>
@@ -1650,12 +1650,12 @@ namespace ersansan
         /// </summary>
         public static void OnInteractiveStorageModified(Action<string> res)
         {
-            ESSSDKManagerHandler.Instance.OnInteractiveStorageModified(res);
+            M233SDKManagerHandler.Instance.OnInteractiveStorageModified(res);
         }
 
         public static void OffInteractiveStorageModified(Action<string> res)
         {
-            ESSSDKManagerHandler.Instance.OffInteractiveStorageModified(res);
+            M233SDKManagerHandler.Instance.OffInteractiveStorageModified(res);
         }
 
         /// <summary>
@@ -1663,12 +1663,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyDown(Action<OnKeyDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyDown(result);
+            M233SDKManagerHandler.Instance.OnKeyDown(result);
         }
 
         public static void OffKeyDown(Action<OnKeyDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyDown(result);
+            M233SDKManagerHandler.Instance.OffKeyDown(result);
         }
 
         /// <summary>
@@ -1676,12 +1676,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyUp(Action<OnKeyDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyUp(result);
+            M233SDKManagerHandler.Instance.OnKeyUp(result);
         }
 
         public static void OffKeyUp(Action<OnKeyDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyUp(result);
+            M233SDKManagerHandler.Instance.OffKeyUp(result);
         }
 
         /// <summary>
@@ -1689,12 +1689,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyboardComplete(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyboardComplete(result);
+            M233SDKManagerHandler.Instance.OnKeyboardComplete(result);
         }
 
         public static void OffKeyboardComplete(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyboardComplete(result);
+            M233SDKManagerHandler.Instance.OffKeyboardComplete(result);
         }
 
         /// <summary>
@@ -1702,12 +1702,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyboardConfirm(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyboardConfirm(result);
+            M233SDKManagerHandler.Instance.OnKeyboardConfirm(result);
         }
 
         public static void OffKeyboardConfirm(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyboardConfirm(result);
+            M233SDKManagerHandler.Instance.OffKeyboardConfirm(result);
         }
 
         /// <summary>
@@ -1715,12 +1715,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyboardHeightChange(Action<OnKeyboardHeightChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyboardHeightChange(result);
+            M233SDKManagerHandler.Instance.OnKeyboardHeightChange(result);
         }
 
         public static void OffKeyboardHeightChange(Action<OnKeyboardHeightChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyboardHeightChange(result);
+            M233SDKManagerHandler.Instance.OffKeyboardHeightChange(result);
         }
 
         /// <summary>
@@ -1728,12 +1728,12 @@ namespace ersansan
         /// </summary>
         public static void OnKeyboardInput(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnKeyboardInput(result);
+            M233SDKManagerHandler.Instance.OnKeyboardInput(result);
         }
 
         public static void OffKeyboardInput(Action<OnKeyboardInputListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffKeyboardInput(result);
+            M233SDKManagerHandler.Instance.OffKeyboardInput(result);
         }
 
         /// <summary>
@@ -1742,12 +1742,12 @@ namespace ersansan
         /// </summary>
         public static void OnMemoryWarning(Action<OnMemoryWarningListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnMemoryWarning(result);
+            M233SDKManagerHandler.Instance.OnMemoryWarning(result);
         }
 
         public static void OffMemoryWarning(Action<OnMemoryWarningListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffMemoryWarning(result);
+            M233SDKManagerHandler.Instance.OffMemoryWarning(result);
         }
 
         /// <summary>
@@ -1755,7 +1755,7 @@ namespace ersansan
         /// </summary>
         public static void OnMessage(Action<string> res)
         {
-            ESSSDKManagerHandler.Instance.OnMessage(res);
+            M233SDKManagerHandler.Instance.OnMessage(res);
         }
 
 
@@ -1764,12 +1764,12 @@ namespace ersansan
         /// </summary>
         public static void OnMouseDown(Action<OnMouseDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnMouseDown(result);
+            M233SDKManagerHandler.Instance.OnMouseDown(result);
         }
 
         public static void OffMouseDown(Action<OnMouseDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffMouseDown(result);
+            M233SDKManagerHandler.Instance.OffMouseDown(result);
         }
 
         /// <summary>
@@ -1777,12 +1777,12 @@ namespace ersansan
         /// </summary>
         public static void OnMouseMove(Action<OnMouseMoveListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnMouseMove(result);
+            M233SDKManagerHandler.Instance.OnMouseMove(result);
         }
 
         public static void OffMouseMove(Action<OnMouseMoveListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffMouseMove(result);
+            M233SDKManagerHandler.Instance.OffMouseMove(result);
         }
 
         /// <summary>
@@ -1790,12 +1790,12 @@ namespace ersansan
         /// </summary>
         public static void OnMouseUp(Action<OnMouseDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnMouseUp(result);
+            M233SDKManagerHandler.Instance.OnMouseUp(result);
         }
 
         public static void OffMouseUp(Action<OnMouseDownListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffMouseUp(result);
+            M233SDKManagerHandler.Instance.OffMouseUp(result);
         }
 
         /// <summary>
@@ -1803,12 +1803,12 @@ namespace ersansan
         /// </summary>
         public static void OnNetworkStatusChange(Action<OnNetworkStatusChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnNetworkStatusChange(result);
+            M233SDKManagerHandler.Instance.OnNetworkStatusChange(result);
         }
 
         public static void OffNetworkStatusChange(Action<OnNetworkStatusChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffNetworkStatusChange(result);
+            M233SDKManagerHandler.Instance.OffNetworkStatusChange(result);
         }
 
         /// <summary>
@@ -1816,12 +1816,12 @@ namespace ersansan
         /// </summary>
         public static void OnNetworkWeakChange(Action<OnNetworkWeakChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnNetworkWeakChange(result);
+            M233SDKManagerHandler.Instance.OnNetworkWeakChange(result);
         }
 
         public static void OffNetworkWeakChange(Action<OnNetworkWeakChangeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffNetworkWeakChange(result);
+            M233SDKManagerHandler.Instance.OffNetworkWeakChange(result);
         }
 
         /// <summary>
@@ -1829,12 +1829,12 @@ namespace ersansan
         /// </summary>
         public static void OnScreenRecordingStateChanged(Action<OnScreenRecordingStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnScreenRecordingStateChanged(result);
+            M233SDKManagerHandler.Instance.OnScreenRecordingStateChanged(result);
         }
 
         public static void OffScreenRecordingStateChanged(Action<OnScreenRecordingStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffScreenRecordingStateChanged(result);
+            M233SDKManagerHandler.Instance.OffScreenRecordingStateChanged(result);
         }
 
         /// <summary>
@@ -1842,7 +1842,7 @@ namespace ersansan
         /// </summary>
         public static void OnShareMessageToFriend(Action<OnShareMessageToFriendListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnShareMessageToFriend(result);
+            M233SDKManagerHandler.Instance.OnShareMessageToFriend(result);
         }
 
 
@@ -1851,12 +1851,12 @@ namespace ersansan
         /// </summary>
         public static void OnShow(Action<OnShowListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnShow(result);
+            M233SDKManagerHandler.Instance.OnShow(result);
         }
 
         public static void OffShow(Action<OnShowListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffShow(result);
+            M233SDKManagerHandler.Instance.OffShow(result);
         }
 
         /// <summary>
@@ -1866,12 +1866,12 @@ namespace ersansan
         /// </summary>
         public static void OnUnhandledRejection(Action<OnUnhandledRejectionListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnUnhandledRejection(result);
+            M233SDKManagerHandler.Instance.OnUnhandledRejection(result);
         }
 
         public static void OffUnhandledRejection(Action<OnUnhandledRejectionListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffUnhandledRejection(result);
+            M233SDKManagerHandler.Instance.OffUnhandledRejection(result);
         }
 
         /// <summary>
@@ -1879,12 +1879,12 @@ namespace ersansan
         /// </summary>
         public static void OnUserCaptureScreen(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OnUserCaptureScreen(res);
+            M233SDKManagerHandler.Instance.OnUserCaptureScreen(res);
         }
 
         public static void OffUserCaptureScreen(Action<GeneralCallbackResult> res)
         {
-            ESSSDKManagerHandler.Instance.OffUserCaptureScreen(res);
+            M233SDKManagerHandler.Instance.OffUserCaptureScreen(res);
         }
 
         /// <summary>
@@ -1892,12 +1892,12 @@ namespace ersansan
         /// </summary>
         public static void OnVoIPChatInterrupted(Action<OnVoIPChatInterruptedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnVoIPChatInterrupted(result);
+            M233SDKManagerHandler.Instance.OnVoIPChatInterrupted(result);
         }
 
         public static void OffVoIPChatInterrupted(Action<OnVoIPChatInterruptedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffVoIPChatInterrupted(result);
+            M233SDKManagerHandler.Instance.OffVoIPChatInterrupted(result);
         }
 
         /// <summary>
@@ -1905,12 +1905,12 @@ namespace ersansan
         /// </summary>
         public static void OnVoIPChatMembersChanged(Action<OnVoIPChatMembersChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnVoIPChatMembersChanged(result);
+            M233SDKManagerHandler.Instance.OnVoIPChatMembersChanged(result);
         }
 
         public static void OffVoIPChatMembersChanged(Action<OnVoIPChatMembersChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffVoIPChatMembersChanged(result);
+            M233SDKManagerHandler.Instance.OffVoIPChatMembersChanged(result);
         }
 
         /// <summary>
@@ -1918,12 +1918,12 @@ namespace ersansan
         /// </summary>
         public static void OnVoIPChatSpeakersChanged(Action<OnVoIPChatSpeakersChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnVoIPChatSpeakersChanged(result);
+            M233SDKManagerHandler.Instance.OnVoIPChatSpeakersChanged(result);
         }
 
         public static void OffVoIPChatSpeakersChanged(Action<OnVoIPChatSpeakersChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffVoIPChatSpeakersChanged(result);
+            M233SDKManagerHandler.Instance.OffVoIPChatSpeakersChanged(result);
         }
 
         /// <summary>
@@ -1931,12 +1931,12 @@ namespace ersansan
         /// </summary>
         public static void OnVoIPChatStateChanged(Action<OnVoIPChatStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnVoIPChatStateChanged(result);
+            M233SDKManagerHandler.Instance.OnVoIPChatStateChanged(result);
         }
 
         public static void OffVoIPChatStateChanged(Action<OnVoIPChatStateChangedListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffVoIPChatStateChanged(result);
+            M233SDKManagerHandler.Instance.OffVoIPChatStateChanged(result);
         }
 
         /// <summary>
@@ -1944,12 +1944,12 @@ namespace ersansan
         /// </summary>
         public static void OnWheel(Action<OnWheelListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnWheel(result);
+            M233SDKManagerHandler.Instance.OnWheel(result);
         }
 
         public static void OffWheel(Action<OnWheelListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffWheel(result);
+            M233SDKManagerHandler.Instance.OffWheel(result);
         }
 
         /// <summary>
@@ -1957,12 +1957,12 @@ namespace ersansan
         /// </summary>
         public static void OnWindowResize(Action<OnWindowResizeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OnWindowResize(result);
+            M233SDKManagerHandler.Instance.OnWindowResize(result);
         }
 
         public static void OffWindowResize(Action<OnWindowResizeListenerResult> result)
         {
-            ESSSDKManagerHandler.Instance.OffWindowResize(result);
+            M233SDKManagerHandler.Instance.OffWindowResize(result);
         }
 
         /// <summary>
@@ -1970,12 +1970,12 @@ namespace ersansan
         /// </summary>
         public static void OnAddToFavorites(Action<Action<OnAddToFavoritesListenerResult>> callback)
         {
-            ESSSDKManagerHandler.Instance.OnAddToFavorites(callback);
+            M233SDKManagerHandler.Instance.OnAddToFavorites(callback);
         }
 
         public static void OffAddToFavorites(Action<Action<OnAddToFavoritesListenerResult>> callback = null)
         {
-            ESSSDKManagerHandler.Instance.OffAddToFavorites(callback);
+            M233SDKManagerHandler.Instance.OffAddToFavorites(callback);
         }
 
         /// <summary>
@@ -1983,12 +1983,12 @@ namespace ersansan
         /// </summary>
         public static void OnCopyUrl(Action<Action<OnCopyUrlListenerResult>> callback)
         {
-            ESSSDKManagerHandler.Instance.OnCopyUrl(callback);
+            M233SDKManagerHandler.Instance.OnCopyUrl(callback);
         }
 
         public static void OffCopyUrl(Action<Action<OnCopyUrlListenerResult>> callback = null)
         {
-            ESSSDKManagerHandler.Instance.OffCopyUrl(callback);
+            M233SDKManagerHandler.Instance.OffCopyUrl(callback);
         }
 
         /// <summary>
@@ -1996,12 +1996,12 @@ namespace ersansan
         /// </summary>
         public static void OnHandoff(Action<Action<OnHandoffListenerResult>> callback)
         {
-            ESSSDKManagerHandler.Instance.OnHandoff(callback);
+            M233SDKManagerHandler.Instance.OnHandoff(callback);
         }
 
         public static void OffHandoff(Action<Action<OnHandoffListenerResult>> callback = null)
         {
-            ESSSDKManagerHandler.Instance.OffHandoff(callback);
+            M233SDKManagerHandler.Instance.OffHandoff(callback);
         }
 
         /// <summary>
@@ -2009,12 +2009,12 @@ namespace ersansan
         /// </summary>
         public static void OnShareTimeline(Action<Action<OnShareTimelineListenerResult>> callback)
         {
-            ESSSDKManagerHandler.Instance.OnShareTimeline(callback);
+            M233SDKManagerHandler.Instance.OnShareTimeline(callback);
         }
 
         public static void OffShareTimeline(Action<Action<OnShareTimelineListenerResult>> callback = null)
         {
-            ESSSDKManagerHandler.Instance.OffShareTimeline(callback);
+            M233SDKManagerHandler.Instance.OffShareTimeline(callback);
         }
 
         /// <summary>
@@ -2022,12 +2022,12 @@ namespace ersansan
         /// </summary>
         public static void OnGameLiveStateChange(Action<OnGameLiveStateChangeCallbackResult, Action<OnGameLiveStateChangeCallbackResponse>> callback)
         {
-            ESSSDKManagerHandler.Instance.OnGameLiveStateChange(callback);
+            M233SDKManagerHandler.Instance.OnGameLiveStateChange(callback);
         }
 
         public static void OffGameLiveStateChange(Action<OnGameLiveStateChangeCallbackResult, Action<OnGameLiveStateChangeCallbackResponse>> callback = null)
         {
-            ESSSDKManagerHandler.Instance.OffGameLiveStateChange(callback);
+            M233SDKManagerHandler.Instance.OffGameLiveStateChange(callback);
         }
 
         /// <summary>
@@ -2036,7 +2036,7 @@ namespace ersansan
         /// <returns></returns>
         public static bool SetHandoffQuery(string query)
         {
-            return ESSSDKManagerHandler.Instance.SetHandoffQuery(query);
+            return M233SDKManagerHandler.Instance.SetHandoffQuery(query);
         }
 
         /// <summary>
@@ -2045,7 +2045,7 @@ namespace ersansan
         /// <returns></returns>
         public static AccountInfo GetAccountInfoSync()
         {
-            return ESSSDKManagerHandler.Instance.GetAccountInfoSync();
+            return M233SDKManagerHandler.Instance.GetAccountInfoSync();
         }
 
         /// <summary>
@@ -2058,7 +2058,7 @@ namespace ersansan
         /// <returns></returns>
         public static AppAuthorizeSetting GetAppAuthorizeSetting()
         {
-            return ESSSDKManagerHandler.Instance.GetAppAuthorizeSetting();
+            return M233SDKManagerHandler.Instance.GetAppAuthorizeSetting();
         }
 
         /// <summary>
@@ -2067,7 +2067,7 @@ namespace ersansan
         /// <returns></returns>
         public static AppBaseInfo GetAppBaseInfo()
         {
-            return ESSSDKManagerHandler.Instance.GetAppBaseInfo();
+            return M233SDKManagerHandler.Instance.GetAppBaseInfo();
         }
 
         /// <summary>
@@ -2077,7 +2077,7 @@ namespace ersansan
         /// <returns></returns>
         public static GetBatteryInfoSyncResult GetBatteryInfoSync()
         {
-            return ESSSDKManagerHandler.Instance.GetBatteryInfoSync();
+            return M233SDKManagerHandler.Instance.GetBatteryInfoSync();
         }
 
         /// <summary>
@@ -2086,7 +2086,7 @@ namespace ersansan
         /// <returns></returns>
         public static DeviceInfo GetDeviceInfo()
         {
-            return ESSSDKManagerHandler.Instance.GetDeviceInfo();
+            return M233SDKManagerHandler.Instance.GetDeviceInfo();
         }
 
         /// <summary>
@@ -2116,7 +2116,7 @@ namespace ersansan
         /// <returns></returns>
         public static EnterOptionsGame GetEnterOptionsSync()
         {
-            return ESSSDKManagerHandler.Instance.GetEnterOptionsSync();
+            return M233SDKManagerHandler.Instance.GetEnterOptionsSync();
         }
 
         /// <summary>
@@ -2129,7 +2129,7 @@ namespace ersansan
         /// <returns></returns>
         public static T GetExptInfoSync<T>(string[] keys)
         {
-            return ESSSDKManagerHandler.Instance.GetExptInfoSync<T>(keys);
+            return M233SDKManagerHandler.Instance.GetExptInfoSync<T>(keys);
         }
 
         /// <summary>
@@ -2142,7 +2142,7 @@ namespace ersansan
         /// <returns></returns>
         public static T GetExtConfigSync<T>()
         {
-            return ESSSDKManagerHandler.Instance.GetExtConfigSync<T>();
+            return M233SDKManagerHandler.Instance.GetExtConfigSync<T>();
         }
 
         /// <summary>
@@ -2163,7 +2163,7 @@ namespace ersansan
         /// <returns></returns>
         public static LaunchOptionsGame GetLaunchOptionsSync()
         {
-            return ESSSDKManagerHandler.Instance.GetLaunchOptionsSync();
+            return M233SDKManagerHandler.Instance.GetLaunchOptionsSync();
         }
 
         /// <summary>
@@ -2172,7 +2172,7 @@ namespace ersansan
         /// <returns></returns>
         public static ClientRect GetMenuButtonBoundingClientRect()
         {
-            return ESSSDKManagerHandler.Instance.GetMenuButtonBoundingClientRect();
+            return M233SDKManagerHandler.Instance.GetMenuButtonBoundingClientRect();
         }
 
         /// <summary>
@@ -2182,7 +2182,7 @@ namespace ersansan
         /// <returns></returns>
         public static GetStorageInfoSyncOption GetStorageInfoSync()
         {
-            return ESSSDKManagerHandler.Instance.GetStorageInfoSync();
+            return M233SDKManagerHandler.Instance.GetStorageInfoSync();
         }
 
         /// <summary>
@@ -2191,7 +2191,7 @@ namespace ersansan
         /// <returns></returns>
         public static SystemInfo GetSystemInfoSync()
         {
-            return ESSSDKManagerHandler.Instance.GetSystemInfoSync();
+            return M233SDKManagerHandler.Instance.GetSystemInfoSync();
         }
 
         /// <summary>
@@ -2200,7 +2200,7 @@ namespace ersansan
         /// <returns></returns>
         public static SystemSetting GetSystemSetting()
         {
-            return ESSSDKManagerHandler.Instance.GetSystemSetting();
+            return M233SDKManagerHandler.Instance.GetSystemSetting();
         }
 
         /// <summary>
@@ -2209,7 +2209,7 @@ namespace ersansan
         /// <returns></returns>
         public static WindowInfo GetWindowInfo()
         {
-            return ESSSDKManagerHandler.Instance.GetWindowInfo();
+            return M233SDKManagerHandler.Instance.GetWindowInfo();
         }
 
         /// <summary>
@@ -2218,7 +2218,7 @@ namespace ersansan
         /// <returns></returns>
         public static ImageData CreateImageData()
         {
-            return ESSSDKManagerHandler.Instance.CreateImageData();
+            return M233SDKManagerHandler.Instance.CreateImageData();
         }
 
         /// <summary>
@@ -2227,7 +2227,7 @@ namespace ersansan
         /// <returns></returns>
         public static Path2D CreatePath2D()
         {
-            return ESSSDKManagerHandler.Instance.CreatePath2D();
+            return M233SDKManagerHandler.Instance.CreatePath2D();
         }
 
         /// <summary>
@@ -2236,7 +2236,7 @@ namespace ersansan
         /// <returns></returns>
         public static bool IsPointerLocked()
         {
-            return ESSSDKManagerHandler.Instance.IsPointerLocked();
+            return M233SDKManagerHandler.Instance.IsPointerLocked();
         }
 
         /// <summary>
@@ -2245,7 +2245,7 @@ namespace ersansan
         /// <returns></returns>
         public static bool IsVKSupport(string version)
         {
-            return ESSSDKManagerHandler.Instance.IsVKSupport(version);
+            return M233SDKManagerHandler.Instance.IsVKSupport(version);
         }
 
         /// <summary>
@@ -2257,7 +2257,7 @@ namespace ersansan
         /// <returns></returns>
         public static bool SetCursor(string path, double x, double y)
         {
-            return ESSSDKManagerHandler.Instance.SetCursor(path, x, y);
+            return M233SDKManagerHandler.Instance.SetCursor(path, x, y);
         }
 
         /// <summary>
@@ -2266,7 +2266,7 @@ namespace ersansan
         /// <returns></returns>
         public static bool SetMessageToFriendQuery(SetMessageToFriendQueryOption option)
         {
-            return ESSSDKManagerHandler.Instance.SetMessageToFriendQuery(option);
+            return M233SDKManagerHandler.Instance.SetMessageToFriendQuery(option);
         }
 
         /// <summary>
@@ -2275,7 +2275,7 @@ namespace ersansan
         /// <returns></returns>
         public static double GetTextLineHeight(GetTextLineHeightOption option)
         {
-            return ESSSDKManagerHandler.Instance.GetTextLineHeight(option);
+            return M233SDKManagerHandler.Instance.GetTextLineHeight(option);
         }
 
         /// <summary>
@@ -2284,7 +2284,7 @@ namespace ersansan
         /// <returns></returns>
         public static string LoadFont(string path)
         {
-            return ESSSDKManagerHandler.Instance.LoadFont(path);
+            return M233SDKManagerHandler.Instance.LoadFont(path);
         }
 
         /// <summary>
@@ -2293,7 +2293,7 @@ namespace ersansan
         /// <returns></returns>
         public static GameLiveState GetGameLiveState()
         {
-            return ESSSDKManagerHandler.Instance.GetGameLiveState();
+            return M233SDKManagerHandler.Instance.GetGameLiveState();
         }
 
         /// <summary>
@@ -2301,54 +2301,54 @@ namespace ersansan
         /// 注意：请在服务端响应的 header 中指定合理的 `Content-Type` 字段，以保证客户端正确处理文件类型。
         /// </summary>
         /// <returns></returns>
-        public static ESSDownloadTask DownloadFile(DownloadFileOption option)
+        public static M233DownloadTask DownloadFile(DownloadFileOption option)
         {
-            return ESSSDKManagerHandler.Instance.DownloadFile(option);
+            return M233SDKManagerHandler.Instance.DownloadFile(option);
         }
 
         /// <summary>
         /// 创建打开意见反馈页面的按钮
         /// </summary>
         /// <returns></returns>
-        public static ESSFeedbackButton CreateFeedbackButton(CreateOpenSettingButtonOption option)
+        public static M233FeedbackButton CreateFeedbackButton(CreateOpenSettingButtonOption option)
         {
-            return ESSSDKManagerHandler.Instance.CreateFeedbackButton(option);
+            return M233SDKManagerHandler.Instance.CreateFeedbackButton(option);
         }
 
         /// <summary>
         /// 获取日志管理器对象。
         /// </summary>
         /// <returns></returns>
-        public static ESSLogManager GetLogManager(GetLogManagerOption option)
+        public static M233LogManager GetLogManager(GetLogManagerOption option)
         {
-            return ESSSDKManagerHandler.Instance.GetLogManager(option);
+            return M233SDKManagerHandler.Instance.GetLogManager(option);
         }
 
         /// <summary>
         /// 获取实时日志管理器对象。
         /// </summary>
         /// <returns></returns>
-        public static ESSRealtimeLogManager GetRealtimeLogManager()
+        public static M233RealtimeLogManager GetRealtimeLogManager()
         {
-            return ESSSDKManagerHandler.Instance.GetRealtimeLogManager();
+            return M233SDKManagerHandler.Instance.GetRealtimeLogManager();
         }
 
         /// <summary>
         /// 获取**全局唯一**的版本更新管理器，用于管理小程序更新。关于小程序的更新机制。
         /// </summary>
         /// <returns></returns>
-        public static ESSUpdateManager GetUpdateManager()
+        public static M233UpdateManager GetUpdateManager()
         {
-            return ESSSDKManagerHandler.Instance.GetUpdateManager();
+            return M233SDKManagerHandler.Instance.GetUpdateManager();
         }
 
         /// <summary>
         /// 创建视频解码器，可逐帧获取解码后的数据
         /// </summary>
         /// <returns></returns>
-        public static ESSVideoDecoder CreateVideoDecoder()
+        public static M233VideoDecoder CreateVideoDecoder()
         {
-            return ESSSDKManagerHandler.Instance.CreateVideoDecoder();
+            return M233SDKManagerHandler.Instance.CreateVideoDecoder();
         }
 
     }

@@ -3,11 +3,11 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using ersansan.UosCdn;
+using m233.UosCdn;
 using UnityEditor;
 using UnityEngine;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal static class ASUOSHelper
     {

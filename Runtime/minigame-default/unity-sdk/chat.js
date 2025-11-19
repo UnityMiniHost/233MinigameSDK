@@ -61,7 +61,7 @@ function createMiniGameChat(options, callback) {
     }
 }
 export default {
-    ESSChatCreate(optionsStr) {
+    M233ChatCreate(optionsStr) {
         const options = formatJsonStr(optionsStr);
         return createMiniGameChat({
             x: options.x,
@@ -77,13 +77,13 @@ export default {
             });
         });
     },
-    ESSChatHide() {
+    M233ChatHide() {
         if (!GameGlobal.miniGameChat) {
             return;
         }
         GameGlobal.miniGameChat.hide();
     },
-    ESSChatShow(optionsStr) {
+    M233ChatShow(optionsStr) {
         if (!GameGlobal.miniGameChat) {
             return;
         }
@@ -93,19 +93,19 @@ export default {
             y: options.y,
         });
     },
-    ESSChatClose() {
+    M233ChatClose() {
         if (!GameGlobal.miniGameChat) {
             return;
         }
         GameGlobal.miniGameChat.close();
     },
-    ESSChatOpen(key) {
+    M233ChatOpen(key) {
         if (!GameGlobal.miniGameChat) {
             return;
         }
         GameGlobal.miniGameChat.open(key || '');
     },
-    ESSChatSetTabs(keysStr) {
+    M233ChatSetTabs(keysStr) {
         if (!GameGlobal.miniGameChat) {
             return;
         }
@@ -116,7 +116,7 @@ export default {
         const keys = JSON.parse(keysStr);
         GameGlobal.miniGameChat.setTabs(keys);
     },
-    ESSChatOff(eventType) {
+    M233ChatOff(eventType) {
         const { miniGameChat } = GameGlobal;
         if (!miniGameChat) {
             return;
@@ -133,7 +133,7 @@ export default {
         }
         onList[eventType] = {};
     },
-    ESSChatOn(eventType) {
+    M233ChatOn(eventType) {
         const callbackId = uid();
         const callback = (res) => {
             let result = '';
@@ -162,7 +162,7 @@ export default {
         }
         return '';
     },
-    ESSChatSetSignature(signature) {
+    M233ChatSetSignature(signature) {
         const { miniGameChat } = GameGlobal;
         if (miniGameChat) {
             miniGameChat.setChatSignature({ signature });

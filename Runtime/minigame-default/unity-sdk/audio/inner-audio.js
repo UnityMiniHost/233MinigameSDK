@@ -162,7 +162,7 @@ function checkHasAudio(id) {
 }
 export default {
     // 创建audio对象
-    ESSCreateInnerAudioContext(src, loop, startTime, autoplay, volume, playbackRate, needDownload) {
+    M233CreateInnerAudioContext(src, loop, startTime, autoplay, volume, playbackRate, needDownload) {
         const { audio: getAudio, id } = createInnerAudio();
         getAudio.needDownload = needDownload;
         if (src) {
@@ -212,14 +212,14 @@ export default {
         return id;
     },
     
-    ESSInnerAudioContextSetBool(id, k, v) {
+    M233InnerAudioContextSetBool(id, k, v) {
         if (!checkHasAudio(id)) {
             return;
         }
         audios[id][k] = Boolean(+v);
     },
     
-    ESSInnerAudioContextSetString(id, k, v) {
+    M233InnerAudioContextSetString(id, k, v) {
         if (!checkHasAudio(id)) {
             return;
         }
@@ -235,7 +235,7 @@ export default {
         }
     },
     
-    ESSInnerAudioContextSetFloat(id, k, v) {
+    M233InnerAudioContextSetFloat(id, k, v) {
         if (!checkHasAudio(id)) {
             return;
         }
@@ -249,20 +249,20 @@ export default {
         audios[id][k] = value;
     },
     
-    ESSInnerAudioContextGetFloat(id, k) {
+    M233InnerAudioContextGetFloat(id, k) {
         if (!checkHasAudio(id)) {
             return 0;
         }
         return audios[id][k];
     },
     
-    ESSInnerAudioContextGetBool(id, k) {
+    M233InnerAudioContextGetBool(id, k) {
         if (!checkHasAudio(id)) {
             return false;
         }
         return audios[id][k];
     },
-    ESSInnerAudioContextPlay(id) {
+    M233InnerAudioContextPlay(id) {
         if (!checkHasAudio(id)) {
             return;
         }
@@ -288,32 +288,32 @@ export default {
             audios[id].play();
         }
     },
-    ESSInnerAudioContextPause(id) {
+    M233InnerAudioContextPause(id) {
         if (!checkHasAudio(id)) {
             return;
         }
         audios[id].pause();
     },
-    ESSInnerAudioContextStop(id) {
+    M233InnerAudioContextStop(id) {
         if (!checkHasAudio(id)) {
             return;
         }
         audios[id].stop();
     },
-    ESSInnerAudioContextDestroy(id) {
+    M233InnerAudioContextDestroy(id) {
         if (!checkHasAudio(id)) {
             return;
         }
         destroyInnerAudio(id, false);
     },
-    ESSInnerAudioContextSeek(id, position) {
+    M233InnerAudioContextSeek(id, position) {
         if (!checkHasAudio(id)) {
             return;
         }
         audios[id].seek(+position.toFixed(3));
     },
     
-    ESSInnerAudioContextAddListener(id, key) {
+    M233InnerAudioContextAddListener(id, key) {
         if (!checkHasAudio(id)) {
             return;
         }
@@ -356,13 +356,13 @@ export default {
             });
         }
     },
-    ESSInnerAudioContextRemoveListener(id, key) {
+    M233InnerAudioContextRemoveListener(id, key) {
         if (!checkHasAudio(id)) {
             return;
         }
         audios[id][key]();
     },
-    ESSPreDownloadAudios(paths, id) {
+    M233PreDownloadAudios(paths, id) {
         funs
             .downloadAudios(paths)
             .then(() => {

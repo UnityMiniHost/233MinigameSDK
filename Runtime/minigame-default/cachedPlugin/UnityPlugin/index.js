@@ -8345,7 +8345,7 @@ console.info("UnityPluginVersion: fb6236a119e9ea3102701dd4555bdd7939b77c4f"), ((
                             return !!e
                         }, t.prototype.setAudioMute = function (e) {
                             var t, n, r = y.default.pluginEnv,
-                                i = (null === (t = null == r ? void 0 : r.customEnv) || void 0 === t ? void 0 : t.ESSWASMSDK) || (null === (n = null == r ? void 0 : r.customEnv) || void 0 === n ? void 0 : n.WXWASMSDK);
+                                i = (null === (t = null == r ? void 0 : r.customEnv) || void 0 === t ? void 0 : t.M233WASMSDK) || (null === (n = null == r ? void 0 : r.customEnv) || void 0 === n ? void 0 : n.WXWASMSDK);
                             (null == i ? void 0 : i.WXSetAudioMute) && i.WXSetAudioMute(e)
                         }, Object.defineProperty(t.prototype, "customProgress", {
                             set: function (e) {
@@ -15672,7 +15672,7 @@ console.info("UnityPluginVersion: fb6236a119e9ea3102701dd4555bdd7939b77c4f"), ((
             },
             7083: (e, t, n) => {
                 var r, i, o;
-                window.document = GameGlobal.pluginEnv.customEnv.document, window.unityNamespace = GameGlobal.pluginEnv.customEnv.unityNamespace, window.canvas = GameGlobal.pluginEnv.customEnv.canvas, window.events = GameGlobal.pluginEnv.customEnv.events, window.ESSWASMSDK = GameGlobal.pluginEnv.customEnv.ESSWASMSDK || GameGlobal.pluginEnv.customEnv.WXWASMSDK, document = window.document, canvas = window.canvas;
+                window.document = GameGlobal.pluginEnv.customEnv.document, window.unityNamespace = GameGlobal.pluginEnv.customEnv.unityNamespace, window.canvas = GameGlobal.pluginEnv.customEnv.canvas, window.events = GameGlobal.pluginEnv.customEnv.events, window.M233WASMSDK = GameGlobal.pluginEnv.customEnv.M233WASMSDK || GameGlobal.pluginEnv.customEnv.WXWASMSDK, document = window.document, canvas = window.canvas;
                 var a = window.unityNamespace.XMLHttpRequest,
                     s = GameGlobal.pluginEnv.customEnv.tjh || GameGlobal.pluginEnv.customEnv.wx;
                 window.Image = function () {

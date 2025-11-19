@@ -7,20 +7,20 @@ const tjTCPSocketErrorList = {};
 const tjTCPSocketMessageList = {};
 const getTCPSocketObject = getListObject(TCPSocketList, 'TCPSocket');
 let tjTCPSocketOnMessageCallback;
-function ESS_CreateTCPSocket() {
+function M233_CreateTCPSocket() {
     const obj = tj.createTCPSocket();
     const key = uid();
     TCPSocketList[key] = obj;
     return key;
 }
-function ESS_TCPSocketBindWifi(id, option) {
+function M233_TCPSocketBindWifi(id, option) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
     }
     obj.bindWifi(formatJsonStr(option));
 }
-function ESS_TCPSocketClose(id) {
+function M233_TCPSocketClose(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -28,28 +28,28 @@ function ESS_TCPSocketClose(id) {
     obj.close();
     delete TCPSocketList[id];
 }
-function ESS_TCPSocketConnect(id, option) {
+function M233_TCPSocketConnect(id, option) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
     }
     obj.connect(formatJsonStr(option));
 }
-function ESS_TCPSocketWriteString(id, data) {
+function M233_TCPSocketWriteString(id, data) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
     }
     obj.write(data);
 }
-function ESS_TCPSocketWriteBuffer(id, dataPtr, dataLength) {
+function M233_TCPSocketWriteBuffer(id, dataPtr, dataLength) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
     }
     obj.write(GameGlobal.Module.HEAPU8.buffer.slice(dataPtr, dataPtr + dataLength));
 }
-function ESS_TCPSocketOffBindWifi(id) {
+function M233_TCPSocketOffBindWifi(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -58,7 +58,7 @@ function ESS_TCPSocketOffBindWifi(id) {
         obj.offBindWifi(v);
     }, id);
 }
-function ESS_TCPSocketOffClose(id) {
+function M233_TCPSocketOffClose(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -67,7 +67,7 @@ function ESS_TCPSocketOffClose(id) {
         obj.offClose(v);
     }, id);
 }
-function ESS_TCPSocketOffConnect(id) {
+function M233_TCPSocketOffConnect(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -76,7 +76,7 @@ function ESS_TCPSocketOffConnect(id) {
         obj.offConnect(v);
     }, id);
 }
-function ESS_TCPSocketOffError(id) {
+function M233_TCPSocketOffError(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -85,7 +85,7 @@ function ESS_TCPSocketOffError(id) {
         obj.offError(v);
     }, id);
 }
-function ESS_TCPSocketOffMessage(id) {
+function M233_TCPSocketOffMessage(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -94,7 +94,7 @@ function ESS_TCPSocketOffMessage(id) {
         obj.offMessage(v);
     }, id);
 }
-function ESS_TCPSocketOnBindWifi(id) {
+function M233_TCPSocketOnBindWifi(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -102,7 +102,7 @@ function ESS_TCPSocketOnBindWifi(id) {
     const callback = onEventCallback(tjTCPSocketBindWifiList, '_TCPSocketOnBindWifiCallback', id, id);
     obj.onBindWifi(callback);
 }
-function ESS_TCPSocketOnClose(id) {
+function M233_TCPSocketOnClose(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -110,7 +110,7 @@ function ESS_TCPSocketOnClose(id) {
     const callback = onEventCallback(tjTCPSocketCloseList, '_TCPSocketOnCloseCallback', id, id);
     obj.onClose(callback);
 }
-function ESS_TCPSocketOnConnect(id) {
+function M233_TCPSocketOnConnect(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -118,7 +118,7 @@ function ESS_TCPSocketOnConnect(id) {
     const callback = onEventCallback(tjTCPSocketConnectList, '_TCPSocketOnConnectCallback', id, id);
     obj.onConnect(callback);
 }
-function ESS_TCPSocketOnError(id) {
+function M233_TCPSocketOnError(id) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -126,7 +126,7 @@ function ESS_TCPSocketOnError(id) {
     const callback = onEventCallback(tjTCPSocketErrorList, '_TCPSocketOnErrorCallback', id, id);
     obj.onError(callback);
 }
-function ESS_TCPSocketOnMessage(id, needInfo) {
+function M233_TCPSocketOnMessage(id, needInfo) {
     const obj = getTCPSocketObject(id);
     if (!obj) {
         return;
@@ -154,25 +154,25 @@ function ESS_TCPSocketOnMessage(id, needInfo) {
     tjTCPSocketMessageList[id].push(callback);
     obj.onMessage(callback);
 }
-function ESS_RegisterTCPSocketOnMessageCallback(callback) {
+function M233_RegisterTCPSocketOnMessageCallback(callback) {
     tjTCPSocketOnMessageCallback = callback;
 }
 export default {
-    ESS_CreateTCPSocket,
-    ESS_TCPSocketBindWifi,
-    ESS_TCPSocketClose,
-    ESS_TCPSocketConnect,
-    ESS_TCPSocketWriteString,
-    ESS_TCPSocketWriteBuffer,
-    ESS_TCPSocketOffBindWifi,
-    ESS_TCPSocketOffClose,
-    ESS_TCPSocketOffConnect,
-    ESS_TCPSocketOffError,
-    ESS_TCPSocketOffMessage,
-    ESS_TCPSocketOnBindWifi,
-    ESS_TCPSocketOnClose,
-    ESS_TCPSocketOnConnect,
-    ESS_TCPSocketOnError,
-    ESS_TCPSocketOnMessage,
-    ESS_RegisterTCPSocketOnMessageCallback,
+    M233_CreateTCPSocket,
+    M233_TCPSocketBindWifi,
+    M233_TCPSocketClose,
+    M233_TCPSocketConnect,
+    M233_TCPSocketWriteString,
+    M233_TCPSocketWriteBuffer,
+    M233_TCPSocketOffBindWifi,
+    M233_TCPSocketOffClose,
+    M233_TCPSocketOffConnect,
+    M233_TCPSocketOffError,
+    M233_TCPSocketOffMessage,
+    M233_TCPSocketOnBindWifi,
+    M233_TCPSocketOnClose,
+    M233_TCPSocketOnConnect,
+    M233_TCPSocketOnError,
+    M233_TCPSocketOnMessage,
+    M233_RegisterTCPSocketOnMessageCallback,
 };

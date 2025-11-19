@@ -7,11 +7,11 @@ using System.Linq;
 using System.Reflection;
 using UnityEditor;
 using UnityEngine;
-using ersansan.UosCdn;
+using m233.UosCdn;
 using Tuple = System.Tuple;
 using UnityEditor.Build.Profile;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal class ASConfigUI
     {
@@ -328,7 +328,7 @@ namespace ersansan.editor
         public static List<BuildProfile> GetAllMiniHostMiniGameSettings()
         {
             var miniHostProfiles = new List<BuildProfile>();
-            Type miniHostSettingsType = Type.GetType("ersansan.editor.MiniHostMiniGameSettings, ersansan.editor");
+            Type miniHostSettingsType = Type.GetType("m233.editor.MiniHostMiniGameSettings, m233.editor");
 
             string[] guids = AssetDatabase.FindAssets("t:BuildProfile");
 
@@ -415,7 +415,7 @@ namespace ersansan.editor
             var miniGameSettings = profile?.miniGameSettings;
             if (miniGameSettings == null) return false;
 
-            var miniHostSettingsType = Type.GetType("ersansan.editor.MiniHostMiniGameSettings, ersansan.editor");
+            var miniHostSettingsType = Type.GetType("m233.editor.MiniHostMiniGameSettings, m233.editor");
             if (miniHostSettingsType == null || !miniHostSettingsType.IsInstanceOfType(miniGameSettings))
                 return false;
 
@@ -425,7 +425,7 @@ namespace ersansan.editor
         
         void SaveCurrentUISettingsToWindow()
         {
-            Type buildWindowHelperType = Type.GetType("ersansan.editor.MiniHostBuildWindowHelper, ersansan.editor");
+            Type buildWindowHelperType = Type.GetType("m233.editor.MiniHostBuildWindowHelper, m233.editor");
             if (buildWindowHelperType == null) return;
 
             var setUOSCDNConfigMethod = buildWindowHelperType.GetMethod("SetUOSCDNConfig", BindingFlags.Public | BindingFlags.Static);
@@ -482,7 +482,7 @@ namespace ersansan.editor
 
         void HandleWindowSelection()
         {
-            Type buildWindowHelperType = Type.GetType("ersansan.editor.MiniHostBuildWindowHelper, ersansan.editor");
+            Type buildWindowHelperType = Type.GetType("m233.editor.MiniHostBuildWindowHelper, m233.editor");
             if (buildWindowHelperType == null) return;
 
             var getUOSCDNConfigMethod = buildWindowHelperType.GetMethod("GetUOSCDNConfig", BindingFlags.Public | BindingFlags.Static);

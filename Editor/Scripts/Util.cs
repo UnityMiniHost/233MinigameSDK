@@ -1,6 +1,6 @@
 #if  TUANJIE_2022_3_OR_NEWER
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public static class Util
     {

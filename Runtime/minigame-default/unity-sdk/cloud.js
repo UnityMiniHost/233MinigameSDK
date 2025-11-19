@@ -1,11 +1,11 @@
 import response from './response';
 import { formatJsonStr } from './utils';
 const CloudIDObject = {};
-function fixESSCallFunctionData(data) {
+function fixM233CallFunctionData(data) {
     
     for (const key in data) {
         if (typeof data[key] === 'object') {
-            fixESSCallFunctionData(data[key]);
+            fixM233CallFunctionData(data[key]);
         }
         else if (typeof data[key] === 'string' && CloudIDObject[data[key]]) {
             data[key] = CloudIDObject[data[key]];
@@ -13,13 +13,13 @@ function fixESSCallFunctionData(data) {
     }
 }
 export default {
-    ESSCallFunctionInit(conf) {
+    M233CallFunctionInit(conf) {
         const config = formatJsonStr(conf);
         tj.cloud.init(config);
     },
-    ESSCallFunction(name, data, conf, s, f, c) {
+    M233CallFunction(name, data, conf, s, f, c) {
         const d = JSON.parse(data);
-        fixESSCallFunctionData(d);
+        fixM233CallFunctionData(d);
         tj.cloud.callFunction({
             name,
             data: d,
@@ -27,7 +27,7 @@ export default {
             ...response.handlecloudCallFunction(s, f, c),
         });
     },
-    ESSCloudID(cloudId) {
+    M233CloudID(cloudId) {
         
         const res = tj.cloud.CloudID(cloudId);
         const r = JSON.stringify(res);

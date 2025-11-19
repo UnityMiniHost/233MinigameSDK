@@ -4,7 +4,7 @@ import { formatJsonStr, uid } from './utils';
 import { resumeWebAudio } from './audio/utils';
 const ads = {};
 export default {
-    ESSCreateBannerAd(conf) {
+    M233CreateBannerAd(conf) {
         const config = formatJsonStr(conf);
         config.style = JSON.parse(config.styleRaw || '{}');
         const ad = tj.createBannerAd(config);
@@ -33,7 +33,7 @@ export default {
         });
         return key;
     },
-    ESSCreateFixedBottomMiddleBannerAd(adUnitId, adIntervals, height) {
+    M233CreateFixedBottomMiddleBannerAd(adUnitId, adIntervals, height) {
         const info = tj.getSystemInfoSync();
         const ad = tj.createBannerAd({
             adUnitId,
@@ -75,7 +75,7 @@ export default {
         });
         return key;
     },
-    ESSCreateRewardedVideoAd(conf) {
+    M233CreateRewardedVideoAd(conf) {
         const config = formatJsonStr(conf);
         const ad = tj.createRewardedVideoAd(config);
         const key = uid();
@@ -114,7 +114,7 @@ export default {
         });
         return key;
     },
-    ESSCreateInterstitialAd(conf) {
+    M233CreateInterstitialAd(conf) {
         const config = formatJsonStr(conf);
         const ad = tj.createInterstitialAd(config);
         const key = uid();
@@ -141,7 +141,7 @@ export default {
         });
         return key;
     },
-    ESSCreateCustomAd(conf) {
+    M233CreateCustomAd(conf) {
         const config = formatJsonStr(conf);
         config.style = JSON.parse(config.styleRaw || '{}');
         const ad = tj.createCustomAd(config);
@@ -175,7 +175,7 @@ export default {
         });
         return key;
     },
-    ESSADStyleChange(id, key, value) {
+    M233ADStyleChange(id, key, value) {
         if (!ads[id]) {
             return false;
         }
@@ -184,7 +184,7 @@ export default {
         }
         ads[id].style[key] = value;
     },
-    ESSShowAd(id, succ, fail) {
+    M233ShowAd(id, succ, fail) {
         if (!ads[id]) {
             return false;
         }
@@ -201,7 +201,7 @@ export default {
             });
         });
     },
-    ESSShowAd2(id, branchId, branchDim, succ, fail) {
+    M233ShowAd2(id, branchId, branchDim, succ, fail) {
         if (!ads[id]) {
             return false;
         }
@@ -218,7 +218,7 @@ export default {
             });
         });
     },
-    ESSHideAd(id, succ, fail) {
+    M233HideAd(id, succ, fail) {
         if (!ads[id]) {
             return false;
         }
@@ -251,7 +251,7 @@ export default {
             ads[id].hide();
         }
     },
-    ESSADGetStyleValue(id, key) {
+    M233ADGetStyleValue(id, key) {
         if (!ads[id]) {
             return -1;
         }
@@ -260,14 +260,14 @@ export default {
         }
         return ads[id].style[key];
     },
-    ESSADDestroy(id) {
+    M233ADDestroy(id) {
         if (!ads[id]) {
             return false;
         }
         ads[id].destroy();
         delete ads[id];
     },
-    ESSADLoad(id, succ, fail) {
+    M233ADLoad(id, succ, fail) {
         if (!ads[id]) {
             return false;
         }
@@ -286,7 +286,7 @@ export default {
             }));
         });
     },
-    ESSReportShareBehavior(id, conf) {
+    M233ReportShareBehavior(id, conf) {
         if (!ads[id]) {
             return '{}';
         }

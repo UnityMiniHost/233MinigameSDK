@@ -1,6 +1,6 @@
 #if TUANJIE_2022_3_OR_NEWER
 
-namespace ersansan.UosCdn
+namespace m233.UosCdn
 {
     internal enum ASResourceType
     {

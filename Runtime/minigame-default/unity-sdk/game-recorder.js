@@ -4,12 +4,12 @@ const gameRecorderList = {};
 let tjGameRecorderList;
 const getObject = getListObject(gameRecorderList, 'gameRecorder');
 export default {
-    ESS_GetGameRecorder() {
+    M233_GetGameRecorder() {
         const id = uid();
         gameRecorderList[id] = tj.getGameRecorder();
         return id;
     },
-    ESS_GameRecorderOff(id, eventType) {
+    M233_GameRecorderOff(id, eventType) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -26,7 +26,7 @@ export default {
         }
         tjGameRecorderList[eventType] = {};
     },
-    ESS_GameRecorderOn(id, eventType) {
+    M233_GameRecorderOn(id, eventType) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -64,7 +64,7 @@ export default {
         }
         return '';
     },
-    ESS_GameRecorderStart(id, option) {
+    M233_GameRecorderStart(id, option) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -72,35 +72,35 @@ export default {
         const data = formatJsonStr(option);
         obj.start(data);
     },
-    ESS_GameRecorderAbort(id) {
+    M233_GameRecorderAbort(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.abort();
     },
-    ESS_GameRecorderPause(id) {
+    M233_GameRecorderPause(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.pause();
     },
-    ESS_GameRecorderResume(id) {
+    M233_GameRecorderResume(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.resume();
     },
-    ESS_GameRecorderStop(id) {
+    M233_GameRecorderStop(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.stop();
     },
-    ESS_OperateGameRecorderVideo(option) {
+    M233_OperateGameRecorderVideo(option) {
         if (typeof tj.operateGameRecorderVideo !== 'undefined') {
             const data = formatJsonStr(option);
             data.fail = (res) => {

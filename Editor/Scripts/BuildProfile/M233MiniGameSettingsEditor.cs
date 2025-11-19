@@ -5,9 +5,9 @@ using UnityEngine;
 using System.Collections.Generic;
 using System;
 
-namespace ersansan.editor
+namespace m233.editor
 {
-    public class MiniHostMiniGameSettingsEditor: MiniGameSettingsEditor
+    public class M233MiniGameSettingsEditor: MiniGameSettingsEditor
     {
         protected Vector2 scrollRoot;
         protected bool foldBaseInfo = true;

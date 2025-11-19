@@ -125,31 +125,31 @@ setTimeout(() => {
     storage.init();
 }, 0);
 export default {
-    ESSStorageGetIntSync(key, defaultValue) {
+    M233StorageGetIntSync(key, defaultValue) {
         return +(storage.getData(key, defaultValue) || '');
     },
-    ESSStorageSetIntSync(key, value) {
+    M233StorageSetIntSync(key, value) {
         storage.setData(key, value);
     },
-    ESSStorageGetFloatSync(key, defaultValue) {
+    M233StorageGetFloatSync(key, defaultValue) {
         return +(storage.getData(key, defaultValue) || '');
     },
-    ESSStorageSetFloatSync(key, value) {
+    M233StorageSetFloatSync(key, value) {
         storage.setData(key, value);
     },
-    ESSStorageGetStringSync(key, defaultValue) {
+    M233StorageGetStringSync(key, defaultValue) {
         return storage.getData(key, defaultValue) || '';
     },
-    ESSStorageSetStringSync(key, value) {
+    M233StorageSetStringSync(key, value) {
         storage.setData(key, value);
     },
-    ESSStorageDeleteAllSync() {
+    M233StorageDeleteAllSync() {
         storage.deleteAll();
     },
-    ESSStorageDeleteKeySync(key) {
+    M233StorageDeleteKeySync(key) {
         storage.deleteKey(key);
     },
-    ESSStorageHasKeySync(key) {
+    M233StorageHasKeySync(key) {
         return storage.getData(key, '') !== '';
     },
 };

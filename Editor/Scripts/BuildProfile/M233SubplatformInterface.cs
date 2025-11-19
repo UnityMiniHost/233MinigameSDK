@@ -7,27 +7,27 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using System.IO;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     [InitializeOnLoad]
-    public static class RegisterMiniHostSubplatformInterface
+    public static class RegisterM233SubplatformInterface
     {
-        static RegisterMiniHostSubplatformInterface()
+        static RegisterM233SubplatformInterface()
         {
-            MiniGameSubplatformManager.RegisterSubplatform(new MiniHostSubplatformInterface());
+            MiniGameSubplatformManager.RegisterSubplatform(new M233SubplatformInterface());
         }
     }
 
-    public class MiniHostSubplatformInterface: MiniGameSubplatformInterface
+    public class M233SubplatformInterface: MiniGameSubplatformInterface
     {
         public override string GetSubplatformName()
         {
-            return "MiniHost:小游戏宿主";
+            return "Ersansan:233小游戏";
         }
 
         public override MiniGameSettings GetSubplatformSettings()
         {
-            return new MiniHostMiniGameSettings(new MiniHostMiniGameSettingsEditor());
+            return new M233MiniGameSettings(new M233MiniGameSettingsEditor());
         }
         
         public override string GetSubplatformLink()
@@ -46,7 +46,7 @@ namespace ersansan.editor
             if (buildProfile != null)
             {
                 PlayerSettings playerSettings = buildProfile.playerSettings;
-                MiniHostMiniGameSettings settings = buildProfile.miniGameSettings as MiniHostMiniGameSettings;
+                M233MiniGameSettings settings = buildProfile.miniGameSettings as M233MiniGameSettings;
 
                 // Global PlayerSettings
                 ColorSpace colorSpace = PlayerSettings.colorSpace;
@@ -143,11 +143,11 @@ namespace ersansan.editor
                 return BuildMiniGameError.PlayerBuildFailed;
             }
             
-            MiniHostMiniGameSettings settings = profile.miniGameSettings as MiniHostMiniGameSettings;
+            M233MiniGameSettings settings = profile.miniGameSettings as M233MiniGameSettings;
             if (settings is not null)
             {
                 var selection = Selection.objects;
-                ESSEditorScriptObject config = settings.ToESSEditorScriptObject();
+                M233EditorScriptObject config = settings.ToM233EditorScriptObject();
                 
                 if (string.IsNullOrEmpty(config.ProjectConf.buildVersion) && string.IsNullOrEmpty(Application.version))
                 {
@@ -156,7 +156,7 @@ namespace ersansan.editor
                 }
                 
                 config.buildOptions = options;
-                if (ESSConvertCore.DoExport(config) == ESSConvertCore.ESSExportError.SUCCEED)
+                if (M233ConvertCore.DoExport(config) == M233ConvertCore.M233ExportError.SUCCEED)
                 {
                     var zipped = Path.Combine(settings.ProjectConf.DST, "game.zip");
                     UnityUtil.ZipGame(zipped, Path.Combine(settings.ProjectConf.DST, "minigame"));
@@ -170,7 +170,7 @@ namespace ersansan.editor
             }
             else
             {
-                Debug.Log("miniHostMiniGameSettingsEditor is null");
+                Debug.Log("M233MiniGameSettingsEditor is null");
             }
             return BuildMiniGameError.Succeeded;
         }

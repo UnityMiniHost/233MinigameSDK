@@ -4,11 +4,11 @@ using UnityEditor.PackageManager.Requests;
 using UnityEngine;
 using System;
 
-namespace ersansan.editor
+namespace m233.editor
 {
 	public class PackageUpdateManager
 	{
-		private const string packageName = "cn.tuanjie.ersansan";
+		private const string packageName = "cn.tuanjie.m233";
 
 		private static ListRequest listRequest;
 		private static SearchRequest searchRequest;
@@ -17,7 +17,7 @@ namespace ersansan.editor
 		private static bool isChecked = false;
 
 		private static string currentVersion = null;
-		private static string latestVersion = null;
+		//private static string latestVersion = null;
 
 		public static int CompareVersions(string v1, string v2)
 		{

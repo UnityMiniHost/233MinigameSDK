@@ -60,10 +60,10 @@ function stopHookUnityRender() {
     textureObject = null;
 }
 export default {
-    ESSDataContextPostMessage(msg) {
+    M233DataContextPostMessage(msg) {
         getOpenDataContext().postMessage(msg);
     },
-    ESSShowOpenData(id, x, y, width, height) {
+    M233ShowOpenData(id, x, y, width, height) {
         if (width <= 0 || height <= 0) {
             console.error('[unity-sdk]: WXShowOpenData要求 width 和 height 参数必须大于0');
         }
@@ -83,7 +83,7 @@ export default {
         textureId = id;
         startHookUnityRender();
     },
-    ESSHideOpenData() {
+    M233HideOpenData() {
         getOpenDataContext().postMessage({
             type: 'WXDestroy',
         });

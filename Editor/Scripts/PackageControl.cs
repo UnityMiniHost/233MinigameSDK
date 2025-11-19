@@ -6,7 +6,7 @@ using UnityEngine;
 using System.IO;
 using System.Text.RegularExpressions;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public class PackageControl
     {

@@ -6,7 +6,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.Events;
 using UnityEngine.UI;
 
-using ersansan;
+using m233;
 
 using Touch = UnityEngine.Touch;
 
@@ -22,7 +22,7 @@ internal class TouchData
  * 通过设置StandaloneInputModule.inputOverride的方式来实现
 */
 [RequireComponent(typeof(StandaloneInputModule))]
-public class ESSTouchInputOverride : BaseInput
+public class M233TouchInputOverride : BaseInput
 {
     private bool _isInitWechatSDK;
     private readonly List<TouchData> _touches = new List<TouchData>();
@@ -37,7 +37,7 @@ public class ESSTouchInputOverride : BaseInput
     protected override void OnEnable()
     {
         base.OnEnable();
-        if (string.IsNullOrEmpty(ESS.GetSystemInfoSync().platform)) return;
+        if (string.IsNullOrEmpty(M233.GetSystemInfoSync().platform)) return;
         InitWechatTouchEvents();
         if (_standaloneInputModule)
         {
@@ -59,7 +59,7 @@ public class ESSTouchInputOverride : BaseInput
     {
         if (!_isInitWechatSDK)
         {
-            ESS.InitSDK((code) =>
+            M233.InitSDK((code) =>
             {
                 _isInitWechatSDK = true;
                 RegisterWechatTouchEvents();
@@ -73,18 +73,18 @@ public class ESSTouchInputOverride : BaseInput
 
     private void RegisterWechatTouchEvents()
     {
-        ESS.OnTouchStart(OnTjTouchStart);
-        ESS.OnTouchMove(OnTjTouchMove);
-        ESS.OnTouchEnd(OnTjTouchEnd);
-        ESS.OnTouchCancel(OnTjTouchCancel);
+        M233.OnTouchStart(OnTjTouchStart);
+        M233.OnTouchMove(OnTjTouchMove);
+        M233.OnTouchEnd(OnTjTouchEnd);
+        M233.OnTouchCancel(OnTjTouchCancel);
     }
 
     private void UnregisterWechatTouchEvents()
     {
-        ESS.OffTouchStart(OnTjTouchStart);
-        ESS.OffTouchMove(OnTjTouchMove);
-        ESS.OffTouchEnd(OnTjTouchEnd);
-        ESS.OffTouchCancel(OnTjTouchCancel);
+        M233.OffTouchStart(OnTjTouchStart);
+        M233.OffTouchMove(OnTjTouchMove);
+        M233.OffTouchEnd(OnTjTouchEnd);
+        M233.OffTouchCancel(OnTjTouchCancel);
     }
 
     private void OnTjTouchStart(OnTouchStartListenerResult touchEvent)

@@ -7,11 +7,11 @@ using System.Net;
 using System.Net.Security;
 using System.Text;
 using System.Threading.Tasks;
-using ersansan.editor;
+using m233.editor;
 using UnityEditor;
 using UnityEngine;
 
-namespace ersansan.UosCdn
+namespace m233.UosCdn
 {
     [InitializeOnLoad]
     internal class ServerCertificateSetup

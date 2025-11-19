@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal class ASMainWindow : EditorWindow
     {

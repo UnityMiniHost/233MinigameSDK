@@ -1,5 +1,5 @@
 {
-    "name": "ersansaneditor",
+    "name": "m233.editor",
     "rootNamespace": "",
     "references": [
         "Unity.InternalAPIEditorBridge.009"
@@ -11,8 +11,8 @@
     "allowUnsafeCode": false,
     "overrideReferences": false,
     "precompiledReferences": [
-        "unity.ersansanzxing.dll",
-        "ersansanLitJson.dll",
+        "unity.m233.zxing.dll",
+        "m233.LitJson.dll",
         "Newtonsoft.Json.dll",
         "Mono.Cecil.dll",
         "Mono.Cecil.Pdb.dll",

@@ -56,7 +56,7 @@ checkVersion().then((enable) => {
                     document,
                     canvas,
                     events: GameGlobal.events,
-                    ESSWASMSDK: GameGlobal.ESSWASMSDK,
+                    M233WASMSDK: GameGlobal.M233WASMSDK,
                 },
                 coverviewCustomized: $COVERVIEW_CUSTOMIZED
             }).default;
@@ -189,7 +189,7 @@ checkVersion().then((enable) => {
         // 开始执行游戏启动流程
         gameManager.startGame();
         GameGlobal.manager = gameManager;
-        GameGlobal.events.on('launchOperaPushMsgToWasm', (callback, args) => GameGlobal.ESSWASMSDK.ESSLaunchOperaBridgeToC(callback, args));
+        GameGlobal.events.on('launchOperaPushMsgToWasm', (callback, args) => GameGlobal.M233WASMSDK.M233LaunchOperaBridgeToC(callback, args));
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
         GameGlobal.events.on('createWorker', (worker) => {
             // worker created

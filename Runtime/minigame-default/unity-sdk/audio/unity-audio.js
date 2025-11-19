@@ -959,7 +959,7 @@ export default {
         if (!WEBAudio.audioContext || WEBAudio.audioWebEnabled === 0) {
             return;
         }
-        ESSWASMSDK._JS_Sound_Stop(channelInstance, 0);
+        M233WASMSDK._JS_Sound_Stop(channelInstance, 0);
         const soundClip = WEBAudio.audioInstances[bufferInstance];
         const channel = WEBAudio.audioInstances[channelInstance];
         if (soundClip && soundClip.url) {

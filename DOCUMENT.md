@@ -1,17 +1,17 @@
 # 233小游戏 C# api 接口文档
 ## 系统
-### ESS.env
+### M233.env
 
 #### 功能描述
-Gets 小游戏宿主提供了一个用户文件目录给开发者，开发者对这个目录有完全自由的读写权限。通过 ESS.env.USER_DATA_PATH 可以获取到这个目录的路径。
+Gets 小游戏宿主提供了一个用户文件目录给开发者，开发者对这个目录有完全自由的读写权限。通过 M233.env.USER_DATA_PATH 可以获取到这个目录的路径。
 
-### ESS.CanIUse
+### M233.CanIUse
 
 #### 功能描述
 
-判断当前基础库是否支持某个ESS API
+判断当前基础库是否支持某个M233 API
 
-例如想要判断当前基础库ESS.ReportScene是否可用，可以用ESS.CanIUse("ReportScene")来判断
+例如想要判断当前基础库M233.ReportScene是否可用，可以用M233.CanIUse("ReportScene")来判断
 
 #### 返回值
 
@@ -25,13 +25,13 @@ Gets 小游戏宿主提供了一个用户文件目录给开发者，开发者对
 
 
 ## cloud
-### ESS.cloud
+### M233.cloud
 #### 功能描述
 Gets 云函数
 
 ## 初始化SDK
 
-### ESS.InitSDK
+### M233.InitSDK
 
 #### 功能描述
 
@@ -46,13 +46,13 @@ Gets 云函数
 
 ## 数据上报
 
-### ESS.ReportGameStart
+### M233.ReportGameStart
 
 #### 功能描述
 
 游戏开始运行时上报
 
-### ESS.ReportGameSceneError
+### M233.ReportGameSceneError
 
 #### 功能描述
 
@@ -68,7 +68,7 @@ Gets 云函数
 | extJsonStr | string | 上报的额外信息，json序列化字符串 |
 
 
-### ESS.WriteLog
+### M233.WriteLog
 
 #### 功能描述
 
@@ -81,7 +81,7 @@ Gets 云函数
 | str | string | log信息 |
 
 
-### ESS.WriteWarn
+### M233.WriteWarn
 
 #### 功能描述
 
@@ -94,9 +94,9 @@ Gets 云函数
 | str | string | warn信息 |
 
 
-### ESS.HideLoadingPage
+### M233.HideLoadingPage
 
-### ESS.PreloadConcurrent
+### M233.PreloadConcurrent
 
 #### 功能描述
 
@@ -109,7 +109,7 @@ Gets 云函数
 | count | int | 并发数，取值范围[1, 10] |
 
 
-### ESS.ReportUserBehaviorBranchAnalytics
+### M233.ReportUserBehaviorBranchAnalytics
 
 #### 功能描述
 
@@ -126,7 +126,7 @@ Gets 云函数
 
 ## 本地存储
 
-### ESS.StorageSetIntSync
+### M233.StorageSetIntSync
 
 #### 功能描述
 同步设置int型数据存储
@@ -139,7 +139,7 @@ Gets 云函数
 | value | int |  |
 
 
-### ESS.StorageGetIntSync
+### M233.StorageGetIntSync
 
 #### 功能描述
 同步获取之前设置过的int型数据
@@ -156,7 +156,7 @@ Gets 云函数
 | defaultValue | int | 默认值 |
 
 
-### ESS.StorageSetStringSync
+### M233.StorageSetStringSync
 
 #### 功能描述
 同步设置string型数据存储
@@ -169,7 +169,7 @@ Gets 云函数
 | value | string |  |
 
 
-### ESS.StorageGetStringSync
+### M233.StorageGetStringSync
 #### 功能描述
 同步获取之前设置过的string型数据
 
@@ -185,7 +185,7 @@ Gets 云函数
 | defaultValue | string | 默认值 |
 
 
-### ESS.StorageSetFloatSync
+### M233.StorageSetFloatSync
 
 #### 功能描述
 
@@ -200,7 +200,7 @@ Gets 云函数
 | value | float | 数值 |
 
 
-### ESS.StorageGetFloatSync
+### M233.StorageGetFloatSync
 
 #### 功能描述
 同步获取之前设置过的float型数据
@@ -218,12 +218,12 @@ Gets 云函数
 | defaultValue | float | 默认值 |
 
 
-### ESS.StorageDeleteAllSync
+### M233.StorageDeleteAllSync
 
 #### 功能描述
 同步删除所有数据
 
-### ESS.StorageDeleteKeySync
+### M233.StorageDeleteKeySync
 
 #### 功能描述
 同步删除对应一个key的数据
@@ -235,7 +235,7 @@ Gets 云函数
 | key | string | 键名 |
 
 
-### ESS.StorageHasKeySync
+### M233.StorageHasKeySync
 
 #### 功能描述
 判断一个key是否有值
@@ -253,7 +253,7 @@ Gets 云函数
 
 ## 用户信息
 
-### ESS.CreateUserInfoButton
+### M233.CreateUserInfoButton
 
 #### 功能描述
 
@@ -261,7 +261,7 @@ Gets 云函数
 
 #### 返回值
 
- ESSUserInfoButton
+ M233UserInfoButton
 
 #### 参数
 
@@ -277,7 +277,7 @@ Gets 云函数
 
 ## 分享转发
 
-### ESS.OnShareAppMessage
+### M233.OnShareAppMessage
 
 #### 功能描述
 
@@ -287,13 +287,13 @@ Gets 云函数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| defaultParam | ESSShareAppMessageParam | 默认的设置内容 |
-| action | Action\<Action\<ESSShareAppMessageParam\>\> | 用户点击右上角菜单的「转发」按钮时触发的事件的回调函数，请在回调后三秒内，触发 Action<ESSShareAppMessageParam>返回设置的内容,否则会使用 defaultParam |
+| defaultParam | M233ShareAppMessageParam | 默认的设置内容 |
+| action | Action\<Action\<M233ShareAppMessageParam\>\> | 用户点击右上角菜单的「转发」按钮时触发的事件的回调函数，请在回调后三秒内，触发 Action<M233ShareAppMessageParam>返回设置的内容,否则会使用 defaultParam |
 
 
 ## 广告
 
-### ESS.CreateBannerAd
+### M233.CreateBannerAd
 
 #### 功能描述
 
@@ -301,16 +301,16 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSBannerAd，对banner广告做操作的对象
+ M233BannerAd，对banner广告做操作的对象
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateBannerAdParam | param各字段说明详见ESSCreateBannerAdParam |
+| param | M233CreateBannerAdParam | param各字段说明详见M233CreateBannerAdParam |
 
 
-### ESS.CreateFixedBottomMiddleBannerAd
+### M233.CreateFixedBottomMiddleBannerAd
 
 #### 功能描述
 
@@ -318,7 +318,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSBannerAd，对banner广告做操作的对象
+ M233BannerAd，对banner广告做操作的对象
 
 #### 参数
 
@@ -329,7 +329,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 | height | int | 要固定的高度 |
 
 
-### ESS.CreateRewardedVideoAd
+### M233.CreateRewardedVideoAd
 
 #### 功能描述
 
@@ -337,16 +337,16 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSRewardedVideoAd，广告操作对象
+ M233RewardedVideoAd，广告操作对象
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateRewardedVideoAdParam |  |
+| param | M233CreateRewardedVideoAdParam |  |
 
 
-### ESS.CreateInterstitialAd
+### M233.CreateInterstitialAd
 
 #### 功能描述
 
@@ -354,16 +354,16 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSInterstitialAd，广告操作对象
+ M233InterstitialAd，广告操作对象
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateInterstitialAdParam |  |
+| param | M233CreateInterstitialAdParam |  |
 
 
-### ESS.CreateCustomAd
+### M233.CreateCustomAd
 
 #### 功能描述
 
@@ -371,18 +371,18 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSCustomAd，广告操作对象
+ M233CustomAd，广告操作对象
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateCustomAdParam |  |
+| param | M233CreateCustomAdParam |  |
 
 
 ## 游戏对局回放
 
-### ESS.GetGameRecorder
+### M233.GetGameRecorder
 
 #### 功能描述
 
@@ -394,11 +394,11 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSGameRecorder
+ M233GameRecorder
 
 ## 相机
 
-### ESS.CreateCamera
+### M233.CreateCamera
 
 #### 功能描述
 
@@ -406,7 +406,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSCamera
+ M233Camera
 
 #### 参数
 
@@ -417,7 +417,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 ## 录音
 
-### ESS.GetRecorderManager
+### M233.GetRecorderManager
 
 #### 功能描述
 
@@ -425,26 +425,26 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSRecorderManager
+ M233RecorderManager
 
 ## 社交组件
 
-### ESS.CreateMiniGameChat
+### M233.CreateMiniGameChat
 
 #### 返回值
 
- ESSChat
+ M233Chat
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| options | ESSChatOptions |  |
+| options | M233ChatOptions |  |
 
 
 ## 上传文件
 
-### ESS.UploadFile
+### M233.UploadFile
 
 #### 功能描述
 
@@ -452,7 +452,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 #### 返回值
 
- ESSUploadTask
+ M233UploadTask
 
 #### 参数
 
@@ -463,7 +463,7 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 
 ## 文件
 
-### ESS.GetFileSystemManager
+### M233.GetFileSystemManager
 
 #### 功能描述
 
@@ -472,17 +472,17 @@ banner 广告组件。banner 广告组件是一个原生组件，层级比普通
 ```cs
 // 在本地用户文件目录下创建一个文件 share.jpg,文件名可以自己随便取，写入内容为图片二进制内容 bytes
 
-var fs = ESS.GetFileSystemManager();
-fs.WriteFileSync(ESS.env.USER_DATA_PATH+"/share.jpg", bytes);
+var fs = M233.GetFileSystemManager();
+fs.WriteFileSync(M233.env.USER_DATA_PATH+"/share.jpg", bytes);
 ```
 
 #### 返回值
 
- ESSFileSystemManager
+ M233FileSystemManager
 
 ## 开放数据域，关系链，排行榜这一类
 
-### ESS.GetOpenDataContext
+### M233.GetOpenDataContext
 
 #### 功能描述
 
@@ -490,9 +490,9 @@ fs.WriteFileSync(ESS.env.USER_DATA_PATH+"/share.jpg", bytes);
 
 #### 返回值
 
- ESSOpenDataContext，开放数据域对象
+ M233OpenDataContext，开放数据域对象
 
-### ESS.ShowOpenData
+### M233.ShowOpenData
 
 #### 功能描述
 
@@ -509,7 +509,7 @@ fs.WriteFileSync(ESS.env.USER_DATA_PATH+"/share.jpg", bytes);
 | height | int | 占位对应的高度 |
 
 
-### ESS.HideOpenData
+### M233.HideOpenData
 
 #### 功能描述
 
@@ -517,15 +517,15 @@ fs.WriteFileSync(ESS.env.USER_DATA_PATH+"/share.jpg", bytes);
 
 ## 音频
 
-### ESS.CreateInnerAudioContext
+### M233.CreateInnerAudioContext
 
 #### 功能描述
 
-InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实例。注意，音频播放过程中，可能被系统中断，可通过 ESS.OnAudioInterruptionBegin、ESS.OnAudioInterruptionEnd事件来处理这种情况。
+InnerAudioContext 实例，可通过 M233.CreateInnerAudioContext 接口获取实例。注意，音频播放过程中，可能被系统中断，可通过 M233.OnAudioInterruptionBegin、M233.OnAudioInterruptionEnd事件来处理这种情况。
 
 #### 返回值
 
- ESSInnerAudioContext
+ M233InnerAudioContext
 
 #### 参数
 
@@ -534,7 +534,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 | param | InnerAudioContextParam |  |
 
 
-### ESS.PreDownloadAudios
+### M233.PreDownloadAudios
 
 #### 功能描述
 
@@ -550,7 +550,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
 ## 视频
 
-### ESS.CreateVideo
+### M233.CreateVideo
 
 #### 功能描述
 
@@ -558,18 +558,18 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
 #### 返回值
 
- ESSVideo
+ M233Video
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateVideoParam |  |
+| param | M233CreateVideoParam |  |
 
 
 ## 性能
 
-### ESS.GetTotalMemorySize
+### M233.GetTotalMemorySize
 
 #### 功能描述
 
@@ -579,7 +579,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetTotalStackSize
+### M233.GetTotalStackSize
 
 #### 功能描述
 
@@ -589,7 +589,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetStaticMemorySize
+### M233.GetStaticMemorySize
 
 #### 功能描述
 
@@ -599,7 +599,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetDynamicMemorySize
+### M233.GetDynamicMemorySize
 
 #### 功能描述
 
@@ -609,7 +609,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetUsedMemorySize
+### M233.GetUsedMemorySize
 
 #### 功能描述
 
@@ -619,7 +619,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetUnAllocatedMemorySize
+### M233.GetUnAllocatedMemorySize
 
 #### 功能描述
 
@@ -629,15 +629,15 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.LogUnityHeapMem
+### M233.LogUnityHeapMem
 
 #### 功能描述
 
 打印UnityHeap内存
 
-## ESSAssetBundle
+## M233AssetBundle
 
-### ESS.GetBundleNumberInMemory
+### M233.GetBundleNumberInMemory
 
 #### 功能描述
 
@@ -647,7 +647,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetBundleNumberOnDisk
+### M233.GetBundleNumberOnDisk
 
 #### 功能描述
 
@@ -657,7 +657,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetBundleSizeInMemory
+### M233.GetBundleSizeInMemory
 
 #### 功能描述
 
@@ -667,7 +667,7 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.GetBundleSizeOnDisk
+### M233.GetBundleSizeOnDisk
 
 #### 功能描述
 
@@ -677,13 +677,13 @@ InnerAudioContext 实例，可通过 ESS.CreateInnerAudioContext 接口获取实
 
  uint
 
-### ESS.OpenProfileStats
+### M233.OpenProfileStats
 
 #### 功能描述
 
 打开性能面板
 
-### ESS.ProfilingMemoryDump
+### M233.ProfilingMemoryDump
 
 #### 功能描述
 
@@ -691,7 +691,7 @@ ProfilingMemory内存Dump
 
 ## 调试
 
-### ESS.LogManagerDebug
+### M233.LogManagerDebug
 
 #### 功能描述
 
@@ -704,7 +704,7 @@ ProfilingMemory内存Dump
 | str | string |  |
 
 
-### ESS.LogManagerInfo
+### M233.LogManagerInfo
 
 #### 功能描述
 
@@ -717,7 +717,7 @@ ProfilingMemory内存Dump
 | str | string |  |
 
 
-### ESS.LogManagerLog
+### M233.LogManagerLog
 
 #### 功能描述
 
@@ -730,7 +730,7 @@ ProfilingMemory内存Dump
 | str | string |  |
 
 
-### ESS.LogManagerWarn
+### M233.LogManagerWarn
 
 #### 功能描述
 
@@ -745,7 +745,7 @@ ProfilingMemory内存Dump
 
 ## 云测试
 
-### ESS.IsCloudTest
+### M233.IsCloudTest
 
 #### 功能描述
 
@@ -757,7 +757,7 @@ ProfilingMemory内存Dump
 
 ## 清理文件缓存
 
-### ESS.CleanAllFileCache
+### M233.CleanAllFileCache
 
 #### 功能描述
 
@@ -770,7 +770,7 @@ ProfilingMemory内存Dump
 | action | Action\<bool\> |  |
 
 
-### ESS.CleanFileCache
+### M233.CleanFileCache
 
 #### 功能描述
 
@@ -784,7 +784,7 @@ ProfilingMemory内存Dump
 | action | Action\<ReleaseResult\> |  |
 
 
-### ESS.RemoveFile
+### M233.RemoveFile
 
 #### 功能描述
 
@@ -798,11 +798,11 @@ ProfilingMemory内存Dump
 | action | Action\<bool\> |  |
 
 
-### ESS.PluginCachePath
+### M233.PluginCachePath
 #### 功能描述
 Gets bundle、纹理等自动缓存的目录
 
-### ESS.GetCachePath
+### M233.GetCachePath
 
 #### 功能描述
 
@@ -819,7 +819,7 @@ Gets bundle、纹理等自动缓存的目录
 | url | string |  |
 
 
-### ESS.OnLaunchProgress
+### M233.OnLaunchProgress
 
 #### 功能描述
 
@@ -832,11 +832,11 @@ Gets bundle、纹理等自动缓存的目录
 | action | Action\<LaunchEvent\> |  |
 
 
-### ESS.UncaughtException
+### M233.UncaughtException
 
 ## 交互
 
-### ESS.CreateGameClubButton
+### M233.CreateGameClubButton
 
 #### 功能描述
 
@@ -844,18 +844,18 @@ Gets bundle、纹理等自动缓存的目录
 
 #### 返回值
 
- ESSGameClubButton
+ M233GameClubButton
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSCreateGameClubButtonParam |  |
+| param | M233CreateGameClubButtonParam |  |
 
 
 ## 隐私协议弹窗
 
-### ESS.OnNeedPrivacyAuthorization
+### M233.OnNeedPrivacyAuthorization
 
 #### 功能描述
 
@@ -868,11 +868,11 @@ Gets bundle、纹理等自动缓存的目录
 | res | Action\<string\> |  |
 
 
-### ESS.PrivacyAuthorizeResolve
+### M233.PrivacyAuthorizeResolve
 
 #### 功能描述
 
-由于C#侧无法直接返回JS绑定函数，所以新增一个API专门用于在ESS.OnNeedPrivacyAuthorization的回调内调用
+由于C#侧无法直接返回JS绑定函数，所以新增一个API专门用于在M233.OnNeedPrivacyAuthorization的回调内调用
 
 #### 参数
 
@@ -883,7 +883,7 @@ Gets bundle、纹理等自动缓存的目录
 
 ## 插件配置
 
-### ESS.SetDataCDN
+### M233.SetDataCDN
 
 #### 参数
 
@@ -892,7 +892,7 @@ Gets bundle、纹理等自动缓存的目录
 | path | string |  |
 
 
-### ESS.SetPreloadList
+### M233.SetPreloadList
 
 #### 参数
 
@@ -901,7 +901,7 @@ Gets bundle、纹理等自动缓存的目录
 | paths | string[] |  |
 
 
-### ESS.GetESSFont
+### M233.GetM233Font
 
 #### 功能描述
 
@@ -917,15 +917,15 @@ Gets bundle、纹理等自动缓存的目录
 
 ## 启动剧情交互相关
 
-### ESS.GetLaunchOperaHandler
+### M233.GetLaunchOperaHandler
 
 #### 返回值
 
- ESSLaunchOpera
+ M233LaunchOpera
 
 ## Touch
 
-### ESS.OnTouchCancel
+### M233.OnTouchCancel
 
 #### 功能描述
 
@@ -942,7 +942,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OffTouchCancel
+### M233.OffTouchCancel
 
 #### 参数
 
@@ -951,7 +951,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OnTouchEnd
+### M233.OnTouchEnd
 
 #### 功能描述
 
@@ -968,7 +968,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OffTouchEnd
+### M233.OffTouchEnd
 
 #### 参数
 
@@ -977,7 +977,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OnTouchMove
+### M233.OnTouchMove
 
 #### 功能描述
 
@@ -996,7 +996,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OffTouchMove
+### M233.OffTouchMove
 
 #### 参数
 
@@ -1005,7 +1005,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OnTouchStart
+### M233.OnTouchStart
 
 #### 功能描述
 
@@ -1022,7 +1022,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnTouchStartListenerResult\> |  |
 
 
-### ESS.OffTouchStart
+### M233.OffTouchStart
 
 #### 参数
 
@@ -1033,7 +1033,7 @@ Gets bundle、纹理等自动缓存的目录
 
 ## TCPSocket
 
-### ESS.CreateTCPSocket
+### M233.CreateTCPSocket
 
 #### 功能描述
 
@@ -1051,11 +1051,11 @@ Gets bundle、纹理等自动缓存的目录
 
 #### 返回值
 
- ESSTCPSocket
+ M233TCPSocket
 
 ## UDPSocket
 
-### ESS.CreateUDPSocket
+### M233.CreateUDPSocket
 
 #### 功能描述
 
@@ -1063,9 +1063,9 @@ Gets bundle、纹理等自动缓存的目录
 
 #### 返回值
 
- ESSUDPSocket
+ M233UDPSocket
 
-### ESS.OnBLECharacteristicValueChange
+### M233.OnBLECharacteristicValueChange
 
 #### 功能描述
 
@@ -1078,11 +1078,11 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnBLECharacteristicValueChangeListenerResult\> |  |
 
 
-### ESS.OffBLECharacteristicValueChange
+### M233.OffBLECharacteristicValueChange
 
 ## 陀螺仪
 
-### ESS.StartGyroscope
+### M233.StartGyroscope
 
 #### 功能描述
 
@@ -1095,7 +1095,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | StartGyroscopeOption |  |
 
 
-### ESS.StopGyroscope
+### M233.StopGyroscope
 
 #### 功能描述
 
@@ -1108,7 +1108,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | StopGyroscopeOption |  |
 
 
-### ESS.OnGyroscopeChange
+### M233.OnGyroscopeChange
 
 #### 功能描述
 
@@ -1121,7 +1121,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnGyroscopeChangeListenerResult\> |  |
 
 
-### ESS.OffGyroscopeChange
+### M233.OffGyroscopeChange
 
 #### 参数
 
@@ -1130,7 +1130,7 @@ Gets bundle、纹理等自动缓存的目录
 | result | Action\<OnGyroscopeChangeListenerResult\> |  |
 
 
-### ESS.SetDevicePixelRatio
+### M233.SetDevicePixelRatio
 
 #### 功能描述
 
@@ -1144,7 +1144,7 @@ Gets bundle、纹理等自动缓存的目录
 
 ## 其它功能
 
-### ESS.AddCard
+### M233.AddCard
 
 #### 功能描述
 
@@ -1161,7 +1161,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | AddCardOption |  |
 
 
-### ESS.AuthPrivateMessage
+### M233.AuthPrivateMessage
 
 #### 功能描述
 
@@ -1174,7 +1174,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | AuthPrivateMessageOption |  |
 
 
-### ESS.Authorize
+### M233.Authorize
 
 #### 功能描述
 
@@ -1193,7 +1193,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | AuthorizeOption |  |
 
 
-### ESS.CheckIsAddedToMyMiniProgram
+### M233.CheckIsAddedToMyMiniProgram
 
 #### 功能描述
 
@@ -1206,7 +1206,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CheckIsAddedToMyMiniProgramOption |  |
 
 
-### ESS.CheckSession
+### M233.CheckSession
 
 #### 功能描述
 
@@ -1221,7 +1221,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CheckSessionOption |  |
 
 
-### ESS.ChooseImage
+### M233.ChooseImage
 
 #### 功能描述
 
@@ -1234,7 +1234,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | ChooseImageOption |  |
 
 
-### ESS.ChooseMedia
+### M233.ChooseMedia
 
 #### 功能描述
 
@@ -1247,7 +1247,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | ChooseMediaOption |  |
 
 
-### ESS.ChooseMessageFile
+### M233.ChooseMessageFile
 
 #### 功能描述
 
@@ -1260,7 +1260,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | ChooseMessageFileOption |  |
 
 
-### ESS.CloseBLEConnection
+### M233.CloseBLEConnection
 
 #### 功能描述
 
@@ -1273,7 +1273,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CloseBLEConnectionOption |  |
 
 
-### ESS.CloseBluetoothAdapter
+### M233.CloseBluetoothAdapter
 
 #### 功能描述
 
@@ -1286,7 +1286,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CloseBluetoothAdapterOption |  |
 
 
-### ESS.CompressImage
+### M233.CompressImage
 
 #### 功能描述
 
@@ -1299,7 +1299,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CompressImageOption |  |
 
 
-### ESS.CreateBLEConnection
+### M233.CreateBLEConnection
 
 #### 功能描述
 
@@ -1322,7 +1322,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CreateBLEConnectionOption |  |
 
 
-### ESS.CreateBLEPeripheralServer
+### M233.CreateBLEPeripheralServer
 
 #### 功能描述
 
@@ -1335,7 +1335,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | CreateBLEPeripheralServerOption |  |
 
 
-### ESS.ExitMiniProgram
+### M233.ExitMiniProgram
 
 #### 功能描述
 
@@ -1348,7 +1348,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | ExitMiniProgramOption |  |
 
 
-### ESS.ExitVoIPChat
+### M233.ExitVoIPChat
 
 #### 功能描述
 
@@ -1361,7 +1361,7 @@ Gets bundle、纹理等自动缓存的目录
 | option | ExitVoIPChatOption |  |
 
 
-### ESS.FaceDetect
+### M233.FaceDetect
 
 #### 功能描述
 
@@ -1376,7 +1376,7 @@ mock，无法使用
 | option | FaceDetectOption |  |
 
 
-### ESS.GetAvailableAudioSources
+### M233.GetAvailableAudioSources
 
 #### 功能描述
 
@@ -1389,7 +1389,7 @@ mock，无法使用
 | option | GetAvailableAudioSourcesOption |  |
 
 
-### ESS.GetBLEDeviceCharacteristics
+### M233.GetBLEDeviceCharacteristics
 
 #### 功能描述
 
@@ -1402,7 +1402,7 @@ mock，无法使用
 | option | GetBLEDeviceCharacteristicsOption |  |
 
 
-### ESS.GetBLEDeviceRSSI
+### M233.GetBLEDeviceRSSI
 
 #### 功能描述
 
@@ -1415,7 +1415,7 @@ mock，无法使用
 | option | GetBLEDeviceRSSIOption |  |
 
 
-### ESS.GetBLEDeviceServices
+### M233.GetBLEDeviceServices
 
 #### 功能描述
 
@@ -1428,7 +1428,7 @@ mock，无法使用
 | option | GetBLEDeviceServicesOption |  |
 
 
-### ESS.GetBLEMTU
+### M233.GetBLEMTU
 
 #### 功能描述
 
@@ -1447,7 +1447,7 @@ mock，无法使用
 | option | GetBLEMTUOption |  |
 
 
-### ESS.GetBackgroundFetchData
+### M233.GetBackgroundFetchData
 
 #### 功能描述
 
@@ -1462,7 +1462,7 @@ mock，无法使用
 | option | GetBackgroundFetchDataOption |  |
 
 
-### ESS.GetBackgroundFetchToken
+### M233.GetBackgroundFetchToken
 
 #### 功能描述
 
@@ -1475,7 +1475,7 @@ mock，无法使用
 | option | GetBackgroundFetchTokenOption |  |
 
 
-### ESS.GetBatteryInfo
+### M233.GetBatteryInfo
 
 #### 功能描述
 
@@ -1488,7 +1488,7 @@ mock，无法使用
 | option | GetBatteryInfoOption |  |
 
 
-### ESS.GetBeacons
+### M233.GetBeacons
 
 #### 功能描述
 
@@ -1501,7 +1501,7 @@ mock，无法使用
 | option | GetBeaconsOption |  |
 
 
-### ESS.GetBluetoothAdapterState
+### M233.GetBluetoothAdapterState
 
 #### 功能描述
 
@@ -1514,7 +1514,7 @@ mock，无法使用
 | option | GetBluetoothAdapterStateOption |  |
 
 
-### ESS.GetBluetoothDevices
+### M233.GetBluetoothDevices
 
 #### 功能描述
 
@@ -1531,7 +1531,7 @@ mock，无法使用
 | option | GetBluetoothDevicesOption |  |
 
 
-### ESS.GetChannelsLiveInfo
+### M233.GetChannelsLiveInfo
 
 #### 功能描述
 
@@ -1544,7 +1544,7 @@ mock，无法使用
 | option | GetChannelsLiveInfoOption |  |
 
 
-### ESS.GetChannelsLiveNoticeInfo
+### M233.GetChannelsLiveNoticeInfo
 
 #### 功能描述
 
@@ -1557,7 +1557,7 @@ mock，无法使用
 | option | GetChannelsLiveNoticeInfoOption |  |
 
 
-### ESS.GetClipboardData
+### M233.GetClipboardData
 
 #### 功能描述
 
@@ -1570,7 +1570,7 @@ mock，无法使用
 | option | GetClipboardDataOption |  |
 
 
-### ESS.GetConnectedBluetoothDevices
+### M233.GetConnectedBluetoothDevices
 
 #### 功能描述
 
@@ -1583,7 +1583,7 @@ mock，无法使用
 | option | GetConnectedBluetoothDevicesOption |  |
 
 
-### ESS.GetExtConfig
+### M233.GetExtConfig
 
 #### 功能描述
 
@@ -1598,7 +1598,7 @@ mock，无法使用
 | option | GetExtConfigOption | 详见 GetExtConfigOption 定义 |
 
 
-### ESS.GetFuzzyLocation
+### M233.GetFuzzyLocation
 
 #### 功能描述
 
@@ -1611,7 +1611,7 @@ mock，无法使用
 | option | GetFuzzyLocationOption | 详见 GetFuzzyLocationOption 定义 |
 
 
-### ESS.GetGameClubData
+### M233.GetGameClubData
 
 #### 功能描述
 
@@ -1648,7 +1648,7 @@ mock，无法使用
 | option | GetGameClubDataOption | 详见 GetGameClubDataOption 定义 |
 
 
-### ESS.GetGroupEnterInfo
+### M233.GetGroupEnterInfo
 
 #### 功能描述
 
@@ -1661,7 +1661,7 @@ mock，无法使用
 | option | GetGroupEnterInfoOption | 详见 GetGroupEnterInfoOption 定义 |
 
 
-### ESS.GetInferenceEnvInfo
+### M233.GetInferenceEnvInfo
 
 #### 功能描述
 
@@ -1676,7 +1676,7 @@ mock，无法使用
 | option | GetInferenceEnvInfoOption | 详见 GetInferenceEnvInfoOption 定义 |
 
 
-### ESS.GetLocalIPAddress
+### M233.GetLocalIPAddress
 
 #### 功能描述
 
@@ -1689,7 +1689,7 @@ mock，无法使用
 | option | GetLocalIPAddressOption | 详见 GetLocalIPAddressOption 定义 |
 
 
-### ESS.GetNetworkType
+### M233.GetNetworkType
 
 #### 功能描述
 
@@ -1702,7 +1702,7 @@ mock，无法使用
 | option | GetNetworkTypeOption | 详见 GetNetworkTypeOption 定义 |
 
 
-### ESS.GetPrivacySetting
+### M233.GetPrivacySetting
 
 #### 功能描述
 
@@ -1721,7 +1721,7 @@ mock，无法使用
 | option | GetPrivacySettingOption | 详见 GetPrivacySettingOption 定义 |
 
 
-### ESS.GetScreenBrightness
+### M233.GetScreenBrightness
 
 #### 功能描述
 
@@ -1738,7 +1738,7 @@ mock，无法使用
 | option | GetScreenBrightnessOption | 详见 GetPrivacySettingOption 定义 |
 
 
-### ESS.GetScreenRecordingState
+### M233.GetScreenRecordingState
 
 #### 功能描述
 
@@ -1751,7 +1751,7 @@ mock，无法使用
 | option | GetScreenRecordingStateOption | 详见 GetScreenRecordingStateOption 定义 |
 
 
-### ESS.GetSetting
+### M233.GetSetting
 
 #### 功能描述
 
@@ -1764,7 +1764,7 @@ mock，无法使用
 | option | GetSettingOption | 详见 GetSettingOption 定义  |
 
 
-### ESS.GetShareInfo
+### M233.GetShareInfo
 
 #### 功能描述
 
@@ -1777,7 +1777,7 @@ mock，无法使用
 | option | GetShareInfoOption | 详见 GetShareInfoOption 定义 |
 
 
-### ESS.GetStorageInfo
+### M233.GetStorageInfo
 
 #### 功能描述
 
@@ -1790,7 +1790,7 @@ mock，无法使用
 | option | GetStorageInfoOption | 详见 GetStorageInfoOption 定义 |
 
 
-### ESS.GetSystemInfo
+### M233.GetSystemInfo
 
 #### 功能描述
 
@@ -1803,7 +1803,7 @@ mock，无法使用
 | option | GetSystemInfoOption | 详见 GetSystemInfoOption 定义 |
 
 
-### ESS.GetSystemInfoAsync
+### M233.GetSystemInfoAsync
 
 #### 功能描述
 
@@ -1816,7 +1816,7 @@ mock，无法使用
 | option | GetSystemInfoAsyncOption | 详见 GetSystemInfoAsyncOption 定义 |
 
 
-### ESS.GetUserInfo
+### M233.GetUserInfo
 
 #### 功能描述
 
@@ -1829,7 +1829,7 @@ mock，无法使用
 | option | GetUserInfoOption | 详见 GetUserInfoOption 定义 |
 
 
-### ESS.GetUserInteractiveStorage
+### M233.GetUserInteractiveStorage
 
 #### 功能描述
 
@@ -1842,7 +1842,7 @@ mock，无法使用
 | option | GetUserInteractiveStorageOption |  详见 GetUserInteractiveStorageOption 定义 |
 
 
-### ESS.GetWeRunData
+### M233.GetWeRunData
 
 #### 功能描述
 
@@ -1861,7 +1861,7 @@ stepInfoList 中，每一项结构如下：
 | option | GetWeRunDataOption | 详见 GetWeRunDataOption 定义 |
 
 
-### ESS.HideKeyboard
+### M233.HideKeyboard
 
 #### 功能描述
 
@@ -1874,7 +1874,7 @@ stepInfoList 中，每一项结构如下：
 | option | HideKeyboardOption | 详见 HideKeyboardOption 定义 |
 
 
-### ESS.HideLoading
+### M233.HideLoading
 
 #### 功能描述
 
@@ -1887,7 +1887,7 @@ stepInfoList 中，每一项结构如下：
 | option | HideLoadingOption | 详见 HideLoadingOption 定义 |
 
 
-### ESS.HideShareMenu
+### M233.HideShareMenu
 
 #### 功能描述
 
@@ -1906,7 +1906,7 @@ stepInfoList 中，每一项结构如下：
 | option | HideShareMenuOption | 详见 HideShareMenuOption 定义 |
 
 
-### ESS.HideToast
+### M233.HideToast
 
 #### 功能描述
 
@@ -1919,7 +1919,7 @@ stepInfoList 中，每一项结构如下：
 | option | HideToastOption | 详见 HideToastOption 定义 |
 
 
-### ESS.InitFaceDetect
+### M233.InitFaceDetect
 
 #### 功能描述
 
@@ -1934,7 +1934,7 @@ mock，无法使用
 | option | InitFaceDetectOption | 详见 InitFaceDetectOption 定义 |
 
 
-### ESS.IsBluetoothDevicePaired
+### M233.IsBluetoothDevicePaired
 
 #### 功能描述
 
@@ -1947,7 +1947,7 @@ mock，无法使用
 | option | IsBluetoothDevicePairedOption | 详见 IsBluetoothDevicePairedOption 定义 |
 
 
-### ESS.JoinVoIPChat
+### M233.JoinVoIPChat
 
 #### 功能描述
 
@@ -1960,7 +1960,7 @@ mock，无法使用
 | option | JoinVoIPChatOption | 详见 JoinVoIPChatOption 定义 |
 
 
-### ESS.Login
+### M233.Login
 
 #### 功能描述
 
@@ -1973,7 +1973,7 @@ mock，无法使用
 | option | LoginOption | 详见 LoginOption 定义 |
 
 
-### ESS.MakeBluetoothPair
+### M233.MakeBluetoothPair
 
 #### 功能描述
 
@@ -1988,7 +1988,7 @@ mock，无法使用
 | option | MakeBluetoothPairOption | 详见 MakeBluetoothPairOption 定义 |
 
 
-### ESS.NavigateToMiniProgram
+### M233.NavigateToMiniProgram
 
 #### 功能描述
 
@@ -2001,7 +2001,7 @@ mock，无法使用
 | option | NavigateToMiniProgramOption | 详见 NavigateToMiniProgramOption 定义 |
 
 
-### ESS.NotifyBLECharacteristicValueChange
+### M233.NotifyBLECharacteristicValueChange
 
 #### 功能描述
 
@@ -2022,7 +2022,7 @@ mock，无法使用
 | option | NotifyBLECharacteristicValueChangeOption | 详见 NotifyBLECharacteristicValueChangeOption 定义 |
 
 
-### ESS.OpenAppAuthorizeSetting
+### M233.OpenAppAuthorizeSetting
 
 #### 功能描述
 
@@ -2035,7 +2035,7 @@ mock，无法使用
 | option | OpenAppAuthorizeSettingOption | 详见 OpenAppAuthorizeSettingOption 定义  |
 
 
-### ESS.OpenBluetoothAdapter
+### M233.OpenBluetoothAdapter
 
 #### 功能描述
 
@@ -2063,7 +2063,7 @@ mock，无法使用
 | option | OpenBluetoothAdapterOption | 详见 OpenBluetoothAdapterOption 定义 |
 
 
-### ESS.OpenCard
+### M233.OpenCard
 
 #### 功能描述
 
@@ -2076,7 +2076,7 @@ mock，无法使用
 | option | OpenCardOption | 详见 OpenCardOption 定义 |
 
 
-### ESS.OpenChannelsActivity
+### M233.OpenChannelsActivity
 
 #### 功能描述
 
@@ -2089,7 +2089,7 @@ mock，无法使用
 | option | OpenChannelsActivityOption | 详见 OpenChannelsActivityOption 定义 |
 
 
-### ESS.OpenChannelsEvent
+### M233.OpenChannelsEvent
 
 #### 功能描述
 
@@ -2102,7 +2102,7 @@ mock，无法使用
 | option | OpenChannelsEventOption | 详见 OpenChannelsEventOption 定义 |
 
 
-### ESS.OpenChannelsLive
+### M233.OpenChannelsLive
 
 #### 功能描述
 
@@ -2115,7 +2115,7 @@ mock，无法使用
 | option | OpenChannelsLiveOption | 详见 OpenChannelsLiveOption 定义 |
 
 
-### ESS.OpenChannelsUserProfile
+### M233.OpenChannelsUserProfile
 
 #### 功能描述
 
@@ -2128,7 +2128,7 @@ mock，无法使用
 | option | OpenChannelsUserProfileOption | 详见 OpenChannelsUserProfileOption 定义 |
 
 
-### ESS.OpenCustomerServiceChat
+### M233.OpenCustomerServiceChat
 
 #### 功能描述
 
@@ -2141,7 +2141,7 @@ mock，无法使用
 | option | OpenCustomerServiceChatOption | 详见 OpenCustomerServiceChatOption 定义 |
 
 
-### ESS.OpenCustomerServiceConversation
+### M233.OpenCustomerServiceConversation
 
 #### 功能描述
 
@@ -2158,7 +2158,7 @@ mock，无法使用
 | option | OpenCustomerServiceConversationOption |详见 OpenCustomerServiceConversationOption 定义  |
 
 
-### ESS.OpenPrivacyContract
+### M233.OpenPrivacyContract
 
 #### 功能描述
 
@@ -2173,7 +2173,7 @@ mock，无法使用
 | option | OpenPrivacyContractOption | 详见 OpenPrivacyContractOption 定义 |
 
 
-### ESS.OpenSetting
+### M233.OpenSetting
 
 #### 功能描述
 
@@ -2188,7 +2188,7 @@ mock，无法使用
 | option | OpenSettingOption | 详见 OpenSettingOption 定义 |
 
 
-### ESS.OpenSystemBluetoothSetting
+### M233.OpenSystemBluetoothSetting
 
 #### 功能描述
 
@@ -2201,7 +2201,7 @@ mock，无法使用
 | option | OpenSystemBluetoothSettingOption | 详见 OpenSystemBluetoothSettingOption 定义 |
 
 
-### ESS.PreviewImage
+### M233.PreviewImage
 
 #### 功能描述
 
@@ -2214,7 +2214,7 @@ mock，无法使用
 | option | PreviewImageOption | 详见 PreviewImageOption 定义 |
 
 
-### ESS.PreviewMedia
+### M233.PreviewMedia
 
 #### 功能描述
 
@@ -2227,7 +2227,7 @@ mock，无法使用
 | option | PreviewMediaOption | 详见 PreviewMediaOption 定义 |
 
 
-### ESS.ReadBLECharacteristicValue
+### M233.ReadBLECharacteristicValue
 
 #### 功能描述
 
@@ -2246,7 +2246,7 @@ mock，无法使用
 | option | ReadBLECharacteristicValueOption | 详见 ReadBLECharacteristicValueOption 定义 |
 
 
-### ESS.RemoveStorage
+### M233.RemoveStorage
 
 #### 功能描述
 
@@ -2259,7 +2259,7 @@ mock，无法使用
 | option | RemoveStorageOption | 详见 RemoveStorageOption 定义 |
 
 
-### ESS.RemoveUserCloudStorage
+### M233.RemoveUserCloudStorage
 
 #### 功能描述
 
@@ -2272,7 +2272,7 @@ mock，无法使用
 | option | RemoveUserCloudStorageOption | 详见 RemoveUserCloudStorageOption 定义 |
 
 
-### ESS.ReportScene
+### M233.ReportScene
 
 #### 功能描述
 
@@ -2285,7 +2285,7 @@ mock，无法使用
 | option | ReportSceneOption | 详见 ReportSceneOption 定义 |
 
 
-### ESS.RequestMidasFriendPayment
+### M233.RequestMidasFriendPayment
 
 #### 功能描述
 
@@ -2300,7 +2300,7 @@ mock，无法使用
 | option | RequestMidasFriendPaymentOption | 详见 RequestMidasFriendPaymentOption 定义 |
 
 
-### ESS.RequestMidasPayment
+### M233.RequestMidasPayment
 
 #### 功能描述
 
@@ -2352,7 +2352,7 @@ mock，无法使用
 | option | RequestMidasPaymentOption | 详见 RequestMidasPaymentOption 定义 |
 
 
-### ESS.RequestSubscribeMessage
+### M233.RequestSubscribeMessage
 
 #### 功能描述
 
@@ -2391,7 +2391,7 @@ mock，无法使用
 | option | RequestSubscribeMessageOption | 详见 RequestSubscribeMessageOption 定义 |
 
 
-### ESS.RequestSubscribeSystemMessage
+### M233.RequestSubscribeSystemMessage
 
 #### 功能描述
 
@@ -2421,7 +2421,7 @@ mock，无法使用
 | option | RequestSubscribeSystemMessageOption | 详见 RequestSubscribeSystemMessageOption 定义 |
 
 
-### ESS.RequirePrivacyAuthorize
+### M233.RequirePrivacyAuthorize
 
 #### 功能描述
 
@@ -2450,7 +2450,7 @@ mock，无法使用
 | option | RequirePrivacyAuthorizeOption | 详见 RequirePrivacyAuthorizeOption 定义 |
 
 
-### ESS.RestartMiniProgram
+### M233.RestartMiniProgram
 
 #### 功能描述
 
@@ -2463,7 +2463,7 @@ mock，无法使用
 | option | RestartMiniProgramOption | 详见 RestartMiniProgramOption 定义 |
 
 
-### ESS.SaveFileToDisk
+### M233.SaveFileToDisk
 
 #### 功能描述
 
@@ -2476,7 +2476,7 @@ mock，无法使用
 | option | SaveFileToDiskOption | 详见 SaveFileToDiskOption 定义 |
 
 
-### ESS.SaveImageToPhotosAlbum
+### M233.SaveImageToPhotosAlbum
 
 #### 功能描述
 
@@ -2489,7 +2489,7 @@ mock，无法使用
 | option | SaveImageToPhotosAlbumOption | 详见 SaveImageToPhotosAlbumOption 定义 |
 
 
-### ESS.ScanCode
+### M233.ScanCode
 
 #### 功能描述
 
@@ -2502,7 +2502,7 @@ mock，无法使用
 | option | ScanCodeOption | 详见 ScanCodeOption 定义  |
 
 
-### ESS.SetBLEMTU
+### M233.SetBLEMTU
 
 #### 功能描述
 
@@ -2515,7 +2515,7 @@ mock，无法使用
 | option | SetBLEMTUOption | 详见 SetBLEMTUOption 定义 |
 
 
-### ESS.SetBackgroundFetchToken
+### M233.SetBackgroundFetchToken
 
 #### 功能描述
 
@@ -2528,7 +2528,7 @@ mock，无法使用
 | option | SetBackgroundFetchTokenOption | 详见 SetBackgroundFetchTokenOption 定义 |
 
 
-### ESS.SetClipboardData
+### M233.SetClipboardData
 
 #### 功能描述
 
@@ -2541,7 +2541,7 @@ mock，无法使用
 | option | SetClipboardDataOption | 详见 SetClipboardDataOption 定义 |
 
 
-### ESS.SetDeviceOrientation
+### M233.SetDeviceOrientation
 
 #### 功能描述
 
@@ -2554,7 +2554,7 @@ mock，无法使用
 | option | SetDeviceOrientationOption | 详见 SetDeviceOrientationOption 定义 |
 
 
-### ESS.SetEnableDebug
+### M233.SetEnableDebug
 
 #### 功能描述
 
@@ -2571,7 +2571,7 @@ mock，无法使用
 | option | SetEnableDebugOption | 详见 SetEnableDebugOption 定义 |
 
 
-### ESS.SetInnerAudioOption
+### M233.SetInnerAudioOption
 
 #### 功能描述
 
@@ -2592,7 +2592,7 @@ mock，无法使用
 | option | SetInnerAudioOption | 详见 SetInnerAudioOption 定义 |
 
 
-### ESS.SetKeepScreenOn
+### M233.SetKeepScreenOn
 
 #### 功能描述
 
@@ -2605,7 +2605,7 @@ mock，无法使用
 | option | SetKeepScreenOnOption | 详见 SetKeepScreenOnOption 定义 |
 
 
-### ESS.SetMenuStyle
+### M233.SetMenuStyle
 
 #### 功能描述
 
@@ -2618,7 +2618,7 @@ mock，无法使用
 | option | SetMenuStyleOption | 详见 SetMenuStyleOption 定义 |
 
 
-### ESS.SetScreenBrightness
+### M233.SetScreenBrightness
 
 #### 功能描述
 
@@ -2631,7 +2631,7 @@ mock，无法使用
 | option | SetScreenBrightnessOption | 详见 SetScreenBrightnessOption 定义 |
 
 
-### ESS.SetStatusBarStyle
+### M233.SetStatusBarStyle
 
 #### 功能描述
 
@@ -2644,7 +2644,7 @@ mock，无法使用
 | option | SetStatusBarStyleOption | 详见 GetStorageInfoOption 定义 |
 
 
-### ESS.SetUserCloudStorage
+### M233.SetUserCloudStorage
 
 #### 功能描述SetStatusBarStyleOption
 
@@ -2665,7 +2665,7 @@ mock，无法使用
 | option | SetUserCloudStorageOption | 详见 SetUserCloudStorageOption 定义 |
 
 
-### ESS.SetVisualEffectOnCapture
+### M233.SetVisualEffectOnCapture
 
 #### 功能描述
 
@@ -2678,7 +2678,7 @@ mock，无法使用
 | option | SetVisualEffectOnCaptureOption | 详见 SetVisualEffectOnCaptureOption 定义 |
 
 
-### ESS.ShowActionSheet
+### M233.ShowActionSheet
 
 #### 功能描述
 
@@ -2697,7 +2697,7 @@ mock，无法使用
 | option | ShowActionSheetOption | 详见 ShowActionSheetOption 定义 |
 
 
-### ESS.ShowKeyboard
+### M233.ShowKeyboard
 
 #### 功能描述
 
@@ -2710,7 +2710,7 @@ mock，无法使用
 | option | ShowKeyboardOption | 详见 ShowKeyboardOption 定义 |
 
 
-### ESS.ShowLoading
+### M233.ShowLoading
 
 #### 功能描述
 
@@ -2729,7 +2729,7 @@ mock，无法使用
 | option | ShowLoadingOption | 详见 ShowLoadingOption 定义 |
 
 
-### ESS.ShowModal
+### M233.ShowModal
 
 #### 功能描述
 
@@ -2750,7 +2750,7 @@ mock，无法使用
 | option | ShowModalOption | 详见 ShowModalOption 定义 |
 
 
-### ESS.ShowShareImageMenu
+### M233.ShowShareImageMenu
 
 #### 功能描述
 
@@ -2763,7 +2763,7 @@ mock，无法使用
 | option | ShowShareImageMenuOption | 详见 ShowShareImageMenuOption 定义 |
 
 
-### ESS.ShowShareMenu
+### M233.ShowShareMenu
 
 #### 功能描述
 
@@ -2782,7 +2782,7 @@ mock，无法使用
 | option | ShowShareMenuOption | 详见 ShowShareMenuOption 定义 |
 
 
-### ESS.ShowToast
+### M233.ShowToast
 
 #### 功能描述
 
@@ -2801,7 +2801,7 @@ mock，无法使用
 | option | ShowToastOption | 详见 ShowToastOption 定义 |
 
 
-### ESS.StartAccelerometer
+### M233.StartAccelerometer
 
 #### 功能描述
 
@@ -2818,7 +2818,7 @@ mock，无法使用
 | option | StartAccelerometerOption | 详见 StartAccelerometerOption 定义 |
 
 
-### ESS.StartBeaconDiscovery
+### M233.StartBeaconDiscovery
 
 #### 功能描述
 
@@ -2831,7 +2831,7 @@ mock，无法使用
 | option | StartBeaconDiscoveryOption | 详见 StartBeaconDiscoveryOption 定义 |
 
 
-### ESS.StartBluetoothDevicesDiscovery
+### M233.StartBluetoothDevicesDiscovery
 
 #### 功能描述
 
@@ -2850,7 +2850,7 @@ mock，无法使用
 | option | StartBluetoothDevicesDiscoveryOption | 详见 StartBluetoothDevicesDiscoveryOption 定义 |
 
 
-### ESS.StartCompass
+### M233.StartCompass
 
 #### 功能描述
 
@@ -2863,7 +2863,7 @@ mock，无法使用
 | option | StartCompassOption | 详见 StartCompassOption 定义 |
 
 
-### ESS.StartDeviceMotionListening
+### M233.StartDeviceMotionListening
 
 #### 功能描述
 
@@ -2876,7 +2876,7 @@ mock，无法使用
 | option | StartDeviceMotionListeningOption | 详见 StartDeviceMotionListeningOption 定义 |
 
 
-### ESS.StopAccelerometer
+### M233.StopAccelerometer
 
 #### 功能描述
 
@@ -2889,7 +2889,7 @@ mock，无法使用
 | option | StopAccelerometerOption | 详见 StopAccelerometerOption 定义 |
 
 
-### ESS.StopBeaconDiscovery
+### M233.StopBeaconDiscovery
 
 #### 功能描述
 
@@ -2902,7 +2902,7 @@ mock，无法使用
 | option | StopBeaconDiscoveryOption | 详见 StopBeaconDiscoveryOption 定义 |
 
 
-### ESS.StopBluetoothDevicesDiscovery
+### M233.StopBluetoothDevicesDiscovery
 
 #### 功能描述
 
@@ -2915,7 +2915,7 @@ mock，无法使用
 | option | StopBluetoothDevicesDiscoveryOption | 详见 StopBluetoothDevicesDiscoveryOption 定义 |
 
 
-### ESS.StopCompass
+### M233.StopCompass
 
 #### 功能描述
 
@@ -2928,7 +2928,7 @@ mock，无法使用
 | option | StopCompassOption | 详见 StopCompassOption 定义 |
 
 
-### ESS.StopDeviceMotionListening
+### M233.StopDeviceMotionListening
 
 #### 功能描述
 
@@ -2941,7 +2941,7 @@ mock，无法使用
 | option | StopDeviceMotionListeningOption | 详见 StopDeviceMotionListeningOption 定义 |
 
 
-### ESS.StopFaceDetect
+### M233.StopFaceDetect
 
 #### 功能描述
 
@@ -2954,7 +2954,7 @@ mock，无法使用
 | option | StopFaceDetectOption | 详见 StopFaceDetectOption 定义 |
 
 
-### ESS.UpdateKeyboard
+### M233.UpdateKeyboard
 
 #### 功能描述
 
@@ -2967,7 +2967,7 @@ mock，无法使用
 | option | UpdateKeyboardOption | 详见 UpdateKeyboardOption 定义 |
 
 
-### ESS.UpdateShareMenu
+### M233.UpdateShareMenu
 
 #### 功能描述
 
@@ -2984,7 +2984,7 @@ mock，无法使用
 | option | UpdateShareMenuOption | 详见 UpdateShareMenuOption 定义 |
 
 
-### ESS.UpdateVoIPChatMuteConfig
+### M233.UpdateVoIPChatMuteConfig
 
 #### 功能描述
 
@@ -2997,7 +2997,7 @@ mock，无法使用
 | option | UpdateVoIPChatMuteConfigOption | 详见 UpdateVoIPChatMuteConfigOption 定义 |
 
 
-### ESS.UpdateMinihostApp
+### M233.UpdateMinihostApp
 
 #### 功能描述
 
@@ -3010,11 +3010,11 @@ mock，无法使用
 | option | UpdateMinihostAppOption | 详见 UpdateMinihostAppOption 定义 |
 
 
-### ESS.VibrateLong
+### M233.VibrateLong
 
 #### 功能描述
 
-使手机发生较长时间的振动（400 ms)
+使手机发生较长时间的振动（400 ms）
 
 #### 参数
 
@@ -3023,7 +3023,7 @@ mock，无法使用
 | option | VibrateLongOption | 详见 VibrateLongOption 定义 |
 
 
-### ESS.VibrateShort
+### M233.VibrateShort
 
 #### 功能描述
 
@@ -3036,7 +3036,7 @@ mock，无法使用
 | option | VibrateShortOption | 详见 VibrateShortOption 定义 |
 
 
-### ESS.WriteBLECharacteristicValue
+### M233.WriteBLECharacteristicValue
 
 #### 功能描述
 
@@ -3059,13 +3059,13 @@ mock，无法使用
 | option | WriteBLECharacteristicValueOption | 详见 WriteBLECharacteristicValueOption 定义 |
 
 
-### ESS.StartGameLive
+### M233.StartGameLive
 
 #### 功能描述
 
 小游戏内主动发起直播，开发者可在游戏内设置一键开播入口
 
-startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTouchEnd事件中调用
+startGameLive 接口需要用户产生点击行为后才能调用,要在M233.OnTouchEnd事件中调用
 
 #### 参数
 
@@ -3074,7 +3074,7 @@ startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTo
 | option | StartGameLiveOption | 详见 StartGameLiveOption 定义 |
 
 
-### ESS.CheckGameLiveEnabled
+### M233.CheckGameLiveEnabled
 
 #### 功能描述
 
@@ -3087,7 +3087,7 @@ startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTo
 | option | CheckGameLiveEnabledOption | 详见 CheckGameLiveEnabledOption 定义 |
 
 
-### ESS.GetUserCurrentGameliveInfo
+### M233.GetUserCurrentGameliveInfo
 
 #### 功能描述
 
@@ -3100,7 +3100,7 @@ startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTo
 | option | GetUserCurrentGameliveInfoOption | 详见 GetUserCurrentGameliveInfoOption 定义 |
 
 
-### ESS.GetUserRecentGameLiveInfo
+### M233.GetUserRecentGameLiveInfo
 
 #### 功能描述
 
@@ -3113,7 +3113,7 @@ startGameLive 接口需要用户产生点击行为后才能调用,要在ESS.OnTo
 | option | GetUserRecentGameLiveInfoOption | 详见 GetUserRecentGameLiveInfoOption 定义 |
 
 
-### ESS.GetUserGameLiveDetails
+### M233.GetUserGameLiveDetails
 
 #### 功能描述
 
@@ -3149,13 +3149,13 @@ liveInfoList: [{
 | option | GetUserGameLiveDetailsOption | 详见 GetUserGameLiveDetailsOption 定义 |
 
 
-### ESS.OpenChannelsLiveCollection
+### M233.OpenChannelsLiveCollection
 
 #### 功能描述
 
 支持打开当前游戏的直播专区
 
-接口需要用户产生点击行为后才能调用,要在ESS.OnTouchEnd事件中调用
+接口需要用户产生点击行为后才能调用,要在M233.OnTouchEnd事件中调用
 
 #### 参数
 
@@ -3164,7 +3164,7 @@ liveInfoList: [{
 | option | OpenChannelsLiveCollectionOption | 详见 OpenChannelsLiveCollectionOption 定义 |
 
 
-### ESS.OpenPage
+### M233.OpenPage
 
 #### 功能描述
 
@@ -3177,7 +3177,7 @@ liveInfoList: [{
 | option | OpenPageOption | 详见 OpenPageOption 定义 |
 
 
-### ESS.RequestMidasPaymentGameItem
+### M233.RequestMidasPaymentGameItem
 
 #### 功能描述
 
@@ -3192,7 +3192,7 @@ mock，无法使用
 | option | RequestMidasPaymentGameItemOption | 详见 RequestMidasPaymentGameItemOption 定义 |
 
 
-### ESS.RequestSubscribeLiveActivity
+### M233.RequestSubscribeLiveActivity
 
 #### 参数
 
@@ -3201,7 +3201,7 @@ mock，无法使用
 | option | RequestSubscribeLiveActivityOption | 详见 RequestSubscribeLiveActivityOption 定义 |
 
 
-### ESS.OpenBusinessView
+### M233.OpenBusinessView
 
 #### 功能描述
 
@@ -3216,13 +3216,13 @@ mock，无法使用
 | option | OpenBusinessViewOption | 详见 OpenBusinessViewOption 定义 |
 
 
-### ESS.ExitPointerLock
+### M233.ExitPointerLock
 
 #### 功能描述
 
 解除锁定鼠标指针。此接口仅在 Windows、Mac 端支持。
 
-### ESS.OperateGameRecorderVideo
+### M233.OperateGameRecorderVideo
 
 #### 功能描述
 
@@ -3237,7 +3237,7 @@ mock，无法使用
 | option | OperateGameRecorderVideoOption | 详见 OperateGameRecorderVideoOption 定义 |
 
 
-### ESS.RemoveStorageSync
+### M233.RemoveStorageSync
 
 #### 功能描述
 
@@ -3249,7 +3249,7 @@ removeStorage 的同步版本
 |---------------|----------|--------------------------|
 | key | string |  |
 
-### ESS.ReportEvent\<T\>
+### M233.ReportEvent\<T\>
 
 #### 功能描述
 
@@ -3262,7 +3262,7 @@ removeStorage 的同步版本
 | eventId | string |  |
 | data | T |  |
 
-### ESS.ReportMonitor
+### M233.ReportMonitor
 
 #### 功能描述
 
@@ -3280,7 +3280,7 @@ removeStorage 的同步版本
 | value | double |  |
 
 
-### ESS.ReportPerformance
+### M233.ReportPerformance
 
 #### 功能描述
 
@@ -3295,7 +3295,7 @@ removeStorage 的同步版本
 | dimensions | string |  |
 
 
-### ESS.ReportUserBehaviorBranchAnalytics
+### M233.ReportUserBehaviorBranchAnalytics
 
 #### 功能描述
 
@@ -3308,13 +3308,13 @@ removeStorage 的同步版本
 | option | ReportUserBehaviorBranchAnalyticsOption | 详见 ReportUserBehaviorBranchAnalyticsOption 定义 |
 
 
-### ESS.RequestPointerLock
+### M233.RequestPointerLock
 
 #### 功能描述
 
 锁定鼠标指针。锁定指针后，鼠标会被隐藏，可以通过 touchMove(#) 事件获取鼠标偏移量。 **此接口仅在 Windows、Mac 端支持，且必须在用户进行操作后才可调用。**
 
-### ESS.ReserveChannelsLive
+### M233.ReserveChannelsLive
 
 #### 功能描述
 
@@ -3327,7 +3327,7 @@ removeStorage 的同步版本
 | option | ReserveChannelsLiveOption | 详见 ReserveChannelsLiveOption 定义 |
 
 
-### ESS.RevokeBufferURL
+### M233.RevokeBufferURL
 
 #### 功能描述
 
@@ -3340,7 +3340,7 @@ removeStorage 的同步版本
 | url | string |  |
 
 
-### ESS.SetPreferredFramesPerSecond
+### M233.SetPreferredFramesPerSecond
 
 #### 功能描述
 
@@ -3352,7 +3352,7 @@ removeStorage 的同步版本
 |---------------|----------|--------------------------|
 | fps | double |  |
 
-### ESS.SetStorageSync\<T\>
+### M233.SetStorageSync\<T\>
 
 #### 功能描述
 
@@ -3370,7 +3370,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | data | T |  |
 
 
-### ESS.ShareAppMessage
+### M233.ShareAppMessage
 
 #### 功能描述
 
@@ -3383,13 +3383,13 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | option | ShareAppMessageOption | 详见 ShareAppMessageOption 定义 |
 
 
-### ESS.TriggerGC
+### M233.TriggerGC
 
 #### 功能描述
 
 加快触发 JavaScriptCore 垃圾回收（Garbage Collection）。GC 时机是由 JavaScriptCore 来控制的，并不能保证调用后马上触发 GC。
 
-### ESS.OnAccelerometerChange
+### M233.OnAccelerometerChange
 
 #### 功能描述
 
@@ -3402,7 +3402,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnAccelerometerChangeListenerResult\> |  |
 
 
-### ESS.OffAccelerometerChange
+### M233.OffAccelerometerChange
 
 #### 参数
 
@@ -3411,7 +3411,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnAccelerometerChangeListenerResult\> |  |
 
 
-### ESS.OnAudioInterruptionBegin
+### M233.OnAudioInterruptionBegin
 
 #### 功能描述
 
@@ -3424,7 +3424,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OffAudioInterruptionBegin
+### M233.OffAudioInterruptionBegin
 
 #### 参数
 
@@ -3433,7 +3433,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OnAudioInterruptionEnd
+### M233.OnAudioInterruptionEnd
 
 #### 功能描述
 
@@ -3446,7 +3446,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OffAudioInterruptionEnd
+### M233.OffAudioInterruptionEnd
 
 #### 参数
 
@@ -3455,7 +3455,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OnBLEConnectionStateChange
+### M233.OnBLEConnectionStateChange
 
 #### 功能描述
 
@@ -3468,7 +3468,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEConnectionStateChangeListenerResult\> |  |
 
 
-### ESS.OffBLEConnectionStateChange
+### M233.OffBLEConnectionStateChange
 
 #### 参数
 
@@ -3477,7 +3477,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEConnectionStateChangeListenerResult\> |  |
 
 
-### ESS.OnBLEMTUChange
+### M233.OnBLEMTUChange
 
 #### 功能描述
 
@@ -3490,7 +3490,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEMTUChangeListenerResult\> |  |
 
 
-### ESS.OffBLEMTUChange
+### M233.OffBLEMTUChange
 
 #### 参数
 
@@ -3499,7 +3499,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEMTUChangeListenerResult\> |  |
 
 
-### ESS.OnBLEPeripheralConnectionStateChanged
+### M233.OnBLEPeripheralConnectionStateChanged
 
 #### 功能描述
 
@@ -3512,7 +3512,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEPeripheralConnectionStateChangedListenerResult\> |  |
 
 
-### ESS.OffBLEPeripheralConnectionStateChanged
+### M233.OffBLEPeripheralConnectionStateChanged
 
 #### 参数
 
@@ -3521,7 +3521,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBLEPeripheralConnectionStateChangedListenerResult\> |  |
 
 
-### ESS.OnBackgroundFetchData
+### M233.OnBackgroundFetchData
 
 #### 功能描述
 
@@ -3534,7 +3534,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBackgroundFetchDataListenerResult\> |  |
 
 
-### ESS.OnBeaconServiceChange
+### M233.OnBeaconServiceChange
 
 #### 功能描述
 
@@ -3547,7 +3547,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBeaconServiceChangeListenerResult\> |  |
 
 
-### ESS.OffBeaconServiceChange
+### M233.OffBeaconServiceChange
 
 #### 参数
 
@@ -3556,7 +3556,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBeaconServiceChangeListenerResult\> |  |
 
 
-### ESS.OnBeaconUpdate
+### M233.OnBeaconUpdate
 
 #### 功能描述
 
@@ -3569,7 +3569,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBeaconUpdateListenerResult\> |  |
 
 
-### ESS.OffBeaconUpdate
+### M233.OffBeaconUpdate
 
 #### 参数
 
@@ -3578,7 +3578,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBeaconUpdateListenerResult\> |  |
 
 
-### ESS.OnBluetoothAdapterStateChange
+### M233.OnBluetoothAdapterStateChange
 
 #### 功能描述
 
@@ -3591,7 +3591,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBluetoothAdapterStateChangeListenerResult\> |  |
 
 
-### ESS.OffBluetoothAdapterStateChange
+### M233.OffBluetoothAdapterStateChange
 
 #### 参数
 
@@ -3600,7 +3600,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBluetoothAdapterStateChangeListenerResult\> |  |
 
 
-### ESS.OnBluetoothDeviceFound
+### M233.OnBluetoothDeviceFound
 
 #### 功能描述
 
@@ -3623,7 +3623,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBluetoothDeviceFoundListenerResult\> |  |
 
 
-### ESS.OffBluetoothDeviceFound
+### M233.OffBluetoothDeviceFound
 
 #### 参数
 
@@ -3632,7 +3632,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnBluetoothDeviceFoundListenerResult\> |  |
 
 
-### ESS.OnCompassChange
+### M233.OnCompassChange
 
 #### 功能描述
 
@@ -3661,7 +3661,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnCompassChangeListenerResult\> |  |
 
 
-### ESS.OffCompassChange
+### M233.OffCompassChange
 
 #### 参数
 
@@ -3670,7 +3670,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnCompassChangeListenerResult\> |  |
 
 
-### ESS.OnDeviceMotionChange
+### M233.OnDeviceMotionChange
 
 #### 功能描述
 
@@ -3683,7 +3683,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnDeviceMotionChangeListenerResult\> |  |
 
 
-### ESS.OffDeviceMotionChange
+### M233.OffDeviceMotionChange
 
 #### 参数
 
@@ -3692,7 +3692,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnDeviceMotionChangeListenerResult\> |  |
 
 
-### ESS.OnDeviceOrientationChange
+### M233.OnDeviceOrientationChange
 
 #### 功能描述
 
@@ -3711,7 +3711,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnDeviceOrientationChangeListenerResult\> |  |
 
 
-### ESS.OffDeviceOrientationChange
+### M233.OffDeviceOrientationChange
 
 #### 参数
 
@@ -3720,7 +3720,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnDeviceOrientationChangeListenerResult\> |  |
 
 
-### ESS.OnError
+### M233.OnError
 
 #### 功能描述
 
@@ -3733,7 +3733,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | error | Action\<Error\> |  |
 
 
-### ESS.OffError
+### M233.OffError
 
 #### 参数
 
@@ -3742,7 +3742,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | error | Action\<Error\> |  |
 
 
-### ESS.OnHide
+### M233.OnHide
 
 #### 功能描述
 
@@ -3755,7 +3755,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OffHide
+### M233.OffHide
 
 #### 参数
 
@@ -3764,7 +3764,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OnInteractiveStorageModified
+### M233.OnInteractiveStorageModified
 
 #### 功能描述
 
@@ -3777,7 +3777,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<string\> |  |
 
 
-### ESS.OffInteractiveStorageModified
+### M233.OffInteractiveStorageModified
 
 #### 参数
 
@@ -3786,7 +3786,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<string\> |  |
 
 
-### ESS.OnKeyDown
+### M233.OnKeyDown
 
 #### 功能描述
 
@@ -3799,7 +3799,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyDownListenerResult\> |  |
 
 
-### ESS.OffKeyDown
+### M233.OffKeyDown
 
 #### 参数
 
@@ -3808,7 +3808,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyDownListenerResult\> |  |
 
 
-### ESS.OnKeyUp
+### M233.OnKeyUp
 
 #### 功能描述
 
@@ -3821,7 +3821,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyDownListenerResult\> |  |
 
 
-### ESS.OffKeyUp
+### M233.OffKeyUp
 
 #### 参数
 
@@ -3830,7 +3830,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyDownListenerResult\> |  |
 
 
-### ESS.OnKeyboardComplete
+### M233.OnKeyboardComplete
 
 #### 功能描述
 
@@ -3843,7 +3843,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OffKeyboardComplete
+### M233.OffKeyboardComplete
 
 #### 参数
 
@@ -3852,7 +3852,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OnKeyboardConfirm
+### M233.OnKeyboardConfirm
 
 #### 功能描述
 
@@ -3865,7 +3865,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OffKeyboardConfirm
+### M233.OffKeyboardConfirm
 
 #### 参数
 
@@ -3874,7 +3874,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OnKeyboardHeightChange
+### M233.OnKeyboardHeightChange
 
 #### 功能描述
 
@@ -3887,7 +3887,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardHeightChangeListenerResult\> |  |
 
 
-### ESS.OffKeyboardHeightChange
+### M233.OffKeyboardHeightChange
 
 #### 参数
 
@@ -3896,7 +3896,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardHeightChangeListenerResult\> |  |
 
 
-### ESS.OnKeyboardInput
+### M233.OnKeyboardInput
 
 #### 功能描述
 
@@ -3909,7 +3909,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OffKeyboardInput
+### M233.OffKeyboardInput
 
 #### 参数
 
@@ -3918,7 +3918,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnKeyboardInputListenerResult\> |  |
 
 
-### ESS.OnMemoryWarning
+### M233.OnMemoryWarning
 
 #### 功能描述
 
@@ -3933,7 +3933,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMemoryWarningListenerResult\> |  |
 
 
-### ESS.OffMemoryWarning
+### M233.OffMemoryWarning
 
 #### 参数
 
@@ -3942,7 +3942,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMemoryWarningListenerResult\> |  |
 
 
-### ESS.OnMessage
+### M233.OnMessage
 
 #### 功能描述
 
@@ -3955,7 +3955,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<string\> |  |
 
 
-### ESS.OnMouseDown
+### M233.OnMouseDown
 
 #### 功能描述
 
@@ -3968,7 +3968,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseDownListenerResult\> |  |
 
 
-### ESS.OffMouseDown
+### M233.OffMouseDown
 
 #### 参数
 
@@ -3977,7 +3977,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseDownListenerResult\> |  |
 
 
-### ESS.OnMouseMove
+### M233.OnMouseMove
 
 #### 功能描述
 
@@ -3990,7 +3990,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseMoveListenerResult\> |  |
 
 
-### ESS.OffMouseMove
+### M233.OffMouseMove
 
 #### 参数
 
@@ -3999,7 +3999,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseMoveListenerResult\> |  |
 
 
-### ESS.OnMouseUp
+### M233.OnMouseUp
 
 #### 功能描述
 
@@ -4012,7 +4012,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseDownListenerResult\> |  |
 
 
-### ESS.OffMouseUp
+### M233.OffMouseUp
 
 #### 参数
 
@@ -4021,7 +4021,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnMouseDownListenerResult\> |  |
 
 
-### ESS.OnNetworkStatusChange
+### M233.OnNetworkStatusChange
 
 #### 功能描述
 
@@ -4034,7 +4034,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnNetworkStatusChangeListenerResult\> |  |
 
 
-### ESS.OffNetworkStatusChange
+### M233.OffNetworkStatusChange
 
 #### 参数
 
@@ -4043,7 +4043,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnNetworkStatusChangeListenerResult\> |  |
 
 
-### ESS.OnNetworkWeakChange
+### M233.OnNetworkWeakChange
 
 #### 功能描述
 
@@ -4056,7 +4056,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnNetworkWeakChangeListenerResult\> |  |
 
 
-### ESS.OffNetworkWeakChange
+### M233.OffNetworkWeakChange
 
 #### 参数
 
@@ -4065,7 +4065,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnNetworkWeakChangeListenerResult\> |  |
 
 
-### ESS.OnScreenRecordingStateChanged
+### M233.OnScreenRecordingStateChanged
 
 #### 功能描述
 
@@ -4078,7 +4078,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnScreenRecordingStateChangedListenerResult\> |  |
 
 
-### ESS.OffScreenRecordingStateChanged
+### M233.OffScreenRecordingStateChanged
 
 #### 参数
 
@@ -4087,7 +4087,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnScreenRecordingStateChangedListenerResult\> |  |
 
 
-### ESS.OnShareMessageToFriend
+### M233.OnShareMessageToFriend
 
 #### 功能描述
 
@@ -4100,7 +4100,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnShareMessageToFriendListenerResult\> |  |
 
 
-### ESS.OnShow
+### M233.OnShow
 
 #### 功能描述
 
@@ -4113,7 +4113,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnShowListenerResult\> |  |
 
 
-### ESS.OffShow
+### M233.OffShow
 
 #### 参数
 
@@ -4122,7 +4122,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnShowListenerResult\> |  |
 
 
-### ESS.OnUnhandledRejection
+### M233.OnUnhandledRejection
 
 #### 功能描述
 
@@ -4139,7 +4139,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnUnhandledRejectionListenerResult\> |  |
 
 
-### ESS.OffUnhandledRejection
+### M233.OffUnhandledRejection
 
 #### 参数
 
@@ -4148,7 +4148,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnUnhandledRejectionListenerResult\> |  |
 
 
-### ESS.OnUserCaptureScreen
+### M233.OnUserCaptureScreen
 
 #### 功能描述
 
@@ -4161,7 +4161,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OffUserCaptureScreen
+### M233.OffUserCaptureScreen
 
 #### 参数
 
@@ -4170,7 +4170,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | res | Action\<GeneralCallbackResult\> |  |
 
 
-### ESS.OnVoIPChatInterrupted
+### M233.OnVoIPChatInterrupted
 
 #### 功能描述
 
@@ -4183,7 +4183,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatInterruptedListenerResult\> |  |
 
 
-### ESS.OffVoIPChatInterrupted
+### M233.OffVoIPChatInterrupted
 
 #### 参数
 
@@ -4192,7 +4192,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatInterruptedListenerResult\> |  |
 
 
-### ESS.OnVoIPChatMembersChanged
+### M233.OnVoIPChatMembersChanged
 
 #### 功能描述
 
@@ -4205,7 +4205,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatMembersChangedListenerResult\> |  |
 
 
-### ESS.OffVoIPChatMembersChanged
+### M233.OffVoIPChatMembersChanged
 
 #### 参数
 
@@ -4214,7 +4214,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatMembersChangedListenerResult\> |  |
 
 
-### ESS.OnVoIPChatSpeakersChanged
+### M233.OnVoIPChatSpeakersChanged
 
 #### 功能描述
 
@@ -4227,7 +4227,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatSpeakersChangedListenerResult\> |  |
 
 
-### ESS.OffVoIPChatSpeakersChanged
+### M233.OffVoIPChatSpeakersChanged
 
 #### 参数
 
@@ -4236,7 +4236,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatSpeakersChangedListenerResult\> |  |
 
 
-### ESS.OnVoIPChatStateChanged
+### M233.OnVoIPChatStateChanged
 
 #### 功能描述
 
@@ -4249,7 +4249,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatStateChangedListenerResult\> |  |
 
 
-### ESS.OffVoIPChatStateChanged
+### M233.OffVoIPChatStateChanged
 
 #### 参数
 
@@ -4258,7 +4258,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnVoIPChatStateChangedListenerResult\> |  |
 
 
-### ESS.OnWheel
+### M233.OnWheel
 
 #### 功能描述
 
@@ -4271,7 +4271,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnWheelListenerResult\> |  |
 
 
-### ESS.OffWheel
+### M233.OffWheel
 
 #### 参数
 
@@ -4280,7 +4280,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnWheelListenerResult\> |  |
 
 
-### ESS.OnWindowResize
+### M233.OnWindowResize
 
 #### 功能描述
 
@@ -4293,7 +4293,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnWindowResizeListenerResult\> |  |
 
 
-### ESS.OffWindowResize
+### M233.OffWindowResize
 
 #### 参数
 
@@ -4302,7 +4302,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | result | Action\<OnWindowResizeListenerResult\> |  |
 
 
-### ESS.OnAddToFavorites
+### M233.OnAddToFavorites
 
 #### 功能描述
 
@@ -4315,7 +4315,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnAddToFavoritesListenerResult\>\> |  |
 
 
-### ESS.OffAddToFavorites
+### M233.OffAddToFavorites
 
 #### 参数
 
@@ -4324,7 +4324,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnAddToFavoritesListenerResult\>\> |  |
 
 
-### ESS.OnCopyUrl
+### M233.OnCopyUrl
 
 #### 功能描述
 
@@ -4337,7 +4337,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnCopyUrlListenerResult\>\> |  |
 
 
-### ESS.OffCopyUrl
+### M233.OffCopyUrl
 
 #### 参数
 
@@ -4346,7 +4346,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnCopyUrlListenerResult\>\> |  |
 
 
-### ESS.OnHandoff
+### M233.OnHandoff
 
 #### 功能描述
 
@@ -4359,7 +4359,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnHandoffListenerResult\>\> |  |
 
 
-### ESS.OffHandoff
+### M233.OffHandoff
 
 #### 参数
 
@@ -4368,7 +4368,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnHandoffListenerResult\>\> |  |
 
 
-### ESS.OnShareTimeline
+### M233.OnShareTimeline
 
 #### 功能描述
 
@@ -4381,7 +4381,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnShareTimelineListenerResult\>\> |  |
 
 
-### ESS.OffShareTimeline
+### M233.OffShareTimeline
 
 #### 参数
 
@@ -4390,7 +4390,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<Action\<OnShareTimelineListenerResult\>\> |  |
 
 
-### ESS.OnGameLiveStateChange
+### M233.OnGameLiveStateChange
 
 #### 功能描述
 
@@ -4404,7 +4404,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<OnGameLiveStateChangeCallbackResponse\>\> |  |
 
 
-### ESS.OffGameLiveStateChange
+### M233.OffGameLiveStateChange
 
 #### 参数
 
@@ -4414,7 +4414,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | callback | Action\<OnGameLiveStateChangeCallbackResponse\>\> |  |
 
 
-### ESS.SetHandoffQuery
+### M233.SetHandoffQuery
 
 #### 功能描述
 
@@ -4431,7 +4431,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 | query | string |  |
 
 
-### ESS.GetAccountInfoSync
+### M233.GetAccountInfoSync
 
 #### 功能描述
 
@@ -4441,7 +4441,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 
  AccountInfo
 
-### ESS.GetAppAuthorizeSetting
+### M233.GetAppAuthorizeSetting
 
 #### 功能描述
 
@@ -4459,7 +4459,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 
  AppAuthorizeSetting
 
-### ESS.GetAppBaseInfo
+### M233.GetAppBaseInfo
 
 #### 功能描述
 
@@ -4469,7 +4469,7 @@ storage 应只用来进行数据的持久化存储，不应用于运行时的数
 
  AppBaseInfo
 
-### ESS.GetBatteryInfoSync
+### M233.GetBatteryInfoSync
 
 #### 功能描述
 
@@ -4479,7 +4479,7 @@ getBatteryInfo 的同步版本
 
  GetBatteryInfoSyncResult
 
-### ESS.GetDeviceInfo
+### M233.GetDeviceInfo
 
 #### 功能描述
 
@@ -4489,7 +4489,7 @@ getBatteryInfo 的同步版本
 
  DeviceInfo
 
-### ESS.GetEnterOptionsSync
+### M233.GetEnterOptionsSync
 
 #### 功能描述
 
@@ -4526,7 +4526,7 @@ getBatteryInfo 的同步版本
  EnterOptionsGame
 
 
-### ESS.GetExptInfoSync\<T\>
+### M233.GetExptInfoSync\<T\>
 
 #### 功能描述
 
@@ -4552,7 +4552,7 @@ T
 |---------------|----------|--------------------------|
 | keys | string[] |  |
 
-### ESS.GetExtConfigSync\<T\>
+### M233.GetExtConfigSync\<T\>
 
 #### 功能描述
 
@@ -4566,7 +4566,7 @@ mock, 无法使用
 
 T
 
-### ESS.GetLaunchOptionsSync
+### M233.GetLaunchOptionsSync
 
 #### 功能描述
 
@@ -4592,7 +4592,7 @@ T
 
  LaunchOptionsGame
 
-### ESS.GetMenuButtonBoundingClientRect
+### M233.GetMenuButtonBoundingClientRect
 
 #### 功能描述
 
@@ -4602,7 +4602,7 @@ T
 
  ClientRect
 
-### ESS.GetStorageInfoSync
+### M233.GetStorageInfoSync
 
 #### 功能描述
 
@@ -4612,7 +4612,7 @@ getStorageInfo 的同步版本
 
  GetStorageInfoSyncOption
 
-### ESS.GetSystemInfoSync
+### M233.GetSystemInfoSync
 
 #### 功能描述
 
@@ -4622,7 +4622,7 @@ getSystemInfo 的同步版本
 
  SystemInfo
 
-### ESS.GetSystemSetting
+### M233.GetSystemSetting
 
 #### 功能描述
 
@@ -4632,7 +4632,7 @@ getSystemInfo 的同步版本
 
  SystemSetting
 
-### ESS.GetWindowInfo
+### M233.GetWindowInfo
 
 #### 功能描述
 
@@ -4642,7 +4642,7 @@ getSystemInfo 的同步版本
 
  WindowInfo
 
-### ESS.CreateImageData
+### M233.CreateImageData
 
 #### 功能描述
 
@@ -4652,7 +4652,7 @@ getSystemInfo 的同步版本
 
  ImageData
 
-### ESS.CreatePath2D
+### M233.CreatePath2D
 
 #### 功能描述
 
@@ -4662,7 +4662,7 @@ getSystemInfo 的同步版本
 
  Path2D
 
-### ESS.IsPointerLocked
+### M233.IsPointerLocked
 
 #### 功能描述
 
@@ -4672,7 +4672,7 @@ getSystemInfo 的同步版本
 
  bool
 
-### ESS.IsVKSupport
+### M233.IsVKSupport
 
 #### 功能描述
 
@@ -4691,7 +4691,7 @@ mock，无法使用
 | version | string |  |
 
 
-### ESS.SetCursor
+### M233.SetCursor
 
 #### 功能描述
 
@@ -4716,7 +4716,7 @@ mock，无法使用
 | y | double |  |
 
 
-### ESS.SetMessageToFriendQuery
+### M233.SetMessageToFriendQuery
 
 #### 功能描述
 
@@ -4733,7 +4733,7 @@ mock，无法使用
 | option | SetMessageToFriendQueryOption | 详见 SetMessageToFriendQueryOption 定义 |
 
 
-### ESS.GetTextLineHeight
+### M233.GetTextLineHeight
 
 #### 功能描述
 
@@ -4750,7 +4750,7 @@ mock，无法使用
 | option | GetTextLineHeightOption | 详见 GetTextLineHeightOption 定义 |
 
 
-### ESS.LoadFont
+### M233.LoadFont
 
 #### 功能描述
 
@@ -4767,7 +4767,7 @@ mock，无法使用
 | path | string |  |
 
 
-### ESS.GetGameLiveState
+### M233.GetGameLiveState
 
 #### 功能描述
 
@@ -4777,7 +4777,7 @@ mock，无法使用
 
  GameLiveState
 
-### ESS.DownloadFile
+### M233.DownloadFile
 
 #### 功能描述
 
@@ -4787,7 +4787,7 @@ mock，无法使用
 
 #### 返回值
 
- ESSDownloadTask
+ M233DownloadTask
 
 #### 参数
 
@@ -4796,7 +4796,7 @@ mock，无法使用
 | option | DownloadFileOption | 详见 DownloadFileOption 定义 |
 
 
-### ESS.CreateFeedbackButton
+### M233.CreateFeedbackButton
 
 #### 功能描述
 
@@ -4804,7 +4804,7 @@ mock，无法使用
 
 #### 返回值
 
- ESSFeedbackButton
+ M233FeedbackButton
 
 #### 参数
 
@@ -4813,7 +4813,7 @@ mock，无法使用
 | option | CreateOpenSettingButtonOption | 详见 CreateOpenSettingButtonOption 定义 |
 
 
-### ESS.GetLogManager
+### M233.GetLogManager
 
 #### 功能描述
 
@@ -4821,7 +4821,7 @@ mock，无法使用
 
 #### 返回值
 
- ESSLogManager
+ M233LogManager
 
 #### 参数
 
@@ -4830,7 +4830,7 @@ mock，无法使用
 | option | GetLogManagerOption | 详见 GetLogManagerOption 定义 |
 
 
-### ESS.GetRealtimeLogManager
+### M233.GetRealtimeLogManager
 
 #### 功能描述
 
@@ -4838,9 +4838,9 @@ mock，无法使用
 
 #### 返回值
 
- ESSRealtimeLogManager
+ M233RealtimeLogManager
 
-### ESS.GetUpdateManager
+### M233.GetUpdateManager
 
 #### 功能描述
 
@@ -4848,9 +4848,9 @@ mock，无法使用
 
 #### 返回值
 
- ESSUpdateManager
+ M233UpdateManager
 
-### ESS.CreateVideoDecoder
+### M233.CreateVideoDecoder
 
 #### 功能描述
 
@@ -4858,13 +4858,13 @@ mock，无法使用
 
 #### 返回值
 
- ESSVideoDecoder
+ M233VideoDecoder
 
-### ESSAssetBundle.LoadFromFileAsync
+### M233AssetBundle.LoadFromFileAsync
 
 #### 返回值
 
- ESSAssetBundleRequest
+ M233AssetBundleRequest
 
 #### 参数
 
@@ -4873,53 +4873,11 @@ mock，无法使用
 | path | string |  |
 
 
-### ESSAssetBundle.LoadFromFileAsync
+### M233AssetBundle.LoadFromFileAsync
 
 #### 返回值
 
- ESSAssetBundleRequest
-
-#### 参数
-
-| 属性          | 类型     | 说明                     |
-|---------------|----------|--------------------------|
-| path | string |  |
-| crc | uint |  |
-
-
-### ESSAssetBundle.LoadFromFileAsync
-
-#### 返回值
-
- ESSAssetBundleRequest
-
-#### 参数
-
-| 属性          | 类型     | 说明                     |
-|---------------|----------|--------------------------|
-| path | string |  |
-| crc | uint |  |
-| offset | ulong |  |
-
-
-### ESSAssetBundle.LoadFromFile
-
-#### 返回值
-
- AssetBundle
-
-#### 参数
-
-| 属性          | 类型     | 说明                     |
-|---------------|----------|--------------------------|
-| path | string |  |
-
-
-### ESSAssetBundle.LoadFromFile
-
-#### 返回值
-
- AssetBundle
+ M233AssetBundleRequest
 
 #### 参数
 
@@ -4929,11 +4887,11 @@ mock，无法使用
 | crc | uint |  |
 
 
-### ESSAssetBundle.LoadFromFile
+### M233AssetBundle.LoadFromFileAsync
 
 #### 返回值
 
- AssetBundle
+ M233AssetBundleRequest
 
 #### 参数
 
@@ -4944,7 +4902,49 @@ mock，无法使用
 | offset | ulong |  |
 
 
-### ESSAssetBundle.UnloadAllAssetBundles
+### M233AssetBundle.LoadFromFile
+
+#### 返回值
+
+ AssetBundle
+
+#### 参数
+
+| 属性          | 类型     | 说明                     |
+|---------------|----------|--------------------------|
+| path | string |  |
+
+
+### M233AssetBundle.LoadFromFile
+
+#### 返回值
+
+ AssetBundle
+
+#### 参数
+
+| 属性          | 类型     | 说明                     |
+|---------------|----------|--------------------------|
+| path | string |  |
+| crc | uint |  |
+
+
+### M233AssetBundle.LoadFromFile
+
+#### 返回值
+
+ AssetBundle
+
+#### 参数
+
+| 属性          | 类型     | 说明                     |
+|---------------|----------|--------------------------|
+| path | string |  |
+| crc | uint |  |
+| offset | ulong |  |
+
+
+### M233AssetBundle.UnloadAllAssetBundles
 
 #### 参数
 
@@ -4953,7 +4953,7 @@ mock，无法使用
 | unloadAllObjects | bool |  |
 
 
-### ESSAssetBundle.GetAssetBundle
+### M233AssetBundle.GetAssetBundle
 
 #### 返回值
 
@@ -4966,7 +4966,7 @@ mock，无法使用
 | uri | string |  |
 
 
-### ESSAssetBundle.GetAssetBundle
+### M233AssetBundle.GetAssetBundle
 
 #### 返回值
 
@@ -4979,7 +4979,7 @@ mock，无法使用
 | uri | string |  |
 | crc | uint |  |
 
-### ESSBaseAd.Show
+### M233BaseAd.Show
 
 #### 功能描述
 
@@ -4989,11 +4989,11 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| success | Action\<ESSTextResponse\> | 成功回调 |
-| failed | Action\<ESSTextResponse\> | 失败回调 |
+| success | Action\<M233TextResponse\> | 成功回调 |
+| failed | Action\<M233TextResponse\> | 失败回调 |
 
 
-### ESSBaseAd.Show
+### M233BaseAd.Show
 
 #### 功能描述
 
@@ -5005,11 +5005,11 @@ mock，无法使用
 |---------------|----------|--------------------------|
 | branchId | string |  |
 | branchDim | string |  |
-| success | Action\<ESSTextResponse\> | 成功回调 |
-| failed | Action\<ESSTextResponse\> | 失败回调 |
+| success | Action\<M233TextResponse\> | 成功回调 |
+| failed | Action\<M233TextResponse\> | 失败回调 |
 
 
-### ESSBaseAd.OnError
+### M233BaseAd.OnError
 
 #### 功能描述
 
@@ -5019,10 +5019,10 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSADErrorResponse\> | 广告错误事件的回调函数,可详见 |
+| action | Action\<M233ADErrorResponse\> | 广告错误事件的回调函数,可详见 |
 
 
-### ESSBaseAd.OnLoad
+### M233BaseAd.OnLoad
 
 #### 功能描述
 
@@ -5032,10 +5032,10 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSADLoadResponse\> | 广告加载事件的回调函数 |
+| action | Action\<M233ADLoadResponse\> | 广告加载事件的回调函数 |
 
 
-### ESSBaseAd.OffError
+### M233BaseAd.OffError
 
 #### 功能描述
 
@@ -5045,10 +5045,10 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSADErrorResponse\> | 广告错误事件的回调函数 |
+| action | Action\<M233ADErrorResponse\> | 广告错误事件的回调函数 |
 
 
-### ESSBaseAd.OffLoad
+### M233BaseAd.OffLoad
 
 #### 功能描述
 
@@ -5058,16 +5058,16 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSADLoadResponse\> | 广告加载事件的回调函数 |
+| action | Action\<M233ADLoadResponse\> | 广告加载事件的回调函数 |
 
 
-### ESSBaseAd.Destroy
+### M233BaseAd.Destroy
 
 #### 功能描述
 
 销毁广告,如果是激励视频广告且multiton参数默认设置为false,则请慎用Destroy,调用后，后续可能无法再创建激励视频广告
 
-### ESSCanvas.ToTempFilePathSync
+### M233Canvas.ToTempFilePathSync
 
 #### 功能描述
 
@@ -5083,10 +5083,10 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSToTempFilePathSyncParam |  |
+| param | M233ToTempFilePathSyncParam |  |
 
 
-### ESSCanvas.ToTempFilePath
+### M233Canvas.ToTempFilePath
 
 #### 功能描述
 
@@ -5096,9 +5096,9 @@ mock，无法使用
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| param | ESSToTempFilePathParam |  |
+| param | M233ToTempFilePathParam |  |
 
-### ESSFileSystemManager.WriteFileSync
+### M233FileSystemManager.WriteFileSync
 
 #### 功能描述
 
@@ -5117,7 +5117,7 @@ mock，无法使用
 | encoding | string | 指定写入文件的字符编码 |
 
 
-### ESSFileSystemManager.WriteFileSync
+### M233FileSystemManager.WriteFileSync
 
 #### 功能描述
 
@@ -5136,7 +5136,7 @@ mock，无法使用
 | encoding | string | 指定写入文件的字符编码 |
 
 
-### ESSFileSystemManager.WriteFile
+### M233FileSystemManager.WriteFile
 
 #### 功能描述
 
@@ -5149,7 +5149,7 @@ mock，无法使用
 | param | WriteFileParam |  |
 
 
-### ESSFileSystemManager.WriteFile
+### M233FileSystemManager.WriteFile
 
 #### 功能描述
 
@@ -5162,7 +5162,7 @@ mock，无法使用
 | param | WriteFileStringParam |  |
 
 
-### ESSFileSystemManager.AppendFile
+### M233FileSystemManager.AppendFile
 
 #### 功能描述
 
@@ -5175,7 +5175,7 @@ mock，无法使用
 | param | WriteFileParam |  |
 
 
-### ESSFileSystemManager.AppendFile
+### M233FileSystemManager.AppendFile
 
 #### 功能描述
 
@@ -5188,7 +5188,7 @@ mock，无法使用
 | param | WriteFileStringParam |  |
 
 
-### ESSFileSystemManager.ReadFile
+### M233FileSystemManager.ReadFile
 
 #### 功能描述
 
@@ -5201,7 +5201,7 @@ mock，无法使用
 | option | ReadFileParam |  |
 
 
-### ESSFileSystemManager.ReadFileSync
+### M233FileSystemManager.ReadFileSync
 
 #### 功能描述
 
@@ -5221,7 +5221,7 @@ mock，无法使用
 | length | long? |  |
 
 
-### ESSFileSystemManager.AccessSync
+### M233FileSystemManager.AccessSync
 
 #### 功能描述
 
@@ -5238,7 +5238,7 @@ mock，无法使用
 | path | string | 要判断是否存在的文件/目录路径 (本地路径) |
 
 
-### ESSFileSystemManager.Access
+### M233FileSystemManager.Access
 
 #### 功能描述
 
@@ -5251,7 +5251,7 @@ mock，无法使用
 | param | AccessParam |  |
 
 
-### ESSFileSystemManager.CopyFileSync
+### M233FileSystemManager.CopyFileSync
 
 #### 功能描述
 
@@ -5269,7 +5269,7 @@ mock，无法使用
 | destPath | string | 目标文件路径，支持本地路径 |
 
 
-### ESSFileSystemManager.CopyFile
+### M233FileSystemManager.CopyFile
 
 #### 功能描述
 
@@ -5282,7 +5282,7 @@ mock，无法使用
 | param | CopyFileParam |  |
 
 
-### ESSFileSystemManager.UnlinkSync
+### M233FileSystemManager.UnlinkSync
 
 #### 功能描述
 
@@ -5299,7 +5299,7 @@ mock，无法使用
 | filePath | string | 源文件路径，支持本地路径 |
 
 
-### ESSFileSystemManager.Unlink
+### M233FileSystemManager.Unlink
 
 #### 功能描述
 
@@ -5312,7 +5312,7 @@ mock，无法使用
 | param | UnlinkParam |  |
 
 
-### ESSFileSystemManager.Mkdir
+### M233FileSystemManager.Mkdir
 
 #### 功能描述
 
@@ -5325,7 +5325,7 @@ mock，无法使用
 | param | MkdirParam |  |
 
 
-### ESSFileSystemManager.MkdirSync
+### M233FileSystemManager.MkdirSync
 
 #### 功能描述
 
@@ -5343,7 +5343,7 @@ mock，无法使用
 | recursive | bool | 是否在递归创建该目录的上级目录后再创建该目录。如果对应的上级目录已经存在，则不创建该上级目录。如 dirPath 为 a/b/c/d 且 recursive 为 true，将创建 a 目录，再在 a 目录下创建 b 目录，以此类推直至创建 a/b/c 目录下的 d 目录。 |
 
 
-### ESSFileSystemManager.Rmdir
+### M233FileSystemManager.Rmdir
 
 #### 功能描述
 
@@ -5356,7 +5356,7 @@ mock，无法使用
 | param | RmdirParam |  |
 
 
-### ESSFileSystemManager.RmdirSync
+### M233FileSystemManager.RmdirSync
 
 #### 功能描述
 
@@ -5374,7 +5374,7 @@ mock，无法使用
 | recursive | bool | 是否递归删除目录。如果为 true，则删除该目录和该目录下的所有子目录以及文件 |
 
 
-### ESSFileSystemManager.AppendFileSync
+### M233FileSystemManager.AppendFileSync
 
 #### 参数
 
@@ -5385,7 +5385,7 @@ mock，无法使用
 | encoding | string |  |
 
 
-### ESSFileSystemManager.AppendFileSync
+### M233FileSystemManager.AppendFileSync
 
 #### 参数
 
@@ -5396,7 +5396,7 @@ mock，无法使用
 | encoding | string |  |
 
 
-### ESSFileSystemManager.Close
+### M233FileSystemManager.Close
 
 #### 参数
 
@@ -5405,7 +5405,7 @@ mock，无法使用
 | option | FileSystemManagerCloseOption | 详见 FileSystemManagerCloseOption 定义 |
 
 
-### ESSFileSystemManager.Fstat
+### M233FileSystemManager.Fstat
 
 #### 参数
 
@@ -5414,7 +5414,7 @@ mock，无法使用
 | option | FstatOption | 详见 FstatOption 定义 |
 
 
-### ESSFileSystemManager.Ftruncate
+### M233FileSystemManager.Ftruncate
 
 #### 参数
 
@@ -5423,7 +5423,7 @@ mock，无法使用
 | option | FtruncateOption | 详见 FtruncateOption 定义 |
 
 
-### ESSFileSystemManager.GetFileInfo
+### M233FileSystemManager.GetFileInfo
 
 #### 参数
 
@@ -5432,7 +5432,7 @@ mock，无法使用
 | option | GetFileInfoOption | 详见 GetFileInfoOption 定义 |
 
 
-### ESSFileSystemManager.GetSavedFileList
+### M233FileSystemManager.GetSavedFileList
 
 #### 参数
 
@@ -5441,7 +5441,7 @@ mock，无法使用
 | option | GetSavedFileListOption | 详见 GetSavedFileListOption 定义 |
 
 
-### ESSFileSystemManager.Open
+### M233FileSystemManager.Open
 
 #### 参数
 
@@ -5450,7 +5450,7 @@ mock，无法使用
 | option | OpenOption | 详见 OpenOption 定义 |
 
 
-### ESSFileSystemManager.Read
+### M233FileSystemManager.Read
 
 #### 参数
 
@@ -5459,7 +5459,7 @@ mock，无法使用
 | option | ReadOption | 详见 ReadOption 定义 |
 
 
-### ESSFileSystemManager.ReadZipEntry
+### M233FileSystemManager.ReadZipEntry
 
 #### 参数
 
@@ -5468,7 +5468,7 @@ mock，无法使用
 | option | ReadZipEntryOption | 详见 ReadZipEntryOption 定义 |
 
 
-### ESSFileSystemManager.ReadZipEntry
+### M233FileSystemManager.ReadZipEntry
 
 #### 参数
 
@@ -5477,7 +5477,7 @@ mock，无法使用
 | option | ReadZipEntryOptionString | 详见 ReadZipEntryOptionString 定义 |
 
 
-### ESSFileSystemManager.Readdir
+### M233FileSystemManager.Readdir
 
 #### 参数
 
@@ -5486,7 +5486,7 @@ mock，无法使用
 | option | ReaddirOption | 详见 ReaddirOption 定义 |
 
 
-### ESSFileSystemManager.RemoveSavedFile
+### M233FileSystemManager.RemoveSavedFile
 
 #### 参数
 
@@ -5495,7 +5495,7 @@ mock，无法使用
 | option | RemoveSavedFileOption | 详见 RemoveSavedFileOption 定义 |
 
 
-### ESSFileSystemManager.Rename
+### M233FileSystemManager.Rename
 
 #### 参数
 
@@ -5504,7 +5504,7 @@ mock，无法使用
 | option | RenameOption | 详见 RenameOption 定义 |
 
 
-### ESSFileSystemManager.RenameSync
+### M233FileSystemManager.RenameSync
 
 #### 参数
 
@@ -5514,7 +5514,7 @@ mock，无法使用
 | newPath | string |  |
 
 
-### ESSFileSystemManager.SaveFile
+### M233FileSystemManager.SaveFile
 
 #### 参数
 
@@ -5523,7 +5523,7 @@ mock，无法使用
 | option | SaveFileOption | 详见 SaveFileOption 定义 |
 
 
-### ESSFileSystemManager.Truncate
+### M233FileSystemManager.Truncate
 
 #### 参数
 
@@ -5532,7 +5532,7 @@ mock，无法使用
 | option | TruncateOption | 详见 TruncateOption 定义 |
 
 
-### ESSFileSystemManager.Unzip
+### M233FileSystemManager.Unzip
 
 #### 参数
 
@@ -5541,7 +5541,7 @@ mock，无法使用
 | option | UnzipOption | 详见 UnzipOption 定义 |
 
 
-### ESSFileSystemManager.Write
+### M233FileSystemManager.Write
 
 #### 参数
 
@@ -5550,7 +5550,7 @@ mock，无法使用
 | option | WriteOption | 详见 WriteOption 定义 |
 
 
-### ESSFileSystemManager.Write
+### M233FileSystemManager.Write
 
 #### 参数
 
@@ -5559,7 +5559,7 @@ mock，无法使用
 | option | WriteStringOption | 详见 WriteStringOption 定义 |
 
 
-### ESSFileSystemManager.ReadSync
+### M233FileSystemManager.ReadSync
 
 #### 返回值
 
@@ -5572,7 +5572,7 @@ mock，无法使用
 | option | ReadSyncOption | 详见 ReadSyncOption 定义 |
 
 
-### ESSFileSystemManager.FstatSync
+### M233FileSystemManager.FstatSync
 
 #### 返回值
 
@@ -5585,7 +5585,7 @@ mock，无法使用
 | option | FstatSyncOption | 详见 FstatSyncOption 定义 |
 
 
-### ESSFileSystemManager.WriteSync
+### M233FileSystemManager.WriteSync
 
 #### 返回值
 
@@ -5598,7 +5598,7 @@ mock，无法使用
 | option | WriteSyncOption | 详见 WriteSyncOption 定义 |
 
 
-### ESSFileSystemManager.WriteSync
+### M233FileSystemManager.WriteSync
 
 #### 返回值
 
@@ -5611,7 +5611,7 @@ mock，无法使用
 | option | WriteSyncStringOption | 详见 WriteSyncStringOption 定义 |
 
 
-### ESSFileSystemManager.OpenSync
+### M233FileSystemManager.OpenSync
 
 #### 返回值
 
@@ -5624,7 +5624,7 @@ mock，无法使用
 | option | OpenSyncOption | 详见 OpenSyncOption 定义 |
 
 
-### ESSFileSystemManager.SaveFileSync
+### M233FileSystemManager.SaveFileSync
 
 #### 返回值
 
@@ -5638,7 +5638,7 @@ mock，无法使用
 | filePath | string |  |
 
 
-### ESSFileSystemManager.CloseSync
+### M233FileSystemManager.CloseSync
 
 #### 参数
 
@@ -5647,7 +5647,7 @@ mock，无法使用
 | option | CloseSyncOption | 详见 CloseSyncOption 定义 |
 
 
-### ESSFileSystemManager.FtruncateSync
+### M233FileSystemManager.FtruncateSync
 
 #### 参数
 
@@ -5656,7 +5656,7 @@ mock，无法使用
 | option | FtruncateSyncOption | 详见 FtruncateSyncOption 定义 |
 
 
-### ESSFileSystemManager.TruncateSync
+### M233FileSystemManager.TruncateSync
 
 #### 参数
 
@@ -5665,25 +5665,25 @@ mock，无法使用
 | option | TruncateSyncOption | 详见 TruncateSyncOption 定义 |
 
 
-### ESSInnerAudioContext.Play
+### M233InnerAudioContext.Play
 
 #### 功能描述
 
 播放
 
-### ESSInnerAudioContext.Pause
+### M233InnerAudioContext.Pause
 
 #### 功能描述
 
 暂停。暂停后的音频再播放会从暂停处开始播放
 
-### ESSInnerAudioContext.Stop
+### M233InnerAudioContext.Stop
 
 #### 功能描述
 
 停止。停止后的音频再播放会从头开始播放。
 
-### ESSInnerAudioContext.Seek
+### M233InnerAudioContext.Seek
 
 #### 功能描述
 
@@ -5696,13 +5696,13 @@ mock，无法使用
 | position | float |  |
 
 
-### ESSInnerAudioContext.Destroy
+### M233InnerAudioContext.Destroy
 
 #### 功能描述
 
 销毁当前实例
 
-### ESSInnerAudioContext.OnCanplay
+### M233InnerAudioContext.OnCanplay
 
 #### 功能描述
 
@@ -5715,7 +5715,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffCanplay
+### M233InnerAudioContext.OffCanplay
 
 #### 功能描述
 
@@ -5728,7 +5728,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnPlay
+### M233InnerAudioContext.OnPlay
 
 #### 功能描述
 
@@ -5741,7 +5741,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffPlay
+### M233InnerAudioContext.OffPlay
 
 #### 功能描述
 
@@ -5754,7 +5754,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnPause
+### M233InnerAudioContext.OnPause
 
 #### 功能描述
 
@@ -5767,7 +5767,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffPause
+### M233InnerAudioContext.OffPause
 
 #### 功能描述
 
@@ -5780,7 +5780,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnStop
+### M233InnerAudioContext.OnStop
 
 #### 功能描述
 
@@ -5793,7 +5793,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffStop
+### M233InnerAudioContext.OffStop
 
 #### 功能描述
 
@@ -5806,7 +5806,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnEnded
+### M233InnerAudioContext.OnEnded
 
 #### 功能描述
 
@@ -5819,7 +5819,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffEnded
+### M233InnerAudioContext.OffEnded
 
 #### 功能描述
 
@@ -5832,7 +5832,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnTimeUpdate
+### M233InnerAudioContext.OnTimeUpdate
 
 #### 功能描述
 
@@ -5845,7 +5845,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffTimeUpdate
+### M233InnerAudioContext.OffTimeUpdate
 
 #### 功能描述
 
@@ -5858,7 +5858,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnError
+### M233InnerAudioContext.OnError
 
 #### 功能描述
 
@@ -5871,7 +5871,7 @@ mock，无法使用
 | action | Action\<InnerAudioContextOnErrorListenerResult\> |  |
 
 
-### ESSInnerAudioContext.OffError
+### M233InnerAudioContext.OffError
 
 #### 功能描述
 
@@ -5884,7 +5884,7 @@ mock，无法使用
 | action | Action\<InnerAudioContextOnErrorListenerResult\> |  |
 
 
-### ESSInnerAudioContext.OnWaiting
+### M233InnerAudioContext.OnWaiting
 
 #### 功能描述
 
@@ -5897,7 +5897,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffWaiting
+### M233InnerAudioContext.OffWaiting
 
 #### 功能描述
 
@@ -5910,7 +5910,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnSeeking
+### M233InnerAudioContext.OnSeeking
 
 #### 功能描述
 
@@ -5923,7 +5923,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffSeeking
+### M233InnerAudioContext.OffSeeking
 
 #### 功能描述
 
@@ -5936,7 +5936,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OnSeeked
+### M233InnerAudioContext.OnSeeked
 
 #### 功能描述
 
@@ -5949,7 +5949,7 @@ mock，无法使用
 | action | Action |  |
 
 
-### ESSInnerAudioContext.OffSeeked
+### M233InnerAudioContext.OffSeeked
 
 #### 功能描述
 
@@ -5961,7 +5961,7 @@ mock，无法使用
 |---------------|----------|--------------------------|
 | action | Action |  |
 
-### ESSLaunchOpera.SetPercentage
+### M233LaunchOpera.SetPercentage
 
 #### 功能描述
 
@@ -5974,7 +5974,7 @@ mock，无法使用
 | value | double | 取值 0.0 ～ 1.0 对应完整进度条的 70%～100% |
 
 
-### ESSLaunchOpera.GetRunning
+### M233LaunchOpera.GetRunning
 
 #### 功能描述
 
@@ -5984,13 +5984,13 @@ mock，无法使用
 
  bool，True 为正在运行；False 为未运行或已结束
 
-### ESSLaunchOpera.End
+### M233LaunchOpera.End
 
 #### 功能描述
 
 提前结束正在运行的游戏
 
-### ESSLaunchOpera.onEnd
+### M233LaunchOpera.onEnd
 
 #### 功能描述
 
@@ -6005,7 +6005,7 @@ mock，无法使用
 | callback | Action\<bool\> | 回调函数 |
 
 
-### ESSLaunchOpera.offEnd
+### M233LaunchOpera.offEnd
 
 #### 功能描述
 
@@ -6018,7 +6018,7 @@ mock，无法使用
 | callback | Action\<bool\> | 回调函数句柄 |
 
 
-### ESSLaunchOpera.SetGlobalVar
+### M233LaunchOpera.SetGlobalVar
 
 #### 功能描述
 
@@ -6032,7 +6032,7 @@ mock，无法使用
 | value | string | 被设置的变量Value |
 
 
-### ESSLaunchOpera.GetGlobalVar
+### M233LaunchOpera.GetGlobalVar
 
 #### 功能描述
 
@@ -6049,7 +6049,7 @@ mock，无法使用
 | key | string | 被读取的变量Key |
 
 
-### ESSLaunchOpera.IsPlayStoryLine
+### M233LaunchOpera.IsPlayStoryLine
 
 #### 功能描述
 
@@ -6065,7 +6065,7 @@ mock，无法使用
 |---------------|----------|--------------------------|
 | uid | string | 故事线uid |
 
-### ESSOpenDataContext.PostMessage
+### M233OpenDataContext.PostMessage
 
 #### 功能描述
 
@@ -6077,7 +6077,7 @@ mock，无法使用
 |---------------|----------|--------------------------|
 | msg | string | 要发送的消息 |
 
-### ESSTCPSocket.BindWifi
+### M233TCPSocket.BindWifi
 
 #### 功能描述
 
@@ -6094,13 +6094,13 @@ TCPSocket.bindWifi(Object options)
 | option | TCPSocketBindWifiOption | 详见 TCPSocketBindWifiOption 定义 |
 
 
-### ESSTCPSocket.Close
+### M233TCPSocket.Close
 
 #### 功能描述
 
 关闭连接
 
-### ESSTCPSocket.Connect
+### M233TCPSocket.Connect
 
 #### 功能描述
 
@@ -6113,7 +6113,7 @@ TCPSocket.bindWifi(Object options)
 | option | TCPSocketConnectOption | 详见 TCPSocketConnectOption 定义 |
 
 
-### ESSTCPSocket.OffBindWifi
+### M233TCPSocket.OffBindWifi
 
 #### 功能描述
 
@@ -6128,7 +6128,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OffClose
+### M233TCPSocket.OffClose
 
 #### 功能描述
 
@@ -6141,7 +6141,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OffConnect
+### M233TCPSocket.OffConnect
 
 #### 功能描述
 
@@ -6154,7 +6154,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OffError
+### M233TCPSocket.OffError
 
 #### 功能描述
 
@@ -6167,7 +6167,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OffMessage
+### M233TCPSocket.OffMessage
 
 #### 功能描述
 
@@ -6180,7 +6180,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<TCPSocketOnMessageListenerResult\> |  |
 
 
-### ESSTCPSocket.OnBindWifi
+### M233TCPSocket.OnBindWifi
 
 #### 功能描述
 
@@ -6195,7 +6195,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OnClose
+### M233TCPSocket.OnClose
 
 #### 功能描述
 
@@ -6208,7 +6208,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OnConnect
+### M233TCPSocket.OnConnect
 
 #### 功能描述
 
@@ -6221,7 +6221,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OnError
+### M233TCPSocket.OnError
 
 #### 功能描述
 
@@ -6234,7 +6234,7 @@ TCPSocket.bindWifi(Object options)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSTCPSocket.OnMessage
+### M233TCPSocket.OnMessage
 
 #### 功能描述
 
@@ -6252,7 +6252,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | needInfo | bool |  |
 
 
-### ESSTCPSocket.Write
+### M233TCPSocket.Write
 
 #### 功能描述
 
@@ -6265,13 +6265,13 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | data | object |  |
 
 
-### ESSUDPSocket.Close
+### M233UDPSocket.Close
 
 #### 功能描述
 
 关闭 UDP Socket 实例，相当于销毁。 在关闭之后，UDP Socket 实例不能再发送消息，每次调用 `UDPSocket.send` 将会触发错误事件，并且 message 事件回调函数也不会再也执行。在 `UDPSocket` 实例被创建后将被 Native 强引用，保证其不被 GC。在 `UDPSocket.close` 后将解除对其的强引用，让 UDPSocket 实例遵从 GC。
 
-### ESSUDPSocket.Connect
+### M233UDPSocket.Connect
 
 #### 功能描述
 
@@ -6286,7 +6286,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | option | UDPSocketConnectOption | 详见 UDPSocketConnectOption 定义 |
 
 
-### ESSUDPSocket.OffClose
+### M233UDPSocket.OffClose
 
 #### 功能描述
 
@@ -6300,7 +6300,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OffError
+### M233UDPSocket.OffError
 
 #### 功能描述
 
@@ -6314,7 +6314,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OffListening
+### M233UDPSocket.OffListening
 
 #### 功能描述
 
@@ -6327,7 +6327,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OffMessage
+### M233UDPSocket.OffMessage
 
 #### 功能描述
 
@@ -6340,7 +6340,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | listener | Action\<UDPSocketOnMessageListenerResult\> |  |
 
 
-### ESSUDPSocket.OnClose
+### M233UDPSocket.OnClose
 
 #### 功能描述
 
@@ -6355,7 +6355,7 @@ UDPSocket.onClose(function listener)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OnError
+### M233UDPSocket.OnError
 
 #### 功能描述
 
@@ -6368,7 +6368,7 @@ UDPSocket.onClose(function listener)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OnListening
+### M233UDPSocket.OnListening
 
 #### 功能描述
 
@@ -6381,7 +6381,7 @@ UDPSocket.onClose(function listener)
 | listener | Action\<GeneralCallbackResult\> |  |
 
 
-### ESSUDPSocket.OnMessage
+### M233UDPSocket.OnMessage
 
 #### 功能描述
 
@@ -6399,7 +6399,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | needInfo | bool |  |
 
 
-### ESSUDPSocket.Send
+### M233UDPSocket.Send
 
 #### 功能描述
 
@@ -6412,7 +6412,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | option | UDPSocketSendOption | 详见 UDPSocketSendOption 定义 |
 
 
-### ESSUDPSocket.SetTTL
+### M233UDPSocket.SetTTL
 
 #### 功能描述
 
@@ -6427,7 +6427,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | ttl | double |  |
 
 
-### ESSUDPSocket.Write
+### M233UDPSocket.Write
 
 #### 功能描述
 
@@ -6435,7 +6435,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 用法与 send 方法相同，如果没有预先调用 connect 则与 send 无差异（注意即使调用了 connect 也需要在本接口填入地址和端口参数）
 
-### ESSUDPSocket.Bind
+### M233UDPSocket.Bind
 
 #### 功能描述
 
@@ -6452,34 +6452,34 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | port | int? |  |
 
 
-### ESSUserInfoButton.InvokeCallback
+### M233UserInfoButton.InvokeCallback
 
 #### 参数
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| res | ESSUserInfoResponse |  |
+| res | M233UserInfoResponse |  |
 
 
-### ESSUserInfoButton.Destroy
+### M233UserInfoButton.Destroy
 
 #### 功能描述
 
 销毁用户信息按钮
 
-### ESSUserInfoButton.Hide
+### M233UserInfoButton.Hide
 
 #### 功能描述
 
 隐藏用户信息按钮。
 
-### ESSUserInfoButton.OffTap
+### M233UserInfoButton.OffTap
 
 #### 功能描述
 
 取消监听用户信息按钮的点击事件
 
-### ESSUserInfoButton.OnTap
+### M233UserInfoButton.OnTap
 
 #### 功能描述
 
@@ -6489,22 +6489,22 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSUserInfoResponse\> |  |
+| action | Action\<M233UserInfoResponse\> |  |
 
 
-### ESSUserInfoButton.Show
+### M233UserInfoButton.Show
 
 #### 功能描述
 
 显示用户信息按钮
 
-### ESSVideo.Play
+### M233Video.Play
 
 #### 功能描述
 
 播放视频
 
-### ESSVideo.OnPlay
+### M233Video.OnPlay
 
 #### 功能描述
 
@@ -6517,7 +6517,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OffPlay
+### M233Video.OffPlay
 
 #### 功能描述
 
@@ -6530,7 +6530,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OnEnded
+### M233Video.OnEnded
 
 #### 功能描述
 
@@ -6543,7 +6543,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OffEnded
+### M233Video.OffEnded
 
 #### 功能描述
 
@@ -6556,7 +6556,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OnError
+### M233Video.OnError
 
 #### 功能描述
 
@@ -6569,7 +6569,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OffError
+### M233Video.OffError
 
 #### 功能描述
 
@@ -6582,7 +6582,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OnPause
+### M233Video.OnPause
 
 #### 功能描述
 
@@ -6595,7 +6595,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OffPause
+### M233Video.OffPause
 
 #### 功能描述
 
@@ -6608,7 +6608,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OnWaiting
+### M233Video.OnWaiting
 
 #### 功能描述
 
@@ -6621,7 +6621,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.OffWaiting
+### M233Video.OffWaiting
 
 #### 功能描述
 
@@ -6634,25 +6634,25 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | action | Action |  |
 
 
-### ESSVideo.Destroy
+### M233Video.Destroy
 
 #### 功能描述
 
 销毁当前实例
 
-### ESSVideo.ExitFullScreen
+### M233Video.ExitFullScreen
 
 #### 功能描述
 
 视频退出全屏
 
-### ESSVideo.Pause
+### M233Video.Pause
 
 #### 功能描述
 
 暂停
 
-### ESSVideo.RequestFullScreen
+### M233Video.RequestFullScreen
 
 #### 功能描述
 
@@ -6665,7 +6665,7 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | direction | int | 设置全屏时视频的方向 0: 正常竖向, 90: 屏幕逆时针90度 . -90: 屏幕顺时针90度 |
 
 
-### ESSVideo.Seek
+### M233Video.Seek
 
 #### 功能描述
 
@@ -6678,13 +6678,13 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 | time | int | 视频跳转到指定位置，单位为 s 秒 |
 
 
-### ESSVideo.Stop
+### M233Video.Stop
 
 #### 功能描述
 
 停止视频
 
-### ESSVideo.OnTimeUpdate
+### M233Video.OnTimeUpdate
 
 #### 功能描述
 
@@ -6694,10 +6694,10 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSVideoTimeUpdate\> |  |
+| action | Action\<M233VideoTimeUpdate\> |  |
 
 
-### ESSVideo.OffTimeUpdate
+### M233Video.OffTimeUpdate
 
 #### 功能描述
 
@@ -6707,10 +6707,10 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSVideoTimeUpdate\> |  |
+| action | Action\<M233VideoTimeUpdate\> |  |
 
 
-### ESSVideo.OnProgress
+### M233Video.OnProgress
 
 #### 功能描述
 
@@ -6720,10 +6720,10 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSVideoProgress\> |  |
+| action | Action\<M233VideoProgress\> |  |
 
 
-### ESSVideo.OffProgress
+### M233Video.OffProgress
 
 #### 功能描述
 
@@ -6733,10 +6733,10 @@ needInfo: 是否需要返回localInfo和remoteInfo，设置为 false 时这两�
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| action | Action\<ESSVideoProgress\> |  |
+| action | Action\<M233VideoProgress\> |  |
 
 
-### AssetBundleExtensions.ESSUnload
+### AssetBundleExtensions.M233Unload
 
 
 #### 参数
@@ -7611,7 +7611,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | errMsg | string |  |
 
 
-### DownloadHandlerESSAssetBundle
+### DownloadHandlerM233AssetBundle
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10795,17 +10795,17 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | value | string |  |
 
 
-### ESSAccountInfo
+### M233AccountInfo
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| miniProgram | ESSAccountInfoMiniProgram |  |
+| miniProgram | M233AccountInfoMiniProgram |  |
 | miniProgramRaw | string |  |
-| plugin | ESSAccountInfoPlugin |  |
+| plugin | M233AccountInfoPlugin |  |
 | pluginRaw | string |  |
 
 
-### ESSAccountInfoMiniProgram
+### M233AccountInfoMiniProgram
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10813,7 +10813,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | envVersion | string |  |
 
 
-### ESSAccountInfoPlugin
+### M233AccountInfoPlugin
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10821,7 +10821,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | version | string |  |
 
 
-### ESSAdBaseStyle
+### M233AdBaseStyle
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10829,14 +10829,14 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | realWidth | int |  |
 
 
-### ESSADErrorResponse
+### M233ADErrorResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | errCode | int |  |
 
 
-### ESSADLoadResponse
+### M233ADLoadResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10844,7 +10844,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | shareValue | int |  |
 
 
-### ESSADResizeResponse
+### M233ADResizeResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10852,15 +10852,15 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | height | int |  |
 
 
-### ESSBannerAd
+### M233BannerAd
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| style | ESSAdBaseStyle |  |
-| onResizeAction | Action\<ESSADResizeResponse\> |  |
+| style | M233AdBaseStyle |  |
+| onResizeAction | Action\<M233ADResizeResponse\> |  |
 
 
-### ESSBaseActionOption
+### M233BaseActionOption
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10875,7 +10875,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | complete | Action\<C\> |  |
 
 
-### ESSBaseResponse
+### M233BaseResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10883,7 +10883,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | errMsg | string |  |
 
 
-### ESSChatOnCallback
+### M233ChatOnCallback
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10891,7 +10891,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | result | string |  |
 
 
-### ESSChatOnCallbackRes
+### M233ChatOnCallbackRes
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10905,7 +10905,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | totalPlayerNumber | int? |  |
 
 
-### ESSChatOptions
+### M233ChatOptions
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10914,7 +10914,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | logoUrl | string | 自定义入口 icon cdn 地址 |
 
 
-### ESSCloudCallFunctionResponse
+### M233CloudCallFunctionResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10922,7 +10922,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | requestID | string |  |
 
 
-### ESSCreateBannerAdParam
+### M233CreateBannerAdParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10932,7 +10932,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | styleRaw | string |  |
 
 
-### ESSCreateCustomAdParam
+### M233CreateCustomAdParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10942,7 +10942,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | styleRaw | string |  |
 
 
-### ESSCreateGameClubButtonParam
+### M233CreateGameClubButtonParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10964,14 +10964,14 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
   - dark
   - light
 
-### ESSCreateInterstitialAdParam
+### M233CreateInterstitialAdParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | adUnitId | string |  |
 
 
-### ESSCreateRewardedVideoAdParam
+### M233CreateRewardedVideoAdParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10979,7 +10979,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | multiton | bool |  |
 
 
-### ESSCreateVideoParam
+### M233CreateVideoParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -10995,31 +10995,31 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | underGameView | bool | 视频是否显示在游戏画布之下 |
 
 
-### ESSCustomAd
+### M233CustomAd
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| style | ESSAdCustomStyle |  |
+| style | M233AdCustomStyle |  |
 | onCloseAction | Action |  |
 | onHideAction | Action |  |
 
 
-### ESSEnv
+### M233Env
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| USER_DATA_PATH | string |         /// Gets 微信提供了一个用户文件目录给开发者，开发者对这个目录有完全自由的读写权限。通过 ESS.env.USER_DATA_PATH 可以获取到这个目录的路径。
+| USER_DATA_PATH | string |         /// Gets 微信提供了一个用户文件目录给开发者，开发者对这个目录有完全自由的读写权限。通过 M233.env.USER_DATA_PATH 可以获取到这个目录的路径。
  |
 
 
-### ESSGameClubButtonStyle
+### M233GameClubButtonStyle
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | styleObj | GameClubButtonStyle |  |
 
 
-### ESSGetFontCallback
+### M233GetFontCallback
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11027,21 +11027,21 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | byteLength | int | 如果返回的是字符串，则数据在这个字段 |
 
 
-### ESSInnerAudioResponse
+### M233InnerAudioResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | result | string |  |
 
 
-### ESSInterstitialAd
+### M233InterstitialAd
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | onCloseAction | Action |  |
 
 
-### ESSJSCallback
+### M233JSCallback
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11050,7 +11050,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | res | string |  |
 
 
-### ESSJSTypeCallback
+### M233JSTypeCallback
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11060,7 +11060,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | method | string |  |
 
 
-### ESSReadFileResponse
+### M233ReadFileResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11069,21 +11069,21 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | stringData | string | 如果返回的是字符串，则数据在这个字段 |
 
 
-### ESSRewardedVideoAd
+### M233RewardedVideoAd
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| onCloseAction | Action\<ESSRewardedVideoAdOnCloseResponse\> |  |
+| onCloseAction | Action\<M233RewardedVideoAdOnCloseResponse\> |  |
 
 
-### ESSRewardedVideoAdOnCloseResponse
+### M233RewardedVideoAdOnCloseResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | isEnded | bool | 视频是否是在用户完整观看的情况下被关闭的,详见 https://developers.weixin.qq.com/minigame/dev/api/ad/RewardedVideoAd.onClose.html |
 
 
-### ESSRewardedVideoAdReportShareBehaviorResponse
+### M233RewardedVideoAdReportShareBehaviorResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11091,7 +11091,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | message | string |  |
 
 
-### ESSSafeArea
+### M233SafeArea
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11103,7 +11103,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | height | int |  |
 
 
-### ESSShareAppMessageParam
+### M233ShareAppMessageParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11115,15 +11115,15 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | path | string |  |
 
 
-### ESSStat
+### M233Stat
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | path | string |  文件的路径 |
-| stats | ESSStatInfo |  |
+| stats | M233StatInfo |  |
 
 
-### ESSStatInfo
+### M233StatInfo
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11133,38 +11133,38 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | lastModifiedTime | long | 文件最后一次被修改的时间，UNIX 时间戳，对应 POSIX stat.st_mtime |
 
 
-### ESSStatOption
+### M233StatOption
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | path | string | 文件/目录路径 (本地路径) |
 
 
-### ESSStatResponse
+### M233StatResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| stats | List\<ESSStat\> |  |
-| one_stat | ESSStatInfo |  |
+| stats | List\<M233Stat\> |  |
+| one_stat | M233StatInfo |  |
 
 
-### ESSTextResponse
+### M233TextResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
 | errCode | int |  |
 
 
-### ESSToTempFilePathParam
+### M233ToTempFilePathParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
-| complete | Action\<ESSTextResponse\> | 接口调用结束的回调函数（调用成功、失败都会执行） |
-| fail | Action\<ESSTextResponse\> | 接口调用失败的回调函数 |
+| complete | Action\<M233TextResponse\> | 接口调用结束的回调函数（调用成功、失败都会执行） |
+| fail | Action\<M233TextResponse\> | 接口调用失败的回调函数 |
 | success | Action\<ToTempFilePathParamSuccessCallbackResult\> | 接口调用成功的回调函数 |
 
 
-### ESSToTempFilePathSyncParam
+### M233ToTempFilePathSyncParam
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11176,7 +11176,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | destHeight | int |  |
 
 
-### ESSUserInfo
+### M233UserInfo
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11189,7 +11189,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | gender | int |  |
 
 
-### ESSUserInfoResponse
+### M233UserInfoResponse
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11198,11 +11198,11 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | encryptedData | string |  |
 | iv | string |  |
 | cloudID | string |  |
-| userInfo | ESSUserInfo |  |
+| userInfo | M233UserInfo |  |
 | userInfoRaw | string |  |
 
 
-### ESSVideoCallback
+### M233VideoCallback
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11211,7 +11211,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | buffered | int | 当前的缓冲进度，缓冲进度区间为 (0~100]，100表示缓冲完成 |
 
 
-### ESSVideoProgress
+### M233VideoProgress
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|
@@ -11219,7 +11219,7 @@ BLEPeripheralServer.writeCharacteristicValue(Object Object)
 | buffered | int | 当前的缓冲进度，缓冲进度区间为 (0~100]，100表示缓冲完成 |
 
 
-### ESSVideoTimeUpdate
+### M233VideoTimeUpdate
 
 | 属性          | 类型     | 说明                     |
 |---------------|----------|--------------------------|

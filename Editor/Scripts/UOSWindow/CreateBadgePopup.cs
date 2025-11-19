@@ -4,7 +4,7 @@ using System;
 using UnityEditor;
 using UnityEngine;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal class CreateBadgePopup : PopupWindowContent
     {

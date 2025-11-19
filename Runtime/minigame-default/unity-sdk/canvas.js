@@ -24,10 +24,10 @@ function getDefaultData(canvas, conf) {
     return config;
 }
 export default {
-    ESSToTempFilePathSync(conf) {
+    M233ToTempFilePathSync(conf) {
         return canvas.toTempFilePathSync(getDefaultData(canvas, conf));
     },
-    ESSToTempFilePath(conf, s, f, c) {
+    M233ToTempFilePath(conf, s, f, c) {
         if (conf) {
             canvas.toTempFilePath({
                 ...getDefaultData(canvas, conf),

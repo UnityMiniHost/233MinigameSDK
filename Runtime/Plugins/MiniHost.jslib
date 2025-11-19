@@ -1,1065 +1,1065 @@
 mergeInto(LibraryManager.library, {
-ESS_RequestPayment:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestPayment(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestPayment:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestPayment(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_AddCard:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_AddCard(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_AddCard:function(conf, callbackId) {
+    window.M233WASMSDK.M233_AddCard(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_AuthPrivateMessage:function(conf, callbackId) {
-window.ESSWASMSDK.ESS_AuthPrivateMessage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_AuthPrivateMessage:function(conf, callbackId) {
+window.M233WASMSDK.M233_AuthPrivateMessage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_Authorize:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_Authorize(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_Authorize:function(conf, callbackId) {
+    window.M233WASMSDK.M233_Authorize(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CheckIsAddedToMyMiniProgram:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CheckIsAddedToMyMiniProgram(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CheckIsAddedToMyMiniProgram:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CheckIsAddedToMyMiniProgram(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CheckSession:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CheckSession(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CheckSession:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CheckSession(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ChooseImage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ChooseImage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ChooseImage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ChooseImage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ChooseMedia:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ChooseMedia(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ChooseMedia:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ChooseMedia(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ChooseMessageFile:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ChooseMessageFile(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ChooseMessageFile:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ChooseMessageFile(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CloseBLEConnection:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CloseBLEConnection(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CloseBLEConnection:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CloseBLEConnection(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CloseBluetoothAdapter:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CloseBluetoothAdapter(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CloseBluetoothAdapter:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CloseBluetoothAdapter(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CompressImage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CompressImage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CompressImage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CompressImage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CreateBLEConnection:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CreateBLEConnection(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CreateBLEConnection:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CreateBLEConnection(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CreateBLEPeripheralServer:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CreateBLEPeripheralServer(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CreateBLEPeripheralServer:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CreateBLEPeripheralServer(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ExitMiniProgram:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ExitMiniProgram(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ExitMiniProgram:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ExitMiniProgram(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ExitVoIPChat:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ExitVoIPChat(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ExitVoIPChat:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ExitVoIPChat(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_FaceDetect:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_FaceDetect(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_FaceDetect:function(conf, callbackId) {
+    window.M233WASMSDK.M233_FaceDetect(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetAvailableAudioSources:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetAvailableAudioSources(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetAvailableAudioSources:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetAvailableAudioSources(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBLEDeviceCharacteristics:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBLEDeviceCharacteristics(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBLEDeviceCharacteristics:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBLEDeviceCharacteristics(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBLEDeviceRSSI:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBLEDeviceRSSI(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBLEDeviceRSSI:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBLEDeviceRSSI(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBLEDeviceServices:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBLEDeviceServices(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBLEDeviceServices:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBLEDeviceServices(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBLEMTU:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBLEMTU(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBLEMTU:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBLEMTU(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBackgroundFetchData:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBackgroundFetchData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBackgroundFetchData:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBackgroundFetchData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBackgroundFetchToken:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBackgroundFetchToken(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBackgroundFetchToken:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBackgroundFetchToken(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBatteryInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBatteryInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBatteryInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBatteryInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBeacons:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBeacons(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBeacons:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBeacons(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBluetoothAdapterState:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBluetoothAdapterState(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBluetoothAdapterState:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBluetoothAdapterState(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetBluetoothDevices:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetBluetoothDevices(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetBluetoothDevices:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetBluetoothDevices(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetChannelsLiveInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetChannelsLiveInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetChannelsLiveInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetChannelsLiveInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetChannelsLiveNoticeInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetChannelsLiveNoticeInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetChannelsLiveNoticeInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetChannelsLiveNoticeInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetClipboardData:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetClipboardData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetClipboardData:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetClipboardData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetConnectedBluetoothDevices:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetConnectedBluetoothDevices(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetConnectedBluetoothDevices:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetConnectedBluetoothDevices(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetExtConfig:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetExtConfig(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetExtConfig:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetExtConfig(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetFuzzyLocation:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetFuzzyLocation(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetFuzzyLocation:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetFuzzyLocation(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetGameClubData:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetGameClubData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetGameClubData:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetGameClubData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetGroupEnterInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetGroupEnterInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetGroupEnterInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetGroupEnterInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetInferenceEnvInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetInferenceEnvInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetInferenceEnvInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetInferenceEnvInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetLocalIPAddress:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetLocalIPAddress(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetLocalIPAddress:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetLocalIPAddress(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetNetworkType:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetNetworkType(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetNetworkType:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetNetworkType(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetPrivacySetting:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetPrivacySetting(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetPrivacySetting:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetPrivacySetting(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetScreenBrightness:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetScreenBrightness(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetScreenBrightness:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetScreenBrightness(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetScreenRecordingState:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetScreenRecordingState(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetScreenRecordingState:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetScreenRecordingState(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetSetting:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetSetting(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetSetting:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetSetting(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetShareInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetShareInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetShareInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetShareInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetStorageInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetStorageInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetStorageInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetStorageInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetSystemInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetSystemInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetSystemInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetSystemInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetSystemInfoAsync:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetSystemInfoAsync(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetSystemInfoAsync:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetSystemInfoAsync(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetUserInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetUserInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetUserInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetUserInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetUserInteractiveStorage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetUserInteractiveStorage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetUserInteractiveStorage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetUserInteractiveStorage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetWeRunData:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetWeRunData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetWeRunData:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetWeRunData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_HideKeyboard:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_HideKeyboard(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_HideKeyboard:function(conf, callbackId) {
+    window.M233WASMSDK.M233_HideKeyboard(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_HideLoading:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_HideLoading(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_HideLoading:function(conf, callbackId) {
+    window.M233WASMSDK.M233_HideLoading(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_HideShareMenu:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_HideShareMenu(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_HideShareMenu:function(conf, callbackId) {
+    window.M233WASMSDK.M233_HideShareMenu(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_HideToast:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_HideToast(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_HideToast:function(conf, callbackId) {
+    window.M233WASMSDK.M233_HideToast(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_InitFaceDetect:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_InitFaceDetect(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_InitFaceDetect:function(conf, callbackId) {
+    window.M233WASMSDK.M233_InitFaceDetect(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_IsBluetoothDevicePaired:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_IsBluetoothDevicePaired(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_IsBluetoothDevicePaired:function(conf, callbackId) {
+    window.M233WASMSDK.M233_IsBluetoothDevicePaired(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_JoinVoIPChat:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_JoinVoIPChat(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_JoinVoIPChat:function(conf, callbackId) {
+    window.M233WASMSDK.M233_JoinVoIPChat(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_Login:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_Login(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_Login:function(conf, callbackId) {
+    window.M233WASMSDK.M233_Login(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_MakeBluetoothPair:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_MakeBluetoothPair(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_MakeBluetoothPair:function(conf, callbackId) {
+    window.M233WASMSDK.M233_MakeBluetoothPair(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_NavigateToMiniProgram:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_NavigateToMiniProgram(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_NavigateToMiniProgram:function(conf, callbackId) {
+    window.M233WASMSDK.M233_NavigateToMiniProgram(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_NotifyBLECharacteristicValueChange:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_NotifyBLECharacteristicValueChange(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_NotifyBLECharacteristicValueChange:function(conf, callbackId) {
+    window.M233WASMSDK.M233_NotifyBLECharacteristicValueChange(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenAppAuthorizeSetting:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenAppAuthorizeSetting(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenAppAuthorizeSetting:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenAppAuthorizeSetting(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenBluetoothAdapter:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenBluetoothAdapter(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenBluetoothAdapter:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenBluetoothAdapter(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenCard:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenCard(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenCard:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenCard(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenChannelsActivity:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenChannelsActivity(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenChannelsActivity:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenChannelsActivity(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenChannelsEvent:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenChannelsEvent(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenChannelsEvent:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenChannelsEvent(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenChannelsLive:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenChannelsLive(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenChannelsLive:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenChannelsLive(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenChannelsUserProfile:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenChannelsUserProfile(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenChannelsUserProfile:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenChannelsUserProfile(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenCustomerServiceChat:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenCustomerServiceChat(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenCustomerServiceChat:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenCustomerServiceChat(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenCustomerServiceConversation:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenCustomerServiceConversation(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenCustomerServiceConversation:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenCustomerServiceConversation(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenPrivacyContract:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenPrivacyContract(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenPrivacyContract:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenPrivacyContract(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenSetting:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenSetting(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenSetting:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenSetting(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenSystemBluetoothSetting:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenSystemBluetoothSetting(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenSystemBluetoothSetting:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenSystemBluetoothSetting(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_PreviewImage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_PreviewImage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_PreviewImage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_PreviewImage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_PreviewMedia:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_PreviewMedia(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_PreviewMedia:function(conf, callbackId) {
+    window.M233WASMSDK.M233_PreviewMedia(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ReadBLECharacteristicValue:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ReadBLECharacteristicValue(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ReadBLECharacteristicValue:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ReadBLECharacteristicValue(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RemoveStorage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RemoveStorage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RemoveStorage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RemoveStorage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RemoveUserCloudStorage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RemoveUserCloudStorage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RemoveUserCloudStorage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RemoveUserCloudStorage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ReportScene:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ReportScene(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ReportScene:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ReportScene(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestMidasFriendPayment:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestMidasFriendPayment(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestMidasFriendPayment:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestMidasFriendPayment(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestMidasPayment:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestMidasPayment(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestMidasPayment:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestMidasPayment(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestSubscribeMessage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestSubscribeMessage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestSubscribeMessage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestSubscribeMessage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestSubscribeSystemMessage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestSubscribeSystemMessage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestSubscribeSystemMessage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestSubscribeSystemMessage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequirePrivacyAuthorize:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequirePrivacyAuthorize(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequirePrivacyAuthorize:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequirePrivacyAuthorize(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RestartMiniProgram:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RestartMiniProgram(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RestartMiniProgram:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RestartMiniProgram(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SaveFileToDisk:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SaveFileToDisk(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SaveFileToDisk:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SaveFileToDisk(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SaveImageToPhotosAlbum:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SaveImageToPhotosAlbum(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SaveImageToPhotosAlbum:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SaveImageToPhotosAlbum(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ScanCode:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ScanCode(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ScanCode:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ScanCode(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetBLEMTU:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetBLEMTU(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetBLEMTU:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetBLEMTU(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetBackgroundFetchToken:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetBackgroundFetchToken(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetBackgroundFetchToken:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetBackgroundFetchToken(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetClipboardData:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetClipboardData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetClipboardData:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetClipboardData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetDeviceOrientation:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetDeviceOrientation(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetDeviceOrientation:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetDeviceOrientation(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetEnableDebug:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetEnableDebug(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetEnableDebug:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetEnableDebug(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetInnerAudioOption:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetInnerAudioOption(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetInnerAudioOption:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetInnerAudioOption(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetKeepScreenOn:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetKeepScreenOn(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetKeepScreenOn:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetKeepScreenOn(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetMenuStyle:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetMenuStyle(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetMenuStyle:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetMenuStyle(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetScreenBrightness:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetScreenBrightness(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetScreenBrightness:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetScreenBrightness(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetStatusBarStyle:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetStatusBarStyle(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetStatusBarStyle:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetStatusBarStyle(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetUserCloudStorage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetUserCloudStorage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetUserCloudStorage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetUserCloudStorage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_SetVisualEffectOnCapture:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_SetVisualEffectOnCapture(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_SetVisualEffectOnCapture:function(conf, callbackId) {
+    window.M233WASMSDK.M233_SetVisualEffectOnCapture(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowActionSheet:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowActionSheet(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowActionSheet:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowActionSheet(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowKeyboard:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowKeyboard(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowKeyboard:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowKeyboard(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowLoading:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowLoading(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowLoading:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowLoading(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowModal:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowModal(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowModal:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowModal(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowShareImageMenu:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowShareImageMenu(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowShareImageMenu:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowShareImageMenu(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowShareMenu:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowShareMenu(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowShareMenu:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowShareMenu(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_ShowToast:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_ShowToast(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_ShowToast:function(conf, callbackId) {
+    window.M233WASMSDK.M233_ShowToast(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartAccelerometer:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartAccelerometer(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartAccelerometer:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartAccelerometer(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartBeaconDiscovery:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartBeaconDiscovery(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartBeaconDiscovery:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartBeaconDiscovery(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartBluetoothDevicesDiscovery:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartBluetoothDevicesDiscovery(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartBluetoothDevicesDiscovery:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartBluetoothDevicesDiscovery(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartCompass:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartCompass(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartCompass:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartCompass(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartDeviceMotionListening:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartDeviceMotionListening(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartDeviceMotionListening:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartDeviceMotionListening(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopAccelerometer:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopAccelerometer(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopAccelerometer:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopAccelerometer(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopBeaconDiscovery:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopBeaconDiscovery(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopBeaconDiscovery:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopBeaconDiscovery(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopBluetoothDevicesDiscovery:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopBluetoothDevicesDiscovery(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopBluetoothDevicesDiscovery:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopBluetoothDevicesDiscovery(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopCompass:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopCompass(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopCompass:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopCompass(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopDeviceMotionListening:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopDeviceMotionListening(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopDeviceMotionListening:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopDeviceMotionListening(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StopFaceDetect:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StopFaceDetect(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StopFaceDetect:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StopFaceDetect(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_UpdateKeyboard:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_UpdateKeyboard(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_UpdateKeyboard:function(conf, callbackId) {
+    window.M233WASMSDK.M233_UpdateKeyboard(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_UpdateShareMenu:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_UpdateShareMenu(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_UpdateShareMenu:function(conf, callbackId) {
+    window.M233WASMSDK.M233_UpdateShareMenu(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_UpdateVoIPChatMuteConfig:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_UpdateVoIPChatMuteConfig(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_UpdateVoIPChatMuteConfig:function(conf, callbackId) {
+    window.M233WASMSDK.M233_UpdateVoIPChatMuteConfig(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_UpdateWeChatApp:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_UpdateWeChatApp(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_UpdateWeChatApp:function(conf, callbackId) {
+    window.M233WASMSDK.M233_UpdateWeChatApp(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_VibrateLong:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_VibrateLong(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_VibrateLong:function(conf, callbackId) {
+    window.M233WASMSDK.M233_VibrateLong(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_VibrateShort:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_VibrateShort(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_VibrateShort:function(conf, callbackId) {
+    window.M233WASMSDK.M233_VibrateShort(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_WriteBLECharacteristicValue:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_WriteBLECharacteristicValue(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_WriteBLECharacteristicValue:function(conf, callbackId) {
+    window.M233WASMSDK.M233_WriteBLECharacteristicValue(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_StartGameLive:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_StartGameLive(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_StartGameLive:function(conf, callbackId) {
+    window.M233WASMSDK.M233_StartGameLive(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_CheckGameLiveEnabled:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_CheckGameLiveEnabled(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_CheckGameLiveEnabled:function(conf, callbackId) {
+    window.M233WASMSDK.M233_CheckGameLiveEnabled(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetUserCurrentGameliveInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetUserCurrentGameliveInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetUserCurrentGameliveInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetUserCurrentGameliveInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetUserRecentGameLiveInfo:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetUserRecentGameLiveInfo(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetUserRecentGameLiveInfo:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetUserRecentGameLiveInfo(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_GetUserGameLiveDetails:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_GetUserGameLiveDetails(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_GetUserGameLiveDetails:function(conf, callbackId) {
+    window.M233WASMSDK.M233_GetUserGameLiveDetails(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenChannelsLiveCollection:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenChannelsLiveCollection(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenChannelsLiveCollection:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenChannelsLiveCollection(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenPage:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenPage(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenPage:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenPage(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestMidasPaymentGameItem:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestMidasPaymentGameItem(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestMidasPaymentGameItem:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestMidasPaymentGameItem(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_RequestSubscribeLiveActivity:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_RequestSubscribeLiveActivity(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_RequestSubscribeLiveActivity:function(conf, callbackId) {
+    window.M233WASMSDK.M233_RequestSubscribeLiveActivity(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
-ESS_OpenBusinessView:function(conf, callbackId) {
-    window.ESSWASMSDK.ESS_OpenBusinessView(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+M233_OpenBusinessView:function(conf, callbackId) {
+    window.M233WASMSDK.M233_OpenBusinessView(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
 },
 
-ESS_ExitPointerLock:function() {
-    window.ESSWASMSDK.ESS_ExitPointerLock();
+M233_ExitPointerLock:function() {
+    window.M233WASMSDK.M233_ExitPointerLock();
 },
-ESS_OperateGameRecorderVideo:function(option){
-    window.ESSWASMSDK.ESS_OperateGameRecorderVideo(_ESSPointer_stringify_adaptor(option));
+M233_OperateGameRecorderVideo:function(option){
+    window.M233WASMSDK.M233_OperateGameRecorderVideo(_M233Pointer_stringify_adaptor(option));
 },
-ESS_RemoveStorageSync:function(key){
-    window.ESSWASMSDK.ESS_RemoveStorageSync(_ESSPointer_stringify_adaptor(key));
+M233_RemoveStorageSync:function(key){
+    window.M233WASMSDK.M233_RemoveStorageSync(_M233Pointer_stringify_adaptor(key));
 },
-ESS_ReportEvent:function(eventId, data){
-    window.ESSWASMSDK.ESS_ReportEvent(_ESSPointer_stringify_adaptor(eventId), _ESSPointer_stringify_adaptor(data));
+M233_ReportEvent:function(eventId, data){
+    window.M233WASMSDK.M233_ReportEvent(_M233Pointer_stringify_adaptor(eventId), _M233Pointer_stringify_adaptor(data));
 },
-ESS_ReportMonitor:function(name, value){
-    window.ESSWASMSDK.ESS_ReportMonitor(_ESSPointer_stringify_adaptor(name), value);
+M233_ReportMonitor:function(name, value){
+    window.M233WASMSDK.M233_ReportMonitor(_M233Pointer_stringify_adaptor(name), value);
 },
-ESS_ReportPerformance:function(id, value, dimensions){
-    window.ESSWASMSDK.ESS_ReportPerformance(id, value, _ESSPointer_stringify_adaptor(dimensions));
+M233_ReportPerformance:function(id, value, dimensions){
+    window.M233WASMSDK.M233_ReportPerformance(id, value, _M233Pointer_stringify_adaptor(dimensions));
 },
-ESS_ReportUserBehaviorBranchAnalytics:function(option){
-    window.ESSWASMSDK.ESS_ReportUserBehaviorBranchAnalytics(_ESSPointer_stringify_adaptor(option));
+M233_ReportUserBehaviorBranchAnalytics:function(option){
+    window.M233WASMSDK.M233_ReportUserBehaviorBranchAnalytics(_M233Pointer_stringify_adaptor(option));
 },
-ESS_RequestPointerLock:function() {
-    window.ESSWASMSDK.ESS_RequestPointerLock();
+M233_RequestPointerLock:function() {
+    window.M233WASMSDK.M233_RequestPointerLock();
 },
-ESS_ReserveChannelsLive:function(option){
-    window.ESSWASMSDK.ESS_ReserveChannelsLive(_ESSPointer_stringify_adaptor(option));
+M233_ReserveChannelsLive:function(option){
+    window.M233WASMSDK.M233_ReserveChannelsLive(_M233Pointer_stringify_adaptor(option));
 },
-ESS_RevokeBufferURL:function(url){
-    window.ESSWASMSDK.ESS_RevokeBufferURL(_ESSPointer_stringify_adaptor(url));
+M233_RevokeBufferURL:function(url){
+    window.M233WASMSDK.M233_RevokeBufferURL(_M233Pointer_stringify_adaptor(url));
 },
-ESS_SetPreferredFramesPerSecond:function(fps){
-    window.ESSWASMSDK.ESS_SetPreferredFramesPerSecond(fps);
+M233_SetPreferredFramesPerSecond:function(fps){
+    window.M233WASMSDK.M233_SetPreferredFramesPerSecond(fps);
 },
-ESS_SetStorageSync:function(key, data){
-    window.ESSWASMSDK.ESS_SetStorageSync(_ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(data));
+M233_SetStorageSync:function(key, data){
+    window.M233WASMSDK.M233_SetStorageSync(_M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(data));
 },
-ESS_ShareAppMessage:function(option){
-    window.ESSWASMSDK.ESS_ShareAppMessage(_ESSPointer_stringify_adaptor(option));
+M233_ShareAppMessage:function(option){
+    window.M233WASMSDK.M233_ShareAppMessage(_M233Pointer_stringify_adaptor(option));
 },
-ESS_TriggerGC:function() {
-    window.ESSWASMSDK.ESS_TriggerGC();
+M233_TriggerGC:function() {
+    window.M233WASMSDK.M233_TriggerGC();
 },
 
-ESS_OnAccelerometerChange:function() {
-    window.ESSWASMSDK.ESS_OnAccelerometerChange();
+M233_OnAccelerometerChange:function() {
+    window.M233WASMSDK.M233_OnAccelerometerChange();
 },
-ESS_OffAccelerometerChange:function() {
-    window.ESSWASMSDK.ESS_OffAccelerometerChange();
+M233_OffAccelerometerChange:function() {
+    window.M233WASMSDK.M233_OffAccelerometerChange();
 },
-ESS_OnAudioInterruptionBegin:function() {
-    window.ESSWASMSDK.ESS_OnAudioInterruptionBegin();
+M233_OnAudioInterruptionBegin:function() {
+    window.M233WASMSDK.M233_OnAudioInterruptionBegin();
 },
-ESS_OffAudioInterruptionBegin:function() {
-    window.ESSWASMSDK.ESS_OffAudioInterruptionBegin();
+M233_OffAudioInterruptionBegin:function() {
+    window.M233WASMSDK.M233_OffAudioInterruptionBegin();
 },
-ESS_OnAudioInterruptionEnd:function() {
-    window.ESSWASMSDK.ESS_OnAudioInterruptionEnd();
+M233_OnAudioInterruptionEnd:function() {
+    window.M233WASMSDK.M233_OnAudioInterruptionEnd();
 },
-ESS_OffAudioInterruptionEnd:function() {
-    window.ESSWASMSDK.ESS_OffAudioInterruptionEnd();
+M233_OffAudioInterruptionEnd:function() {
+    window.M233WASMSDK.M233_OffAudioInterruptionEnd();
 },
-ESS_OnBLEConnectionStateChange:function() {
-    window.ESSWASMSDK.ESS_OnBLEConnectionStateChange();
+M233_OnBLEConnectionStateChange:function() {
+    window.M233WASMSDK.M233_OnBLEConnectionStateChange();
 },
-ESS_OffBLEConnectionStateChange:function() {
-    window.ESSWASMSDK.ESS_OffBLEConnectionStateChange();
+M233_OffBLEConnectionStateChange:function() {
+    window.M233WASMSDK.M233_OffBLEConnectionStateChange();
 },
-ESS_OnBLEMTUChange:function() {
-    window.ESSWASMSDK.ESS_OnBLEMTUChange();
+M233_OnBLEMTUChange:function() {
+    window.M233WASMSDK.M233_OnBLEMTUChange();
 },
-ESS_OffBLEMTUChange:function() {
-    window.ESSWASMSDK.ESS_OffBLEMTUChange();
+M233_OffBLEMTUChange:function() {
+    window.M233WASMSDK.M233_OffBLEMTUChange();
 },
-ESS_OnBLEPeripheralConnectionStateChanged:function() {
-    window.ESSWASMSDK.ESS_OnBLEPeripheralConnectionStateChanged();
+M233_OnBLEPeripheralConnectionStateChanged:function() {
+    window.M233WASMSDK.M233_OnBLEPeripheralConnectionStateChanged();
 },
-ESS_OffBLEPeripheralConnectionStateChanged:function() {
-    window.ESSWASMSDK.ESS_OffBLEPeripheralConnectionStateChanged();
+M233_OffBLEPeripheralConnectionStateChanged:function() {
+    window.M233WASMSDK.M233_OffBLEPeripheralConnectionStateChanged();
 },
-ESS_OnBackgroundFetchData:function() {
-    window.ESSWASMSDK.ESS_OnBackgroundFetchData();
+M233_OnBackgroundFetchData:function() {
+    window.M233WASMSDK.M233_OnBackgroundFetchData();
 },
-ESS_OnBeaconServiceChange:function() {
-    window.ESSWASMSDK.ESS_OnBeaconServiceChange();
+M233_OnBeaconServiceChange:function() {
+    window.M233WASMSDK.M233_OnBeaconServiceChange();
 },
-ESS_OffBeaconServiceChange:function() {
-    window.ESSWASMSDK.ESS_OffBeaconServiceChange();
+M233_OffBeaconServiceChange:function() {
+    window.M233WASMSDK.M233_OffBeaconServiceChange();
 },
-ESS_OnBeaconUpdate:function() {
-    window.ESSWASMSDK.ESS_OnBeaconUpdate();
+M233_OnBeaconUpdate:function() {
+    window.M233WASMSDK.M233_OnBeaconUpdate();
 },
-ESS_OffBeaconUpdate:function() {
-    window.ESSWASMSDK.ESS_OffBeaconUpdate();
+M233_OffBeaconUpdate:function() {
+    window.M233WASMSDK.M233_OffBeaconUpdate();
 },
-ESS_OnBluetoothAdapterStateChange:function() {
-    window.ESSWASMSDK.ESS_OnBluetoothAdapterStateChange();
+M233_OnBluetoothAdapterStateChange:function() {
+    window.M233WASMSDK.M233_OnBluetoothAdapterStateChange();
 },
-ESS_OffBluetoothAdapterStateChange:function() {
-    window.ESSWASMSDK.ESS_OffBluetoothAdapterStateChange();
+M233_OffBluetoothAdapterStateChange:function() {
+    window.M233WASMSDK.M233_OffBluetoothAdapterStateChange();
 },
-ESS_OnBluetoothDeviceFound:function() {
-    window.ESSWASMSDK.ESS_OnBluetoothDeviceFound();
+M233_OnBluetoothDeviceFound:function() {
+    window.M233WASMSDK.M233_OnBluetoothDeviceFound();
 },
-ESS_OffBluetoothDeviceFound:function() {
-    window.ESSWASMSDK.ESS_OffBluetoothDeviceFound();
+M233_OffBluetoothDeviceFound:function() {
+    window.M233WASMSDK.M233_OffBluetoothDeviceFound();
 },
-ESS_OnCompassChange:function() {
-    window.ESSWASMSDK.ESS_OnCompassChange();
+M233_OnCompassChange:function() {
+    window.M233WASMSDK.M233_OnCompassChange();
 },
-ESS_OffCompassChange:function() {
-    window.ESSWASMSDK.ESS_OffCompassChange();
+M233_OffCompassChange:function() {
+    window.M233WASMSDK.M233_OffCompassChange();
 },
-ESS_OnDeviceMotionChange:function() {
-    window.ESSWASMSDK.ESS_OnDeviceMotionChange();
+M233_OnDeviceMotionChange:function() {
+    window.M233WASMSDK.M233_OnDeviceMotionChange();
 },
-ESS_OffDeviceMotionChange:function() {
-    window.ESSWASMSDK.ESS_OffDeviceMotionChange();
+M233_OffDeviceMotionChange:function() {
+    window.M233WASMSDK.M233_OffDeviceMotionChange();
 },
-ESS_OnDeviceOrientationChange:function() {
-    window.ESSWASMSDK.ESS_OnDeviceOrientationChange();
+M233_OnDeviceOrientationChange:function() {
+    window.M233WASMSDK.M233_OnDeviceOrientationChange();
 },
-ESS_OffDeviceOrientationChange:function() {
-    window.ESSWASMSDK.ESS_OffDeviceOrientationChange();
+M233_OffDeviceOrientationChange:function() {
+    window.M233WASMSDK.M233_OffDeviceOrientationChange();
 },
-ESS_OnError:function() {
-    window.ESSWASMSDK.ESS_OnError();
+M233_OnError:function() {
+    window.M233WASMSDK.M233_OnError();
 },
-ESS_OffError:function() {
-    window.ESSWASMSDK.ESS_OffError();
+M233_OffError:function() {
+    window.M233WASMSDK.M233_OffError();
 },
-ESS_OnHide:function() {
-    window.ESSWASMSDK.ESS_OnHide();
+M233_OnHide:function() {
+    window.M233WASMSDK.M233_OnHide();
 },
-ESS_OffHide:function() {
-    window.ESSWASMSDK.ESS_OffHide();
+M233_OffHide:function() {
+    window.M233WASMSDK.M233_OffHide();
 },
-ESS_OnInteractiveStorageModified:function() {
-    window.ESSWASMSDK.ESS_OnInteractiveStorageModified();
+M233_OnInteractiveStorageModified:function() {
+    window.M233WASMSDK.M233_OnInteractiveStorageModified();
 },
-ESS_OffInteractiveStorageModified:function() {
-    window.ESSWASMSDK.ESS_OffInteractiveStorageModified();
+M233_OffInteractiveStorageModified:function() {
+    window.M233WASMSDK.M233_OffInteractiveStorageModified();
 },
-ESS_OnKeyDown:function() {
-    window.ESSWASMSDK.ESS_OnKeyDown();
+M233_OnKeyDown:function() {
+    window.M233WASMSDK.M233_OnKeyDown();
 },
-ESS_OffKeyDown:function() {
-    window.ESSWASMSDK.ESS_OffKeyDown();
+M233_OffKeyDown:function() {
+    window.M233WASMSDK.M233_OffKeyDown();
 },
-ESS_OnKeyUp:function() {
-    window.ESSWASMSDK.ESS_OnKeyUp();
+M233_OnKeyUp:function() {
+    window.M233WASMSDK.M233_OnKeyUp();
 },
-ESS_OffKeyUp:function() {
-    window.ESSWASMSDK.ESS_OffKeyUp();
+M233_OffKeyUp:function() {
+    window.M233WASMSDK.M233_OffKeyUp();
 },
-ESS_OnKeyboardComplete:function() {
-    window.ESSWASMSDK.ESS_OnKeyboardComplete();
+M233_OnKeyboardComplete:function() {
+    window.M233WASMSDK.M233_OnKeyboardComplete();
 },
-ESS_OffKeyboardComplete:function() {
-    window.ESSWASMSDK.ESS_OffKeyboardComplete();
+M233_OffKeyboardComplete:function() {
+    window.M233WASMSDK.M233_OffKeyboardComplete();
 },
-ESS_OnKeyboardConfirm:function() {
-    window.ESSWASMSDK.ESS_OnKeyboardConfirm();
+M233_OnKeyboardConfirm:function() {
+    window.M233WASMSDK.M233_OnKeyboardConfirm();
 },
-ESS_OffKeyboardConfirm:function() {
-    window.ESSWASMSDK.ESS_OffKeyboardConfirm();
+M233_OffKeyboardConfirm:function() {
+    window.M233WASMSDK.M233_OffKeyboardConfirm();
 },
-ESS_OnKeyboardHeightChange:function() {
-    window.ESSWASMSDK.ESS_OnKeyboardHeightChange();
+M233_OnKeyboardHeightChange:function() {
+    window.M233WASMSDK.M233_OnKeyboardHeightChange();
 },
-ESS_OffKeyboardHeightChange:function() {
-    window.ESSWASMSDK.ESS_OffKeyboardHeightChange();
+M233_OffKeyboardHeightChange:function() {
+    window.M233WASMSDK.M233_OffKeyboardHeightChange();
 },
-ESS_OnKeyboardInput:function() {
-    window.ESSWASMSDK.ESS_OnKeyboardInput();
+M233_OnKeyboardInput:function() {
+    window.M233WASMSDK.M233_OnKeyboardInput();
 },
-ESS_OffKeyboardInput:function() {
-    window.ESSWASMSDK.ESS_OffKeyboardInput();
+M233_OffKeyboardInput:function() {
+    window.M233WASMSDK.M233_OffKeyboardInput();
 },
-ESS_OnMemoryWarning:function() {
-    window.ESSWASMSDK.ESS_OnMemoryWarning();
+M233_OnMemoryWarning:function() {
+    window.M233WASMSDK.M233_OnMemoryWarning();
 },
-ESS_OffMemoryWarning:function() {
-    window.ESSWASMSDK.ESS_OffMemoryWarning();
+M233_OffMemoryWarning:function() {
+    window.M233WASMSDK.M233_OffMemoryWarning();
 },
-ESS_OnMessage:function() {
-    window.ESSWASMSDK.ESS_OnMessage();
+M233_OnMessage:function() {
+    window.M233WASMSDK.M233_OnMessage();
 },
-ESS_OnMouseDown:function() {
-    window.ESSWASMSDK.ESS_OnMouseDown();
+M233_OnMouseDown:function() {
+    window.M233WASMSDK.M233_OnMouseDown();
 },
-ESS_OffMouseDown:function() {
-    window.ESSWASMSDK.ESS_OffMouseDown();
+M233_OffMouseDown:function() {
+    window.M233WASMSDK.M233_OffMouseDown();
 },
-ESS_OnMouseMove:function() {
-    window.ESSWASMSDK.ESS_OnMouseMove();
+M233_OnMouseMove:function() {
+    window.M233WASMSDK.M233_OnMouseMove();
 },
-ESS_OffMouseMove:function() {
-    window.ESSWASMSDK.ESS_OffMouseMove();
+M233_OffMouseMove:function() {
+    window.M233WASMSDK.M233_OffMouseMove();
 },
-ESS_OnMouseUp:function() {
-    window.ESSWASMSDK.ESS_OnMouseUp();
+M233_OnMouseUp:function() {
+    window.M233WASMSDK.M233_OnMouseUp();
 },
-ESS_OffMouseUp:function() {
-    window.ESSWASMSDK.ESS_OffMouseUp();
+M233_OffMouseUp:function() {
+    window.M233WASMSDK.M233_OffMouseUp();
 },
-ESS_OnNetworkStatusChange:function() {
-    window.ESSWASMSDK.ESS_OnNetworkStatusChange();
+M233_OnNetworkStatusChange:function() {
+    window.M233WASMSDK.M233_OnNetworkStatusChange();
 },
-ESS_OffNetworkStatusChange:function() {
-    window.ESSWASMSDK.ESS_OffNetworkStatusChange();
+M233_OffNetworkStatusChange:function() {
+    window.M233WASMSDK.M233_OffNetworkStatusChange();
 },
-ESS_OnNetworkWeakChange:function() {
-    window.ESSWASMSDK.ESS_OnNetworkWeakChange();
+M233_OnNetworkWeakChange:function() {
+    window.M233WASMSDK.M233_OnNetworkWeakChange();
 },
-ESS_OffNetworkWeakChange:function() {
-    window.ESSWASMSDK.ESS_OffNetworkWeakChange();
+M233_OffNetworkWeakChange:function() {
+    window.M233WASMSDK.M233_OffNetworkWeakChange();
 },
-ESS_OnScreenRecordingStateChanged:function() {
-    window.ESSWASMSDK.ESS_OnScreenRecordingStateChanged();
+M233_OnScreenRecordingStateChanged:function() {
+    window.M233WASMSDK.M233_OnScreenRecordingStateChanged();
 },
-ESS_OffScreenRecordingStateChanged:function() {
-    window.ESSWASMSDK.ESS_OffScreenRecordingStateChanged();
+M233_OffScreenRecordingStateChanged:function() {
+    window.M233WASMSDK.M233_OffScreenRecordingStateChanged();
 },
-ESS_OnShareMessageToFriend:function() {
-    window.ESSWASMSDK.ESS_OnShareMessageToFriend();
+M233_OnShareMessageToFriend:function() {
+    window.M233WASMSDK.M233_OnShareMessageToFriend();
 },
-ESS_OnShow:function() {
-    window.ESSWASMSDK.ESS_OnShow();
+M233_OnShow:function() {
+    window.M233WASMSDK.M233_OnShow();
 },
-ESS_OffShow:function() {
-    window.ESSWASMSDK.ESS_OffShow();
+M233_OffShow:function() {
+    window.M233WASMSDK.M233_OffShow();
 },
-ESS_OnUnhandledRejection:function() {
-    window.ESSWASMSDK.ESS_OnUnhandledRejection();
+M233_OnUnhandledRejection:function() {
+    window.M233WASMSDK.M233_OnUnhandledRejection();
 },
-ESS_OffUnhandledRejection:function() {
-    window.ESSWASMSDK.ESS_OffUnhandledRejection();
+M233_OffUnhandledRejection:function() {
+    window.M233WASMSDK.M233_OffUnhandledRejection();
 },
-ESS_OnUserCaptureScreen:function() {
-    window.ESSWASMSDK.ESS_OnUserCaptureScreen();
+M233_OnUserCaptureScreen:function() {
+    window.M233WASMSDK.M233_OnUserCaptureScreen();
 },
-ESS_OffUserCaptureScreen:function() {
-    window.ESSWASMSDK.ESS_OffUserCaptureScreen();
+M233_OffUserCaptureScreen:function() {
+    window.M233WASMSDK.M233_OffUserCaptureScreen();
 },
-ESS_OnVoIPChatInterrupted:function() {
-    window.ESSWASMSDK.ESS_OnVoIPChatInterrupted();
+M233_OnVoIPChatInterrupted:function() {
+    window.M233WASMSDK.M233_OnVoIPChatInterrupted();
 },
-ESS_OffVoIPChatInterrupted:function() {
-    window.ESSWASMSDK.ESS_OffVoIPChatInterrupted();
+M233_OffVoIPChatInterrupted:function() {
+    window.M233WASMSDK.M233_OffVoIPChatInterrupted();
 },
-ESS_OnVoIPChatMembersChanged:function() {
-    window.ESSWASMSDK.ESS_OnVoIPChatMembersChanged();
+M233_OnVoIPChatMembersChanged:function() {
+    window.M233WASMSDK.M233_OnVoIPChatMembersChanged();
 },
-ESS_OffVoIPChatMembersChanged:function() {
-    window.ESSWASMSDK.ESS_OffVoIPChatMembersChanged();
+M233_OffVoIPChatMembersChanged:function() {
+    window.M233WASMSDK.M233_OffVoIPChatMembersChanged();
 },
-ESS_OnVoIPChatSpeakersChanged:function() {
-    window.ESSWASMSDK.ESS_OnVoIPChatSpeakersChanged();
+M233_OnVoIPChatSpeakersChanged:function() {
+    window.M233WASMSDK.M233_OnVoIPChatSpeakersChanged();
 },
-ESS_OffVoIPChatSpeakersChanged:function() {
-    window.ESSWASMSDK.ESS_OffVoIPChatSpeakersChanged();
+M233_OffVoIPChatSpeakersChanged:function() {
+    window.M233WASMSDK.M233_OffVoIPChatSpeakersChanged();
 },
-ESS_OnVoIPChatStateChanged:function() {
-    window.ESSWASMSDK.ESS_OnVoIPChatStateChanged();
+M233_OnVoIPChatStateChanged:function() {
+    window.M233WASMSDK.M233_OnVoIPChatStateChanged();
 },
-ESS_OffVoIPChatStateChanged:function() {
-    window.ESSWASMSDK.ESS_OffVoIPChatStateChanged();
+M233_OffVoIPChatStateChanged:function() {
+    window.M233WASMSDK.M233_OffVoIPChatStateChanged();
 },
-ESS_OnWheel:function() {
-    window.ESSWASMSDK.ESS_OnWheel();
+M233_OnWheel:function() {
+    window.M233WASMSDK.M233_OnWheel();
 },
-ESS_OffWheel:function() {
-    window.ESSWASMSDK.ESS_OffWheel();
+M233_OffWheel:function() {
+    window.M233WASMSDK.M233_OffWheel();
 },
-ESS_OnWindowResize:function() {
-    window.ESSWASMSDK.ESS_OnWindowResize();
+M233_OnWindowResize:function() {
+    window.M233WASMSDK.M233_OnWindowResize();
 },
-ESS_OffWindowResize:function() {
-    window.ESSWASMSDK.ESS_OffWindowResize();
+M233_OffWindowResize:function() {
+    window.M233WASMSDK.M233_OffWindowResize();
 },
 
-ESS_OnAddToFavorites:function() {
-    window.ESSWASMSDK.ESS_OnAddToFavorites();
+M233_OnAddToFavorites:function() {
+    window.M233WASMSDK.M233_OnAddToFavorites();
 },
-ESS_OffAddToFavorites:function() {
-    window.ESSWASMSDK.ESS_OffAddToFavorites();
+M233_OffAddToFavorites:function() {
+    window.M233WASMSDK.M233_OffAddToFavorites();
 },
-ESS_OnAddToFavorites_Resolve:function(conf){
-    window.ESSWASMSDK.ESS_OnAddToFavorites_Resolve(_ESSPointer_stringify_adaptor(conf));
+M233_OnAddToFavorites_Resolve:function(conf){
+    window.M233WASMSDK.M233_OnAddToFavorites_Resolve(_M233Pointer_stringify_adaptor(conf));
 },
-ESS_OnCopyUrl:function() {
-    window.ESSWASMSDK.ESS_OnCopyUrl();
+M233_OnCopyUrl:function() {
+    window.M233WASMSDK.M233_OnCopyUrl();
 },
-ESS_OffCopyUrl:function() {
-    window.ESSWASMSDK.ESS_OffCopyUrl();
+M233_OffCopyUrl:function() {
+    window.M233WASMSDK.M233_OffCopyUrl();
 },
-ESS_OnCopyUrl_Resolve:function(conf){
-    window.ESSWASMSDK.ESS_OnCopyUrl_Resolve(_ESSPointer_stringify_adaptor(conf));
+M233_OnCopyUrl_Resolve:function(conf){
+    window.M233WASMSDK.M233_OnCopyUrl_Resolve(_M233Pointer_stringify_adaptor(conf));
 },
-ESS_OnHandoff:function() {
-    window.ESSWASMSDK.ESS_OnHandoff();
+M233_OnHandoff:function() {
+    window.M233WASMSDK.M233_OnHandoff();
 },
-ESS_OffHandoff:function() {
-    window.ESSWASMSDK.ESS_OffHandoff();
+M233_OffHandoff:function() {
+    window.M233WASMSDK.M233_OffHandoff();
 },
-ESS_OnHandoff_Resolve:function(conf){
-    window.ESSWASMSDK.ESS_OnHandoff_Resolve(_ESSPointer_stringify_adaptor(conf));
+M233_OnHandoff_Resolve:function(conf){
+    window.M233WASMSDK.M233_OnHandoff_Resolve(_M233Pointer_stringify_adaptor(conf));
 },
-ESS_OnShareTimeline:function() {
-    window.ESSWASMSDK.ESS_OnShareTimeline();
+M233_OnShareTimeline:function() {
+    window.M233WASMSDK.M233_OnShareTimeline();
 },
-ESS_OffShareTimeline:function() {
-    window.ESSWASMSDK.ESS_OffShareTimeline();
+M233_OffShareTimeline:function() {
+    window.M233WASMSDK.M233_OffShareTimeline();
 },
-ESS_OnShareTimeline_Resolve:function(conf){
-    window.ESSWASMSDK.ESS_OnShareTimeline_Resolve(_ESSPointer_stringify_adaptor(conf));
+M233_OnShareTimeline_Resolve:function(conf){
+    window.M233WASMSDK.M233_OnShareTimeline_Resolve(_M233Pointer_stringify_adaptor(conf));
 },
-ESS_OnGameLiveStateChange:function() {
-    window.ESSWASMSDK.ESS_OnGameLiveStateChange();
+M233_OnGameLiveStateChange:function() {
+    window.M233WASMSDK.M233_OnGameLiveStateChange();
 },
-ESS_OffGameLiveStateChange:function() {
-    window.ESSWASMSDK.ESS_OffGameLiveStateChange();
+M233_OffGameLiveStateChange:function() {
+    window.M233WASMSDK.M233_OffGameLiveStateChange();
 },
-ESS_OnGameLiveStateChange_Resolve:function(conf){
-    window.ESSWASMSDK.ESS_OnGameLiveStateChange_Resolve(_ESSPointer_stringify_adaptor(conf));
+M233_OnGameLiveStateChange_Resolve:function(conf){
+    window.M233WASMSDK.M233_OnGameLiveStateChange_Resolve(_M233Pointer_stringify_adaptor(conf));
 },
 
-ESS_SetHandoffQuery:function(
+M233_SetHandoffQuery:function(
     query
 ){
-    var res = window.ESSWASMSDK.ESS_SetHandoffQuery(_ESSPointer_stringify_adaptor(query));
+    var res = window.M233WASMSDK.M233_SetHandoffQuery(_M233Pointer_stringify_adaptor(query));
     return res;
 },
-ESS_GetAccountInfoSync:function(
+M233_GetAccountInfoSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetAccountInfoSync();
+    var res = window.M233WASMSDK.M233_GetAccountInfoSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetAppAuthorizeSetting:function(
+M233_GetAppAuthorizeSetting:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetAppAuthorizeSetting();
+    var res = window.M233WASMSDK.M233_GetAppAuthorizeSetting();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetAppBaseInfo:function(
+M233_GetAppBaseInfo:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetAppBaseInfo();
+    var res = window.M233WASMSDK.M233_GetAppBaseInfo();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetBatteryInfoSync:function(
+M233_GetBatteryInfoSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetBatteryInfoSync();
+    var res = window.M233WASMSDK.M233_GetBatteryInfoSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetDeviceInfo:function(
+M233_GetDeviceInfo:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetDeviceInfo();
+    var res = window.M233WASMSDK.M233_GetDeviceInfo();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetEnterOptionsSync:function(
+M233_GetEnterOptionsSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetEnterOptionsSync();
+    var res = window.M233WASMSDK.M233_GetEnterOptionsSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetExptInfoSync:function(
+M233_GetExptInfoSync:function(
     keys
 ){
-    var res = window.ESSWASMSDK.ESS_GetExptInfoSync(_ESSPointer_stringify_adaptor(keys));
+    var res = window.M233WASMSDK.M233_GetExptInfoSync(_M233Pointer_stringify_adaptor(keys));
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetExtConfigSync:function(
+M233_GetExtConfigSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetExtConfigSync();
+    var res = window.M233WASMSDK.M233_GetExtConfigSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetLaunchOptionsSync:function(
+M233_GetLaunchOptionsSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetLaunchOptionsSync();
+    var res = window.M233WASMSDK.M233_GetLaunchOptionsSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetMenuButtonBoundingClientRect:function(
+M233_GetMenuButtonBoundingClientRect:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetMenuButtonBoundingClientRect();
+    var res = window.M233WASMSDK.M233_GetMenuButtonBoundingClientRect();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetStorageInfoSync:function(
+M233_GetStorageInfoSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetStorageInfoSync();
+    var res = window.M233WASMSDK.M233_GetStorageInfoSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetSystemInfoSync:function(
+M233_GetSystemInfoSync:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetSystemInfoSync();
+    var res = window.M233WASMSDK.M233_GetSystemInfoSync();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetSystemSetting:function(
+M233_GetSystemSetting:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetSystemSetting();
+    var res = window.M233WASMSDK.M233_GetSystemSetting();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetWindowInfo:function(
+M233_GetWindowInfo:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetWindowInfo();
+    var res = window.M233WASMSDK.M233_GetWindowInfo();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_CreateImageData:function(
+M233_CreateImageData:function(
 ){
-    var res = window.ESSWASMSDK.ESS_CreateImageData();
+    var res = window.M233WASMSDK.M233_CreateImageData();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_CreatePath2D:function(
+M233_CreatePath2D:function(
 ){
-    var res = window.ESSWASMSDK.ESS_CreatePath2D();
+    var res = window.M233WASMSDK.M233_CreatePath2D();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_IsPointerLocked:function(
+M233_IsPointerLocked:function(
 ){
-    var res = window.ESSWASMSDK.ESS_IsPointerLocked();
+    var res = window.M233WASMSDK.M233_IsPointerLocked();
     return res;
 },
-ESS_IsVKSupport:function(
+M233_IsVKSupport:function(
     version
 ){
-    var res = window.ESSWASMSDK.ESS_IsVKSupport(_ESSPointer_stringify_adaptor(version));
+    var res = window.M233WASMSDK.M233_IsVKSupport(_M233Pointer_stringify_adaptor(version));
     return res;
 },
-ESS_SetCursor:function(
+M233_SetCursor:function(
     path,x,y
 ){
-    var res = window.ESSWASMSDK.ESS_SetCursor(_ESSPointer_stringify_adaptor(path),x,y);
+    var res = window.M233WASMSDK.M233_SetCursor(_M233Pointer_stringify_adaptor(path),x,y);
     return res;
 },
-ESS_SetMessageToFriendQuery:function(
+M233_SetMessageToFriendQuery:function(
     option
 ){
-    var res = window.ESSWASMSDK.ESS_SetMessageToFriendQuery(_ESSPointer_stringify_adaptor(option));
+    var res = window.M233WASMSDK.M233_SetMessageToFriendQuery(_M233Pointer_stringify_adaptor(option));
     return res;
 },
-ESS_GetTextLineHeight:function(
+M233_GetTextLineHeight:function(
     option
 ){
-    var res = window.ESSWASMSDK.ESS_GetTextLineHeight(_ESSPointer_stringify_adaptor(option));
+    var res = window.M233WASMSDK.M233_GetTextLineHeight(_M233Pointer_stringify_adaptor(option));
     return res;
 },
-ESS_LoadFont:function(
+M233_LoadFont:function(
     path
 ){
-    var res = window.ESSWASMSDK.ESS_LoadFont(_ESSPointer_stringify_adaptor(path));
+    var res = window.M233WASMSDK.M233_LoadFont(_M233Pointer_stringify_adaptor(path));
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetGameLiveState:function(
+M233_GetGameLiveState:function(
 ){
-    var res = window.ESSWASMSDK.ESS_GetGameLiveState();
+    var res = window.M233WASMSDK.M233_GetGameLiveState();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
 
-ESS_DownloadFile:function(conf) {
-    var res = window.ESSWASMSDK.ESS_DownloadFile(_ESSPointer_stringify_adaptor(conf));
+M233_DownloadFile:function(conf) {
+    var res = window.M233WASMSDK.M233_DownloadFile(_M233Pointer_stringify_adaptor(conf));
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_CreateFeedbackButton:function(option) {
-    var res = window.ESSWASMSDK.ESS_CreateFeedbackButton(_ESSPointer_stringify_adaptor(option));
+M233_CreateFeedbackButton:function(option) {
+    var res = window.M233WASMSDK.M233_CreateFeedbackButton(_M233Pointer_stringify_adaptor(option));
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetLogManager:function(option) {
-    var res = window.ESSWASMSDK.ESS_GetLogManager(_ESSPointer_stringify_adaptor(option));
+M233_GetLogManager:function(option) {
+    var res = window.M233WASMSDK.M233_GetLogManager(_M233Pointer_stringify_adaptor(option));
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetRealtimeLogManager:function() {
-    var res = window.ESSWASMSDK.ESS_GetRealtimeLogManager();
+M233_GetRealtimeLogManager:function() {
+    var res = window.M233WASMSDK.M233_GetRealtimeLogManager();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_GetUpdateManager:function() {
-    var res = window.ESSWASMSDK.ESS_GetUpdateManager();
+M233_GetUpdateManager:function() {
+    var res = window.M233WASMSDK.M233_GetUpdateManager();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_CreateVideoDecoder:function() {
-    var res = window.ESSWASMSDK.ESS_CreateVideoDecoder();
+M233_CreateVideoDecoder:function() {
+    var res = window.M233WASMSDK.M233_CreateVideoDecoder();
     var bufferSize = lengthBytesUTF8(res || '') + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
 
-ESS_DownloadTaskAbort:function(id) {
-    window.ESSWASMSDK.ESS_DownloadTaskAbort(_ESSPointer_stringify_adaptor(id));
+M233_DownloadTaskAbort:function(id) {
+    window.M233WASMSDK.M233_DownloadTaskAbort(_M233Pointer_stringify_adaptor(id));
 },
-ESS_DownloadTaskOffHeadersReceived:function(id) {
-    window.ESSWASMSDK.ESS_DownloadTaskOffHeadersReceived(_ESSPointer_stringify_adaptor(id));
+M233_DownloadTaskOffHeadersReceived:function(id) {
+    window.M233WASMSDK.M233_DownloadTaskOffHeadersReceived(_M233Pointer_stringify_adaptor(id));
 },
-ESS_DownloadTaskOffProgressUpdate:function(id) {
-    window.ESSWASMSDK.ESS_DownloadTaskOffProgressUpdate(_ESSPointer_stringify_adaptor(id));
+M233_DownloadTaskOffProgressUpdate:function(id) {
+    window.M233WASMSDK.M233_DownloadTaskOffProgressUpdate(_M233Pointer_stringify_adaptor(id));
 },
-ESS_DownloadTaskOnHeadersReceived:function(id) {
-    window.ESSWASMSDK.ESS_DownloadTaskOnHeadersReceived(_ESSPointer_stringify_adaptor(id));
+M233_DownloadTaskOnHeadersReceived:function(id) {
+    window.M233WASMSDK.M233_DownloadTaskOnHeadersReceived(_M233Pointer_stringify_adaptor(id));
 },
-ESS_DownloadTaskOnProgressUpdate:function(id) {
-    window.ESSWASMSDK.ESS_DownloadTaskOnProgressUpdate(_ESSPointer_stringify_adaptor(id));
+M233_DownloadTaskOnProgressUpdate:function(id) {
+    window.M233WASMSDK.M233_DownloadTaskOnProgressUpdate(_M233Pointer_stringify_adaptor(id));
 },
-ESSFeedbackButtonSetProperty: function(id, key, value) {
-  window.ESSWASMSDK.ESSFeedbackButtonSetProperty(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(value));
+M233FeedbackButtonSetProperty: function(id, key, value) {
+  window.M233WASMSDK.M233FeedbackButtonSetProperty(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(value));
 },
-ESS_FeedbackButtonDestroy:function(id) {
-    window.ESSWASMSDK.ESS_FeedbackButtonDestroy(_ESSPointer_stringify_adaptor(id));
+M233_FeedbackButtonDestroy:function(id) {
+    window.M233WASMSDK.M233_FeedbackButtonDestroy(_M233Pointer_stringify_adaptor(id));
 },
-ESS_FeedbackButtonHide:function(id) {
-    window.ESSWASMSDK.ESS_FeedbackButtonHide(_ESSPointer_stringify_adaptor(id));
+M233_FeedbackButtonHide:function(id) {
+    window.M233WASMSDK.M233_FeedbackButtonHide(_M233Pointer_stringify_adaptor(id));
 },
-ESS_FeedbackButtonOffTap:function(id) {
-    window.ESSWASMSDK.ESS_FeedbackButtonOffTap(_ESSPointer_stringify_adaptor(id));
+M233_FeedbackButtonOffTap:function(id) {
+    window.M233WASMSDK.M233_FeedbackButtonOffTap(_M233Pointer_stringify_adaptor(id));
 },
-ESS_FeedbackButtonOnTap:function(id) {
-    window.ESSWASMSDK.ESS_FeedbackButtonOnTap(_ESSPointer_stringify_adaptor(id));
+M233_FeedbackButtonOnTap:function(id) {
+    window.M233WASMSDK.M233_FeedbackButtonOnTap(_M233Pointer_stringify_adaptor(id));
 },
-ESS_FeedbackButtonShow:function(id) {
-    window.ESSWASMSDK.ESS_FeedbackButtonShow(_ESSPointer_stringify_adaptor(id));
+M233_FeedbackButtonShow:function(id) {
+    window.M233WASMSDK.M233_FeedbackButtonShow(_M233Pointer_stringify_adaptor(id));
 },
-ESS_LogManagerDebug:function(id, args) {
-    window.ESSWASMSDK.ESS_LogManagerDebug(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_LogManagerDebug:function(id, args) {
+    window.M233WASMSDK.M233_LogManagerDebug(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_LogManagerInfo:function(id, args) {
-    window.ESSWASMSDK.ESS_LogManagerInfo(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_LogManagerInfo:function(id, args) {
+    window.M233WASMSDK.M233_LogManagerInfo(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_LogManagerLog:function(id, args) {
-    window.ESSWASMSDK.ESS_LogManagerLog(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_LogManagerLog:function(id, args) {
+    window.M233WASMSDK.M233_LogManagerLog(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_LogManagerWarn:function(id, args) {
-    window.ESSWASMSDK.ESS_LogManagerWarn(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_LogManagerWarn:function(id, args) {
+    window.M233WASMSDK.M233_LogManagerWarn(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_RealtimeLogManagerAddFilterMsg:function(id, msg) {
-    window.ESSWASMSDK.ESS_RealtimeLogManagerAddFilterMsg(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(msg));
+M233_RealtimeLogManagerAddFilterMsg:function(id, msg) {
+    window.M233WASMSDK.M233_RealtimeLogManagerAddFilterMsg(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(msg));
 },
-ESS_RealtimeLogManagerError:function(id, args) {
-    window.ESSWASMSDK.ESS_RealtimeLogManagerError(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_RealtimeLogManagerError:function(id, args) {
+    window.M233WASMSDK.M233_RealtimeLogManagerError(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_RealtimeLogManagerInfo:function(id, args) {
-    window.ESSWASMSDK.ESS_RealtimeLogManagerInfo(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_RealtimeLogManagerInfo:function(id, args) {
+    window.M233WASMSDK.M233_RealtimeLogManagerInfo(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_RealtimeLogManagerSetFilterMsg:function(id, msg) {
-    window.ESSWASMSDK.ESS_RealtimeLogManagerSetFilterMsg(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(msg));
+M233_RealtimeLogManagerSetFilterMsg:function(id, msg) {
+    window.M233WASMSDK.M233_RealtimeLogManagerSetFilterMsg(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(msg));
 },
-ESS_RealtimeLogManagerWarn:function(id, args) {
-    window.ESSWASMSDK.ESS_RealtimeLogManagerWarn(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(args));
+M233_RealtimeLogManagerWarn:function(id, args) {
+    window.M233WASMSDK.M233_RealtimeLogManagerWarn(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(args));
 },
-ESS_UpdateManagerApplyUpdate:function(id) {
-    window.ESSWASMSDK.ESS_UpdateManagerApplyUpdate(_ESSPointer_stringify_adaptor(id));
+M233_UpdateManagerApplyUpdate:function(id) {
+    window.M233WASMSDK.M233_UpdateManagerApplyUpdate(_M233Pointer_stringify_adaptor(id));
 },
-ESS_UpdateManagerOnCheckForUpdate:function(id) {
-    window.ESSWASMSDK.ESS_UpdateManagerOnCheckForUpdate(_ESSPointer_stringify_adaptor(id));
+M233_UpdateManagerOnCheckForUpdate:function(id) {
+    window.M233WASMSDK.M233_UpdateManagerOnCheckForUpdate(_M233Pointer_stringify_adaptor(id));
 },
-ESS_UpdateManagerOnUpdateFailed:function(id) {
-    window.ESSWASMSDK.ESS_UpdateManagerOnUpdateFailed(_ESSPointer_stringify_adaptor(id));
+M233_UpdateManagerOnUpdateFailed:function(id) {
+    window.M233WASMSDK.M233_UpdateManagerOnUpdateFailed(_M233Pointer_stringify_adaptor(id));
 },
-ESS_UpdateManagerOnUpdateReady:function(id) {
-    window.ESSWASMSDK.ESS_UpdateManagerOnUpdateReady(_ESSPointer_stringify_adaptor(id));
+M233_UpdateManagerOnUpdateReady:function(id) {
+    window.M233WASMSDK.M233_UpdateManagerOnUpdateReady(_M233Pointer_stringify_adaptor(id));
 },
-ESS_VideoDecoderGetFrameData:function(id) {
-    var res = window.ESSWASMSDK.ESS_VideoDecoderGetFrameData(_ESSPointer_stringify_adaptor(id));
+M233_VideoDecoderGetFrameData:function(id) {
+    var res = window.M233WASMSDK.M233_VideoDecoderGetFrameData(_M233Pointer_stringify_adaptor(id));
     var bufferSize = lengthBytesUTF8(res) + 1;
     var buffer = _malloc(bufferSize);
     stringToUTF8(res, buffer, bufferSize);
     return buffer;
 },
-ESS_VideoDecoderRemove:function(id) {
-    window.ESSWASMSDK.ESS_VideoDecoderRemove(_ESSPointer_stringify_adaptor(id));
+M233_VideoDecoderRemove:function(id) {
+    window.M233WASMSDK.M233_VideoDecoderRemove(_M233Pointer_stringify_adaptor(id));
 },
-ESS_VideoDecoderSeek:function(id, position) {
-    window.ESSWASMSDK.ESS_VideoDecoderSeek(_ESSPointer_stringify_adaptor(id), position);
+M233_VideoDecoderSeek:function(id, position) {
+    window.M233WASMSDK.M233_VideoDecoderSeek(_M233Pointer_stringify_adaptor(id), position);
 },
-ESS_VideoDecoderStart:function(id, option) {
-    window.ESSWASMSDK.ESS_VideoDecoderStart(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(option));
+M233_VideoDecoderStart:function(id, option) {
+    window.M233WASMSDK.M233_VideoDecoderStart(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(option));
 },
-ESS_VideoDecoderStop:function(id) {
-    window.ESSWASMSDK.ESS_VideoDecoderStop(_ESSPointer_stringify_adaptor(id));
+M233_VideoDecoderStop:function(id) {
+    window.M233WASMSDK.M233_VideoDecoderStop(_M233Pointer_stringify_adaptor(id));
 },
-ESS_VideoDecoderOff:function(id, eventName) {
-    window.ESSWASMSDK.ESS_VideoDecoderOff(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(eventName));
+M233_VideoDecoderOff:function(id, eventName) {
+    window.M233WASMSDK.M233_VideoDecoderOff(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(eventName));
 },
-ESS_VideoDecoderOn:function(id, eventName) {
-    window.ESSWASMSDK.ESS_VideoDecoderOn(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(eventName));
+M233_VideoDecoderOn:function(id, eventName) {
+    window.M233WASMSDK.M233_VideoDecoderOn(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(eventName));
 },
 
 })
 
 
 mergeInto(LibraryManager.library, {
-    ESSPointer_stringify_adaptor:function(str){
+    M233Pointer_stringify_adaptor:function(str){
         if (typeof UTF8ToString !== "undefined") {
             return UTF8ToString(str)
         }
@@ -1084,8 +1084,8 @@ mergeInto(LibraryManager.library, {
         window._lastBoundTexture = texture;
         GLctx.bindTexture(target, texture ? GL.textures[texture] : null)
     },
-    ESSInitializeSDK: function (version) {
-        window.ESSWASMSDK.ESSInitializeSDK(_ESSPointer_stringify_adaptor(version));
+    M233InitializeSDK: function (version) {
+        window.M233WASMSDK.M233InitializeSDK(_M233Pointer_stringify_adaptor(version));
         if (typeof emscriptenMemoryProfiler !== "undefined")  {
             GameGlobal.memprofiler = emscriptenMemoryProfiler
             GameGlobal.memprofiler.onDump = function () {
@@ -1100,11 +1100,11 @@ mergeInto(LibraryManager.library, {
                 return allocation_used[b][1] - allocation_used[a][1];
             }));
 
-            console.log('ESSHostDumpUnityHeap begin', Object.keys(allocation_used).length, calls.length);
+            console.log('M233HostDumpUnityHeap begin', Object.keys(allocation_used).length, calls.length);
             tj.getFileSystemManager().open({
                 filePath: tj.env.USER_DATA_PATH + '/alloc_used.csv',
                 flag: 'w',
-                success: function(res) {
+                succM233: function(res) {
                     var tjfile = res.fd;
                     fs.write({
                         fd: tjfile,
@@ -1142,436 +1142,436 @@ mergeInto(LibraryManager.library, {
                             }
                         })
                     }
-                    console.log("ESSHostDumpUnityHeap end", errorCount)
+                    console.log("M233HostDumpUnityHeap end", errorCount)
                 }
             })
         }
         }
     },
-    ESSStorageSetIntSync: function (key, value) {
-        window.ESSWASMSDK.ESSStorageSetIntSync(_ESSPointer_stringify_adaptor(key), value);
+    M233StorageSetIntSync: function (key, value) {
+        window.M233WASMSDK.M233StorageSetIntSync(_M233Pointer_stringify_adaptor(key), value);
     },
-    ESSStorageGetIntSync: function (key, defaultValue) {
-        return window.ESSWASMSDK.ESSStorageGetIntSync(_ESSPointer_stringify_adaptor(key), defaultValue);
+    M233StorageGetIntSync: function (key, defaultValue) {
+        return window.M233WASMSDK.M233StorageGetIntSync(_M233Pointer_stringify_adaptor(key), defaultValue);
     },
-    ESSStorageSetFloatSync: function (key, value) {
-        window.ESSWASMSDK.ESSStorageSetFloatSync(_ESSPointer_stringify_adaptor(key), value);
+    M233StorageSetFloatSync: function (key, value) {
+        window.M233WASMSDK.M233StorageSetFloatSync(_M233Pointer_stringify_adaptor(key), value);
     },
-    ESSStorageGetFloatSync: function (key, defaultValue) {
-        return window.ESSWASMSDK.ESSStorageGetFloatSync(_ESSPointer_stringify_adaptor(key), defaultValue);
+    M233StorageGetFloatSync: function (key, defaultValue) {
+        return window.M233WASMSDK.M233StorageGetFloatSync(_M233Pointer_stringify_adaptor(key), defaultValue);
     },
-    ESSStorageSetStringSync: function (key, value) {
-        window.ESSWASMSDK.ESSStorageSetStringSync(_ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(value));
+    M233StorageSetStringSync: function (key, value) {
+        window.M233WASMSDK.M233StorageSetStringSync(_M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(value));
     },
-    ESSStorageGetStringSync: function (key, defaultValue) {
-        var returnStr = window.ESSWASMSDK.ESSStorageGetStringSync(_ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(defaultValue));
+    M233StorageGetStringSync: function (key, defaultValue) {
+        var returnStr = window.M233WASMSDK.M233StorageGetStringSync(_M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(defaultValue));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSStorageDeleteAllSync: function () {
-        window.ESSWASMSDK.ESSStorageDeleteAllSync();
+    M233StorageDeleteAllSync: function () {
+        window.M233WASMSDK.M233StorageDeleteAllSync();
     },
-    ESSStorageDeleteKeySync: function (key) {
-        window.ESSWASMSDK.ESSStorageDeleteKeySync(_ESSPointer_stringify_adaptor(key));
+    M233StorageDeleteKeySync: function (key) {
+        window.M233WASMSDK.M233StorageDeleteKeySync(_M233Pointer_stringify_adaptor(key));
     },
-    ESSStorageHasKeySync: function (key) {
-        return window.ESSWASMSDK.ESSStorageHasKeySync(_ESSPointer_stringify_adaptor(key));
+    M233StorageHasKeySync: function (key) {
+        return window.M233WASMSDK.M233StorageHasKeySync(_M233Pointer_stringify_adaptor(key));
     },
-    ESSCheckSession: function (s, f, c) {
-        window.ESSWASMSDK.ESSCheckSession(_ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233CheckSession: function (s, f, c) {
+        window.M233WASMSDK.M233CheckSession(_M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSAuthorize: function (scope, s, f, c) {
-        window.ESSWASMSDK.ESSAuthorize(_ESSPointer_stringify_adaptor(scope), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233Authorize: function (scope, s, f, c) {
+        window.M233WASMSDK.M233Authorize(_M233Pointer_stringify_adaptor(scope), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSCreateUserInfoButton: function (x, y, width, height, lang, withCredentials) {
-        var returnStr = window.ESSWASMSDK.ESSCreateUserInfoButton(x, y, width, height, _ESSPointer_stringify_adaptor(lang), withCredentials);
+    M233CreateUserInfoButton: function (x, y, width, height, lang, withCredentials) {
+        var returnStr = window.M233WASMSDK.M233CreateUserInfoButton(x, y, width, height, _M233Pointer_stringify_adaptor(lang), withCredentials);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSUserInfoButtonShow: function (id) {
-        window.ESSWASMSDK.ESSUserInfoButtonShow(_ESSPointer_stringify_adaptor(id));
+    M233UserInfoButtonShow: function (id) {
+        window.M233WASMSDK.M233UserInfoButtonShow(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUserInfoButtonDestroy: function (id) {
-        window.ESSWASMSDK.ESSUserInfoButtonDestroy(_ESSPointer_stringify_adaptor(id));
+    M233UserInfoButtonDestroy: function (id) {
+        window.M233WASMSDK.M233UserInfoButtonDestroy(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUserInfoButtonHide: function (id) {
-        window.ESSWASMSDK.ESSUserInfoButtonHide(_ESSPointer_stringify_adaptor(id));
+    M233UserInfoButtonHide: function (id) {
+        window.M233WASMSDK.M233UserInfoButtonHide(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUserInfoButtonOffTap: function (id) {
-        window.ESSWASMSDK.ESSUserInfoButtonOffTap(_ESSPointer_stringify_adaptor(id));
+    M233UserInfoButtonOffTap: function (id) {
+        window.M233WASMSDK.M233UserInfoButtonOffTap(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUserInfoButtonOnTap: function (id) {
-        window.ESSWASMSDK.ESSUserInfoButtonOnTap(_ESSPointer_stringify_adaptor(id));
+    M233UserInfoButtonOnTap: function (id) {
+        window.M233WASMSDK.M233UserInfoButtonOnTap(_M233Pointer_stringify_adaptor(id));
     },
-    ESSOnShareAppMessage: function (conf, isPromise) {
-        return window.ESSWASMSDK.ESSOnShareAppMessage(_ESSPointer_stringify_adaptor(conf), isPromise);
+    M233OnShareAppMessage: function (conf, isPromise) {
+        return window.M233WASMSDK.M233OnShareAppMessage(_M233Pointer_stringify_adaptor(conf), isPromise);
     },
-    ESSOnShareAppMessageResolve: function (conf) {
-        return window.ESSWASMSDK.ESSOnShareAppMessageResolve(_ESSPointer_stringify_adaptor(conf));
+    M233OnShareAppMessageResolve: function (conf) {
+        return window.M233WASMSDK.M233OnShareAppMessageResolve(_M233Pointer_stringify_adaptor(conf));
     },
-    ESSOffShareAppMessage: function () {
-        return window.ESSWASMSDK.ESSOffShareAppMessage();
+    M233OffShareAppMessage: function () {
+        return window.M233WASMSDK.M233OffShareAppMessage();
     },
-    ESSCreateBannerAd: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateBannerAd(_ESSPointer_stringify_adaptor(conf));
+    M233CreateBannerAd: function (conf) {
+        var returnStr = window.M233WASMSDK.M233CreateBannerAd(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCreateRewardedVideoAd: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateRewardedVideoAd(_ESSPointer_stringify_adaptor(conf));
+    M233CreateRewardedVideoAd: function (conf) {
+        var returnStr = window.M233WASMSDK.M233CreateRewardedVideoAd(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGetFontRawData: function (conf, callbackId) {
-        window.ESSWASMSDK.ESSGetFontRawData(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId))
+    M233GetFontRawData: function (conf, callbackId) {
+        window.M233WASMSDK.M233GetFontRawData(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId))
     },
-    ESSShareFontBuffer:function(offset,callbackId){
-        window.ESSWASMSDK.ESSShareFontBuffer(
+    M233ShareFontBuffer:function(offset,callbackId){
+        window.M233WASMSDK.M233ShareFontBuffer(
             HEAPU8,
             offset,
-            _ESSPointer_stringify_adaptor(callbackId)
+            _M233Pointer_stringify_adaptor(callbackId)
         )
     },
-    ESSRewardedVideoAdReportShareBehavior: function (id, conf) {
-        var returnStr = window.ESSWASMSDK.ESSReportShareBehavior(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(conf));
+    M233RewardedVideoAdReportShareBehavior: function (id, conf) {
+        var returnStr = window.M233WASMSDK.M233ReportShareBehavior(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCreateInterstitialAd: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateInterstitialAd(_ESSPointer_stringify_adaptor(conf));
+    M233CreateInterstitialAd: function (conf) {
+        var returnStr = window.M233WASMSDK.M233CreateInterstitialAd(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCreateCustomAd: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateCustomAd(_ESSPointer_stringify_adaptor(conf));
+    M233CreateCustomAd: function (conf) {
+        var returnStr = window.M233WASMSDK.M233CreateCustomAd(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSADStyleChange: function (id, key, value) {
-        window.ESSWASMSDK.ESSADStyleChange(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), value);
+    M233ADStyleChange: function (id, key, value) {
+        window.M233WASMSDK.M233ADStyleChange(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), value);
     },
-    ESSShowAd: function (id, s, f) {
-        window.ESSWASMSDK.ESSShowAd(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f));
+    M233ShowAd: function (id, s, f) {
+        window.M233WASMSDK.M233ShowAd(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f));
     },
-    ESSShowAd2: function (id,branchId,branchDim, s, f) {
-        window.ESSWASMSDK.ESSShowAd2(_ESSPointer_stringify_adaptor(id),_ESSPointer_stringify_adaptor(branchId),_ESSPointer_stringify_adaptor(branchDim), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f));
+    M233ShowAd2: function (id,branchId,branchDim, s, f) {
+        window.M233WASMSDK.M233ShowAd2(_M233Pointer_stringify_adaptor(id),_M233Pointer_stringify_adaptor(branchId),_M233Pointer_stringify_adaptor(branchDim), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f));
     },
-    ESSHideAd: function (id, s, f) {
-        window.ESSWASMSDK.ESSHideAd(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f));
+    M233HideAd: function (id, s, f) {
+        window.M233WASMSDK.M233HideAd(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f));
     },
-    ESSADGetStyleValue: function (id, key) {
-        return window.ESSWASMSDK.ESSADGetStyleValue(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233ADGetStyleValue: function (id, key) {
+        return window.M233WASMSDK.M233ADGetStyleValue(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSADDestroy: function (id) {
-        window.ESSWASMSDK.ESSADDestroy(_ESSPointer_stringify_adaptor(id));
+    M233ADDestroy: function (id) {
+        window.M233WASMSDK.M233ADDestroy(_M233Pointer_stringify_adaptor(id));
     },
-    ESSADLoad: function (id, succ, fail) {
-        window.ESSWASMSDK.ESSADLoad(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(succ), _ESSPointer_stringify_adaptor(fail));
+    M233ADLoad: function (id, succ, fail) {
+        window.M233WASMSDK.M233ADLoad(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(succ), _M233Pointer_stringify_adaptor(fail));
     },
-    ESSToTempFilePath: function (conf, s, f, c) {
-        window.ESSWASMSDK.ESSToTempFilePath(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c))
+    M233ToTempFilePath: function (conf, s, f, c) {
+        window.M233WASMSDK.M233ToTempFilePath(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c))
     },
-    ESSToTempFilePathSync: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSToTempFilePathSync(_ESSPointer_stringify_adaptor(conf));
+    M233ToTempFilePathSync: function (conf) {
+        var returnStr = window.M233WASMSDK.M233ToTempFilePathSync(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGetUserDataPath: function () {
-        var returnStr = window.ESSWASMSDK.ESSGetUserDataPath();
+    M233GetUserDataPath: function () {
+        var returnStr = window.M233WASMSDK.M233GetUserDataPath();
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSWriteFileSync: function (filePath, data, encoding) {
-        var returnStr = window.ESSWASMSDK.ESSWriteFileSync(_ESSPointer_stringify_adaptor(filePath), _ESSPointer_stringify_adaptor(data), _ESSPointer_stringify_adaptor(encoding));
+    M233WriteFileSync: function (filePath, data, encoding) {
+        var returnStr = window.M233WASMSDK.M233WriteFileSync(_M233Pointer_stringify_adaptor(filePath), _M233Pointer_stringify_adaptor(data), _M233Pointer_stringify_adaptor(encoding));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCreateFixedBottomMiddleBannerAd: function (adUnitId, adIntervals, height) {
-        var returnStr = window.ESSWASMSDK.ESSCreateFixedBottomMiddleBannerAd(_ESSPointer_stringify_adaptor(adUnitId), adIntervals, height);
+    M233CreateFixedBottomMiddleBannerAd: function (adUnitId, adIntervals, height) {
+        var returnStr = window.M233WASMSDK.M233CreateFixedBottomMiddleBannerAd(_M233Pointer_stringify_adaptor(adUnitId), adIntervals, height);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSDataContextPostMessage: function (msg) {
-        window.ESSWASMSDK.ESSDataContextPostMessage(_ESSPointer_stringify_adaptor(msg));
+    M233DataContextPostMessage: function (msg) {
+        window.M233WASMSDK.M233DataContextPostMessage(_M233Pointer_stringify_adaptor(msg));
     },
-    ESSShowOpenData: function (id, x, y, width, height) {
-        window.ESSWASMSDK.ESSShowOpenData(id, x, y, width, height);
+    M233ShowOpenData: function (id, x, y, width, height) {
+        window.M233WASMSDK.M233ShowOpenData(id, x, y, width, height);
     },
-    ESSHideOpenData: function () {
-        window.ESSWASMSDK.ESSHideOpenData();
+    M233HideOpenData: function () {
+        window.M233WASMSDK.M233HideOpenData();
     },
-    ESSReportGameStart: function () {
-        window.ESSWASMSDK.ESSReportGameStart();
+    M233ReportGameStart: function () {
+        window.M233WASMSDK.M233ReportGameStart();
     },
-    ESSReportGameSceneError: function(sceneId, errorType, errStr, extJsonStr) {
-        window.ESSWASMSDK.ESSReportGameSceneError(sceneId, errorType, _ESSPointer_stringify_adaptor(errStr), _ESSPointer_stringify_adaptor(extJsonStr));
+    M233ReportGameSceneError: function(sceneId, errorType, errStr, extJsonStr) {
+        window.M233WASMSDK.M233ReportGameSceneError(sceneId, errorType, _M233Pointer_stringify_adaptor(errStr), _M233Pointer_stringify_adaptor(extJsonStr));
     },
-    ESSWriteLog: function (str) {
-        window.ESSWASMSDK.ESSWriteLog(_ESSPointer_stringify_adaptor(str))
+    M233WriteLog: function (str) {
+        window.M233WASMSDK.M233WriteLog(_M233Pointer_stringify_adaptor(str))
     },
-    ESSWriteWarn: function (str) {
-        window.ESSWASMSDK.ESSWriteWarn(_ESSPointer_stringify_adaptor(str))
+    M233WriteWarn: function (str) {
+        window.M233WASMSDK.M233WriteWarn(_M233Pointer_stringify_adaptor(str))
     },
-    ESSPreloadConcurrent: function (count) {
-        window.ESSWASMSDK.ESSPreloadConcurrent(count);
+    M233PreloadConcurrent: function (count) {
+        window.M233WASMSDK.M233PreloadConcurrent(count);
     },
-    ESSAccessFileSync: function (path) {
-        var returnStr = window.ESSWASMSDK.ESSAccessFileSync(_ESSPointer_stringify_adaptor(path));
+    M233AccessFileSync: function (path) {
+        var returnStr = window.M233WASMSDK.M233AccessFileSync(_M233Pointer_stringify_adaptor(path));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSAccessFile: function (path, s, f, c) {
-        return window.ESSWASMSDK.ESSAccessFile(_ESSPointer_stringify_adaptor(path), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233Access3File: function (path, s, f, c) {
+        return window.M233WASMSDK.M233Access3File(_M233Pointer_stringify_adaptor(path), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSCopyFileSync: function (srcPath, destPath) {
-        var returnStr = window.ESSWASMSDK.ESSCopyFileSync(_ESSPointer_stringify_adaptor(srcPath), _ESSPointer_stringify_adaptor(destPath));
+    M233CopyFileSync: function (srcPath, destPath) {
+        var returnStr = window.M233WASMSDK.M233CopyFileSync(_M233Pointer_stringify_adaptor(srcPath), _M233Pointer_stringify_adaptor(destPath));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCopyFile: function (srcPath, destPath, s, f, c) {
-        return window.ESSWASMSDK.ESSCopyFile(_ESSPointer_stringify_adaptor(srcPath), _ESSPointer_stringify_adaptor(destPath), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233CopyFile: function (srcPath, destPath, s, f, c) {
+        return window.M233WASMSDK.M233CopyFile(_M233Pointer_stringify_adaptor(srcPath), _M233Pointer_stringify_adaptor(destPath), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSUnlinkSync: function (filePath) {
-        var returnStr = window.ESSWASMSDK.ESSUnlinkSync(_ESSPointer_stringify_adaptor(filePath));
+    M233UnlinkSync: function (filePath) {
+        var returnStr = window.M233WASMSDK.M233UnlinkSync(_M233Pointer_stringify_adaptor(filePath));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSUnlink: function (filePath, s, f, c) {
-        return window.ESSWASMSDK.ESSUnlink(_ESSPointer_stringify_adaptor(filePath), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233Unlink: function (filePath, s, f, c) {
+        return window.M233WASMSDK.M233Unlink(_M233Pointer_stringify_adaptor(filePath), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSReportUserBehaviorBranchAnalytics: function (branchId, branchDim, eventType) {
-        window.ESSWASMSDK.ESSReportUserBehaviorBranchAnalytics(_ESSPointer_stringify_adaptor(branchId), _ESSPointer_stringify_adaptor(branchDim), eventType);
+    M233ReportUserBehaviorBranchAnalytics: function (branchId, branchDim, eventType) {
+        window.M233WASMSDK.M233ReportUserBehaviorBranchAnalytics(_M233Pointer_stringify_adaptor(branchId), _M233Pointer_stringify_adaptor(branchDim), eventType);
     },
-    ESSCallFunction: function (name, data, conf, s, f, c) {
-        window.ESSWASMSDK.ESSCallFunction(_ESSPointer_stringify_adaptor(name), _ESSPointer_stringify_adaptor(data), _ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233CallFunction: function (name, data, conf, s, f, c) {
+        window.M233WASMSDK.M233CallFunction(_M233Pointer_stringify_adaptor(name), _M233Pointer_stringify_adaptor(data), _M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSCallFunctionInit: function (conf) {
-        window.ESSWASMSDK.ESSCallFunctionInit(_ESSPointer_stringify_adaptor(conf));
+    M233CallFunctionInit: function (conf) {
+        window.M233WASMSDK.M233CallFunctionInit(_M233Pointer_stringify_adaptor(conf));
     },
-    ESSCloudID: function (cloudID) {
-        var returnStr = window.ESSWASMSDK.ESSCloudID(_ESSPointer_stringify_adaptor(cloudID));
+    M233CloudID: function (cloudID) {
+        var returnStr = window.M233WASMSDK.M233CloudID(_M233Pointer_stringify_adaptor(cloudID));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCreateInnerAudioContext: function (src, loop, startTime, autoplay, volume, playbackRate, needDownload) {
-        var returnStr = window.ESSWASMSDK.ESSCreateInnerAudioContext(_ESSPointer_stringify_adaptor(src), loop, startTime, autoplay, volume, playbackRate, needDownload);
+    M233CreateInnerAudioContext: function (src, loop, startTime, autoplay, volume, playbackRate, needDownload) {
+        var returnStr = window.M233WASMSDK.M233CreateInnerAudioContext(_M233Pointer_stringify_adaptor(src), loop, startTime, autoplay, volume, playbackRate, needDownload);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSInnerAudioContextSetBool: function (id, k, v) {
-        window.ESSWASMSDK.ESSInnerAudioContextSetBool(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(k), v);
+    M233InnerAudioContextSetBool: function (id, k, v) {
+        window.M233WASMSDK.M233InnerAudioContextSetBool(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(k), v);
     },
-    ESSInnerAudioContextSetString: function (id, k, v) {
-        window.ESSWASMSDK.ESSInnerAudioContextSetString(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(k), _ESSPointer_stringify_adaptor(v));
+    M233InnerAudioContextSetString: function (id, k, v) {
+        window.M233WASMSDK.M233InnerAudioContextSetString(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(k), _M233Pointer_stringify_adaptor(v));
     },
-    ESSInnerAudioContextSetFloat: function (id, k, v) {
-        window.ESSWASMSDK.ESSInnerAudioContextSetFloat(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(k), v);
+    M233InnerAudioContextSetFloat: function (id, k, v) {
+        window.M233WASMSDK.M233InnerAudioContextSetFloat(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(k), v);
     },
-    ESSInnerAudioContextGetFloat: function (id, k) {
-        return window.ESSWASMSDK.ESSInnerAudioContextGetFloat(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(k));
+    M233InnerAudioContextGetFloat: function (id, k) {
+        return window.M233WASMSDK.M233InnerAudioContextGetFloat(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(k));
     },
-    ESSInnerAudioContextGetBool: function (id, k) {
-        return window.ESSWASMSDK.ESSInnerAudioContextGetBool(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(k));
+    M233InnerAudioContextGetBool: function (id, k) {
+        return window.M233WASMSDK.M233InnerAudioContextGetBool(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(k));
     },
-    ESSInnerAudioContextPlay: function (id) {
-        window.ESSWASMSDK.ESSInnerAudioContextPlay(_ESSPointer_stringify_adaptor(id));
+    M233InnerAudioContextPlay: function (id) {
+        window.M233WASMSDK.M233InnerAudioContextPlay(_M233Pointer_stringify_adaptor(id));
     },
-    ESSInnerAudioContextStop: function (id) {
-        window.ESSWASMSDK.ESSInnerAudioContextStop(_ESSPointer_stringify_adaptor(id));
+    M233InnerAudioContextStop: function (id) {
+        window.M233WASMSDK.M233InnerAudioContextStop(_M233Pointer_stringify_adaptor(id));
     },
-    ESSInnerAudioContextPause: function (id) {
-        window.ESSWASMSDK.ESSInnerAudioContextPause(_ESSPointer_stringify_adaptor(id));
+    M233InnerAudioContextPause: function (id) {
+        window.M233WASMSDK.M233InnerAudioContextPause(_M233Pointer_stringify_adaptor(id));
     },
-    ESSInnerAudioContextDestroy: function (id) {
-        window.ESSWASMSDK.ESSInnerAudioContextDestroy(_ESSPointer_stringify_adaptor(id));
+    M233InnerAudioContextDestroy: function (id) {
+        window.M233WASMSDK.M233InnerAudioContextDestroy(_M233Pointer_stringify_adaptor(id));
     },
-    ESSInnerAudioContextSeek: function (id, position) {
-        window.ESSWASMSDK.ESSInnerAudioContextSeek(_ESSPointer_stringify_adaptor(id), position);
+    M233InnerAudioContextSeek: function (id, position) {
+        window.M233WASMSDK.M233InnerAudioContextSeek(_M233Pointer_stringify_adaptor(id), position);
     },
-    ESSInnerAudioContextAddListener: function (id, key) {
-        window.ESSWASMSDK.ESSInnerAudioContextAddListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233InnerAudioContextAddListener: function (id, key) {
+        window.M233WASMSDK.M233InnerAudioContextAddListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSInnerAudioContextRemoveListener: function (id, key) {
-        window.ESSWASMSDK.ESSInnerAudioContextRemoveListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233InnerAudioContextRemoveListener: function (id, key) {
+        window.M233WASMSDK.M233InnerAudioContextRemoveListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSPreDownloadAudios: function (paths, id) {
-        window.ESSWASMSDK.ESSPreDownloadAudios(_ESSPointer_stringify_adaptor(paths), id);
+    M233PreDownloadAudios: function (paths, id) {
+        window.M233WASMSDK.M233PreDownloadAudios(_M233Pointer_stringify_adaptor(paths), id);
     },
-    ESSSetDataCDN: function(path) {
-        window.ESSWASMSDK.ESSSetDataCDN(_ESSPointer_stringify_adaptor(path));
+    M233SetDataCDN: function(path) {
+        window.M233WASMSDK.M233SetDataCDN(_M233Pointer_stringify_adaptor(path));
     },
-    ESSGetDataCDN: function() {
-        var returnStr = window.ESSWASMSDK.ESSGetDataCDN();
+    M233GetDataCDN: function() {
+        var returnStr = window.M233WASMSDK.M233GetDataCDN();
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSSetPreloadList: function(paths) {
-        window.ESSWASMSDK.ESSSetPreloadList(_ESSPointer_stringify_adaptor(paths));
+    M233SetPreloadList: function(paths) {
+        window.M233WASMSDK.M233SetPreloadList(_M233Pointer_stringify_adaptor(paths));
     },
-    ESSCreateGameClubButton: function (conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateGameClubButton(_ESSPointer_stringify_adaptor(conf));
+    M233CreateGameClubButton: function (conf) {
+        var returnStr = window.M233WASMSDK.M233CreateGameClubButton(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGameClubButtonDestroy: function(id) {
-        window.ESSWASMSDK.ESSGameClubButtonDestroy(_ESSPointer_stringify_adaptor(id));
+    M233GameClubButtonDestroy: function(id) {
+        window.M233WASMSDK.M233GameClubButtonDestroy(_M233Pointer_stringify_adaptor(id));
     },
-    ESSGameClubButtonHide: function(id) {
-        window.ESSWASMSDK.ESSGameClubButtonHide(_ESSPointer_stringify_adaptor(id));
+    M233GameClubButtonHide: function(id) {
+        window.M233WASMSDK.M233GameClubButtonHide(_M233Pointer_stringify_adaptor(id));
     },
-    ESSGameClubButtonShow: function(id) {
-        window.ESSWASMSDK.ESSGameClubButtonShow(_ESSPointer_stringify_adaptor(id));
+    M233GameClubButtonShow: function(id) {
+        window.M233WASMSDK.M233GameClubButtonShow(_M233Pointer_stringify_adaptor(id));
     },
-    ESSGameClubButtonAddListener: function(id, key) {
-        window.ESSWASMSDK.ESSGameClubButtonAddListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233GameClubButtonAddListener: function(id, key) {
+        window.M233WASMSDK.M233GameClubButtonAddListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSGameClubButtonRemoveListener: function(id, key) {
-        window.ESSWASMSDK.ESSGameClubButtonRemoveListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233GameClubButtonRemoveListener: function(id, key) {
+        window.M233WASMSDK.M233GameClubButtonRemoveListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSGameClubButtonSetProperty: function(id, key, value) {
-        window.ESSWASMSDK.ESSGameClubButtonSetProperty(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(value));
+    M233GameClubButtonSetProperty: function(id, key, value) {
+        window.M233WASMSDK.M233GameClubButtonSetProperty(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(value));
     },
-    ESSGameClubStyleChangeInt: function(id, key, value) {
-        window.ESSWASMSDK.ESSGameClubStyleChangeInt(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), value);
+    M233GameClubStyleChangeInt: function(id, key, value) {
+        window.M233WASMSDK.M233GameClubStyleChangeInt(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), value);
     },
-    ESSGameClubStyleChangeStr: function(id, key, value) {
-        window.ESSWASMSDK.ESSGameClubStyleChangeStr(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(value));
+    M233GameClubStyleChangeStr: function(id, key, value) {
+        window.M233WASMSDK.M233GameClubStyleChangeStr(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(value));
     },
-    ESSCreateVideo: function(conf) {
-        var returnStr = window.ESSWASMSDK.ESSCreateVideo(_ESSPointer_stringify_adaptor(conf));
+    M233CreateVideo: function(conf) {
+        var returnStr = window.M233WASMSDK.M233CreateVideo(_M233Pointer_stringify_adaptor(conf));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSVideoPlay: function(id) {
-        window.ESSWASMSDK.ESSVideoPlay(_ESSPointer_stringify_adaptor(id));
+    M233VideoPlay: function(id) {
+        window.M233WASMSDK.M233VideoPlay(_M233Pointer_stringify_adaptor(id));
     },
-    ESSVideoAddListener: function(id,key) {
-        window.ESSWASMSDK.ESSVideoAddListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233VideoAddListener: function(id,key) {
+        window.M233WASMSDK.M233VideoAddListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSVideoDestroy: function(id) {
-        window.ESSWASMSDK.ESSVideoDestroy(_ESSPointer_stringify_adaptor(id));
+    M233VideoDestroy: function(id) {
+        window.M233WASMSDK.M233VideoDestroy(_M233Pointer_stringify_adaptor(id));
     },
-    ESSVideoExitFullScreen: function(id) {
-        window.ESSWASMSDK.ESSVideoExitFullScreen(_ESSPointer_stringify_adaptor(id));
+    M233VideoExitFullScreen: function(id) {
+        window.M233WASMSDK.M233VideoExitFullScreen(_M233Pointer_stringify_adaptor(id));
     },
-    ESSVideoPause: function(id){
-        window.ESSWASMSDK.ESSVideoPause(_ESSPointer_stringify_adaptor(id));
+    M233VideoPause: function(id){
+        window.M233WASMSDK.M233VideoPause(_M233Pointer_stringify_adaptor(id));
     },
-    ESSVideoRequestFullScreen:function(id,direction){
-        window.ESSWASMSDK.ESSVideoRequestFullScreen(_ESSPointer_stringify_adaptor(id),direction);
+    M233VideoRequestFullScreen:function(id,direction){
+        window.M233WASMSDK.M233VideoRequestFullScreen(_M233Pointer_stringify_adaptor(id),direction);
     },
-    ESSVideoSeek:function(id,time){
-        window.ESSWASMSDK.ESSVideoSeek(_ESSPointer_stringify_adaptor(id),time);
+    M233VideoSeek:function(id,time){
+        window.M233WASMSDK.M233VideoSeek(_M233Pointer_stringify_adaptor(id),time);
     },
-    ESSVideoStop:function(id){
-       window.ESSWASMSDK.ESSVideoStop(_ESSPointer_stringify_adaptor(id));
+    M233VideoStop:function(id){
+       window.M233WASMSDK.M233VideoStop(_M233Pointer_stringify_adaptor(id));
     },
-    ESSVideoRemoveListener:function(id,key){
-        window.ESSWASMSDK.ESSVideoRemoveListener(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key));
+    M233VideoRemoveListener:function(id,key){
+        window.M233WASMSDK.M233VideoRemoveListener(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key));
     },
-    ESSHideLoadingPage: function() {
-        window.ESSWASMSDK && window.ESSWASMSDK.ESSHideLoadingPage()
+    M233HideLoadingPage: function() {
+        window.M233WASMSDK && window.M233WASMSDK.M233HideLoadingPage()
     },
-    ESSWriteFile:function(filePath, data, dataLength, encoding, s, f, c) {
-        window.ESSWASMSDK.ESSWriteFile(
-            _ESSPointer_stringify_adaptor(filePath),
+    M233WriteFile:function(filePath, data, dataLength, encoding, s, f, c) {
+        window.M233WASMSDK.M233WriteFile(
+            _M233Pointer_stringify_adaptor(filePath),
             HEAPU8.slice(data, dataLength + data),
-            _ESSPointer_stringify_adaptor(encoding),
-            _ESSPointer_stringify_adaptor(s),
-            _ESSPointer_stringify_adaptor(f),
-            _ESSPointer_stringify_adaptor(c)
+            _M233Pointer_stringify_adaptor(encoding),
+            _M233Pointer_stringify_adaptor(s),
+            _M233Pointer_stringify_adaptor(f),
+            _M233Pointer_stringify_adaptor(c)
         )
     },
-    ESSWriteStringFile:function (filePath,data,encoding, s, f, c) {
-        window.ESSWASMSDK.ESSWriteStringFile(
-            _ESSPointer_stringify_adaptor(filePath),
-            _ESSPointer_stringify_adaptor(data),
-            _ESSPointer_stringify_adaptor(encoding),
-            _ESSPointer_stringify_adaptor(s),
-            _ESSPointer_stringify_adaptor(f),
-            _ESSPointer_stringify_adaptor(c)
+    M233WriteStringFile:function (filePath,data,encoding, s, f, c) {
+        window.M233WASMSDK.M233WriteStringFile(
+            _M233Pointer_stringify_adaptor(filePath),
+            _M233Pointer_stringify_adaptor(data),
+            _M233Pointer_stringify_adaptor(encoding),
+            _M233Pointer_stringify_adaptor(s),
+            _M233Pointer_stringify_adaptor(f),
+            _M233Pointer_stringify_adaptor(c)
         )
     },
-    ESSAppendFile:function(filePath, data, dataLength, encoding, s, f, c) {
-        window.ESSWASMSDK.ESSAppendFile(
-            _ESSPointer_stringify_adaptor(filePath),
+    M233AppendFile:function(filePath, data, dataLength, encoding, s, f, c) {
+        window.M233WASMSDK.M233AppendFile(
+            _M233Pointer_stringify_adaptor(filePath),
             HEAPU8.slice(data, dataLength + data),
-            _ESSPointer_stringify_adaptor(encoding),
-            _ESSPointer_stringify_adaptor(s),
-            _ESSPointer_stringify_adaptor(f),
-            _ESSPointer_stringify_adaptor(c)
+            _M233Pointer_stringify_adaptor(encoding),
+            _M233Pointer_stringify_adaptor(s),
+            _M233Pointer_stringify_adaptor(f),
+            _M233Pointer_stringify_adaptor(c)
         )
     },
-    ESSAppendStringFile:function (filePath, data, encoding, s, f, c) {
-        window.ESSWASMSDK.ESSAppendStringFile(
-            _ESSPointer_stringify_adaptor(filePath),
-            _ESSPointer_stringify_adaptor(data),
-            _ESSPointer_stringify_adaptor(encoding),
-            _ESSPointer_stringify_adaptor(s),
-            _ESSPointer_stringify_adaptor(f),
-            _ESSPointer_stringify_adaptor(c)
+    M233AppendStringFile:function (filePath, data, encoding, s, f, c) {
+        window.M233WASMSDK.M233AppendStringFile(
+            _M233Pointer_stringify_adaptor(filePath),
+            _M233Pointer_stringify_adaptor(data),
+            _M233Pointer_stringify_adaptor(encoding),
+            _M233Pointer_stringify_adaptor(s),
+            _M233Pointer_stringify_adaptor(f),
+            _M233Pointer_stringify_adaptor(c)
         )
     },
-    ESSWriteBinFileSync:function(filePath, data, dataLength, encoding) {
-        var returnStr = window.ESSWASMSDK.ESSWriteBinFileSync(
-            _ESSPointer_stringify_adaptor(filePath),
+    M233WriteBinFileSync:function(filePath, data, dataLength, encoding) {
+        var returnStr = window.M233WASMSDK.M233WriteBinFileSync(
+            _M233Pointer_stringify_adaptor(filePath),
             HEAPU8.slice(data, dataLength + data),
-            _ESSPointer_stringify_adaptor(encoding)
+            _M233Pointer_stringify_adaptor(encoding)
         );
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSReadFile:function(option, callbackId) {
-        window.ESSWASMSDK.ESSReadFile(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233ReadFile:function(option, callbackId) {
+        window.M233WASMSDK.M233ReadFile(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESSReadFileSync:function(option) {
-        var returnStr = window.ESSWASMSDK.ESSReadFileSync(_ESSPointer_stringify_adaptor(option));
+    M233ReadFileSync:function(option) {
+        var returnStr = window.M233WASMSDK.M233ReadFileSync(_M233Pointer_stringify_adaptor(option));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGetTotalMemorySize: function() {
+    M233GetTotalMemorySize: function() {
         if (typeof TOTAL_MEMORY !== "undefined") {
             return TOTAL_MEMORY
         }
@@ -1581,13 +1581,13 @@ mergeInto(LibraryManager.library, {
         console.error('Fail to find wasmMemory.buffer, TotalMemorySize is not correct.');
         return 0;
     },
-    ESSGetTotalStackSize: function() {
+    M233GetTotalStackSize: function() {
         return TOTAL_STACK;
     },
-    ESSGetStaticMemorySize: function() {
+    M233GetStaticMemorySize: function() {
         return STATICTOP - STATIC_BASE;
     },
-    ESSGetDynamicMemorySize: function() {
+    M233GetDynamicMemorySize: function() {
         if (typeof DYNAMIC_BASE !== "undefined") {
           return HEAP32[DYNAMICTOP_PTR >> 2] - DYNAMIC_BASE
         } 
@@ -1598,17 +1598,17 @@ mergeInto(LibraryManager.library, {
         var heap_end = _sbrk();
         return heap_end - heap_base;
     },
-    ESSGetUsedMemorySize: function() {
+    M233GetUsedMemorySize: function() {
          if (typeof emscriptenMemoryProfiler !== "undefined")  {
             return  emscriptenMemoryProfiler.totalMemoryAllocated;
         }
     },
-    ESSGetUnAllocatedMemorySize: function() {
+    M233GetUnAllocatedMemorySize: function() {
         var heap_end = _sbrk()
         return HEAP8.length - heap_end
         return 0
     },
-    ESSGetEXFrameTime : function() {
+    M233GetEXFrameTime : function() {
         if(typeof GameGlobal.calcFrameTimeFunc == "undefined") 
         {
             GameGlobal.calcFrameTimeFunc = function () 
@@ -1628,7 +1628,7 @@ mergeInto(LibraryManager.library, {
         } 
         return GameGlobal.avgExFrameTime
     },
-    ESSProfilingMemoryDump: function() {
+    M233ProfilingMemoryDump: function() {
         if (typeof emscriptenMemoryProfiler !== "undefined")  {
             GameGlobal.memprofiler.onDump();
             tj.showModal({
@@ -1637,410 +1637,410 @@ mergeInto(LibraryManager.library, {
             });
             return;
         }
-        console.error('Please call ESS.InitSDK & Select ProfilingMemory Option')  
+        console.error('Please call M233.InitSDK & Select ProfilingMemory Option')  
     },
-    ESSLogManagerDebug:function(str){
-        window.ESSWASMSDK.ESSLogManagerDebug(
-            _ESSPointer_stringify_adaptor(str)
+    M233LogManagerDebug:function(str){
+        window.M233WASMSDK.M233LogManagerDebug(
+            _M233Pointer_stringify_adaptor(str)
         );
     },
-    ESSLogManagerInfo:function(str){
-        window.ESSWASMSDK.ESSLogManagerInfo(
-            _ESSPointer_stringify_adaptor(str)
+    M233LogManagerInfo:function(str){
+        window.M233WASMSDK.M233LogManagerInfo(
+            _M233Pointer_stringify_adaptor(str)
         );
     },
-    ESSLogManagerLog:function(str){
-        window.ESSWASMSDK.ESSLogManagerLog(
-            _ESSPointer_stringify_adaptor(str)
+    M233LogManagerLog:function(str){
+        window.M233WASMSDK.M233LogManagerLog(
+            _M233Pointer_stringify_adaptor(str)
         );
     },
-    ESSLogManagerWarn:function(str){
-        window.ESSWASMSDK.ESSLogManagerWarn(
-            _ESSPointer_stringify_adaptor(str)
+    M233LogManagerWarn:function(str){
+        window.M233WASMSDK.M233LogManagerWarn(
+            _M233Pointer_stringify_adaptor(str)
         );
     },
-    ESSIsCloudTest:function(){
-        return window.ESSWASMSDK.ESSIsCloudTest();
+    M233IsCloudTest:function(){
+        return window.M233WASMSDK.M233IsCloudTest();
     },
-    ESSCleanAllFileCache:function() {
-        var returnStr = window.ESSWASMSDK.ESSCleanAllFileCache();
+    M233CleanAllFileCache:function() {
+        var returnStr = window.M233WASMSDK.M233CleanAllFileCache();
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSCleanFileCache: function(fileSize) {
-        var returnStr = window.ESSWASMSDK.ESSCleanFileCache(fileSize);
+    M233CleanFileCache: function(fileSize) {
+        var returnStr = window.M233WASMSDK.M233CleanFileCache(fileSize);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSRemoveFile: function(path) {
-        var returnStr = window.ESSWASMSDK.ESSRemoveFile(_ESSPointer_stringify_adaptor(path));
+    M233RemoveFile: function(path) {
+        var returnStr = window.M233WASMSDK.M233RemoveFile(_M233Pointer_stringify_adaptor(path));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGetCachePath: function(url) {
-        var returnStr = window.ESSWASMSDK.ESSGetCachePath(_ESSPointer_stringify_adaptor(url));
+    M233GetCachePath: function(url) {
+        var returnStr = window.M233WASMSDK.M233GetCachePath(_M233Pointer_stringify_adaptor(url));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSGetPluginCachePath: function() {
-        var returnStr = window.ESSWASMSDK.ESSGetPluginCachePath();
+    M233GetPluginCachePath: function() {
+        var returnStr = window.M233WASMSDK.M233GetPluginCachePath();
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSOnLaunchProgress: function() {
-        var returnStr = window.ESSWASMSDK.ESSOnLaunchProgress();
+    M233OnLaunchProgress: function() {
+        var returnStr = window.M233WASMSDK.M233OnLaunchProgress();
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSUncaughtException: function() {
-       window.ESSWASMSDK.ESSUncaughtException(false);
+    M233UncaughtException: function() {
+       window.M233WASMSDK.M233UncaughtException(false);
     },
-    ESSMkdir:function(dirPath, recursive, s,  f,  c){
-        window.ESSWASMSDK.ESSMkdir(_ESSPointer_stringify_adaptor(dirPath), recursive, _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233Mkdir:function(dirPath, recursive, s,  f,  c){
+        window.M233WASMSDK.M233Mkdir(_M233Pointer_stringify_adaptor(dirPath), recursive, _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSMkdirSync: function (dirPath, recursive) {
-        var returnStr = window.ESSWASMSDK.ESSMkdirSync(_ESSPointer_stringify_adaptor(dirPath),recursive);
+    M233MkdirSync: function (dirPath, recursive) {
+        var returnStr = window.M233WASMSDK.M233MkdirSync(_M233Pointer_stringify_adaptor(dirPath),recursive);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSRmdir: function(dirPath, recursive, s, f, c) {
-        window.ESSWASMSDK.ESSRmdir(_ESSPointer_stringify_adaptor(dirPath), recursive, _ESSPointer_stringify_adaptor(s), _ESSPointer_stringify_adaptor(f), _ESSPointer_stringify_adaptor(c));
+    M233Rmdir: function(dirPath, recursive, s, f, c) {
+        window.M233WASMSDK.M233Rmdir(_M233Pointer_stringify_adaptor(dirPath), recursive, _M233Pointer_stringify_adaptor(s), _M233Pointer_stringify_adaptor(f), _M233Pointer_stringify_adaptor(c));
     },
-    ESSRmdirSync: function(dirPath, recursive) {
-        var returnStr = window.ESSWASMSDK.ESSRmdirSync(_ESSPointer_stringify_adaptor(dirPath),recursive);
+    M233RmdirSync: function(dirPath, recursive) {
+        var returnStr = window.M233WASMSDK.M233RmdirSync(_M233Pointer_stringify_adaptor(dirPath),recursive);
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
 
-    ESSCameraCreateCamera: function (option, callbackId) {
-        window.ESSWASMSDK.ESSCameraCreateCamera(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233CameraCreateCamera: function (option, callbackId) {
+        window.M233WASMSDK.M233CameraCreateCamera(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
 
-    ESSCameraCloseFrameChange: function (id) {
-        window.ESSWASMSDK.ESSCameraCloseFrameChange(_ESSPointer_stringify_adaptor(id));
+    M233CameraCloseFrameChange: function (id) {
+        window.M233WASMSDK.M233CameraCloseFrameChange(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESSCameraDestroy: function (id) {
-        window.ESSWASMSDK.ESSCameraDestroy(_ESSPointer_stringify_adaptor(id));
+    M233CameraDestroy: function (id) {
+        window.M233WASMSDK.M233CameraDestroy(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESSCameraListenFrameChange: function (id) {
-        window.ESSWASMSDK.ESSCameraListenFrameChange(_ESSPointer_stringify_adaptor(id));
+    M233CameraListenFrameChange: function (id) {
+        window.M233WASMSDK.M233CameraListenFrameChange(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESSCameraOnAuthCancel: function (id) {
-        window.ESSWASMSDK.ESSCameraOnAuthCancel(_ESSPointer_stringify_adaptor(id));
+    M233CameraOnAuthCancel: function (id) {
+        window.M233WASMSDK.M233CameraOnAuthCancel(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESSCameraOnCameraFrame: function (id) {
-        window.ESSWASMSDK.ESSCameraOnCameraFrame(_ESSPointer_stringify_adaptor(id));
+    M233CameraOnCameraFrame: function (id) {
+        window.M233WASMSDK.M233CameraOnCameraFrame(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESSCameraOnStop:function (id) {
-        window.ESSWASMSDK.ESSCameraOnStop(_ESSPointer_stringify_adaptor(id));
+    M233CameraOnStop:function (id) {
+        window.M233WASMSDK.M233CameraOnStop(_M233Pointer_stringify_adaptor(id));
     },
 
-    ESS_GetRecorderManager:function(
+    M233_GetRecorderManager:function(
     ){
-            var res = window.ESSWASMSDK.ESS_GetRecorderManager();
+            var res = window.M233WASMSDK.M233_GetRecorderManager();
             var bufferSize = lengthBytesUTF8(res || '') + 1;
             var buffer = _malloc(bufferSize);
             stringToUTF8(res, buffer, bufferSize);
             return buffer;
     },
 
-    ESS_OnRecorderError:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderError(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderError:function(id){
+        window.M233WASMSDK.M233_OnRecorderError(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderFrameRecorded:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderFrameRecorded(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderFrameRecorded:function(id){
+        window.M233WASMSDK.M233_OnRecorderFrameRecorded(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderInterruptionBegin:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderInterruptionBegin(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderInterruptionBegin:function(id){
+        window.M233WASMSDK.M233_OnRecorderInterruptionBegin(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderInterruptionEnd:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderInterruptionEnd(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderInterruptionEnd:function(id){
+        window.M233WASMSDK.M233_OnRecorderInterruptionEnd(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderPause:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderPause(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderPause:function(id){
+        window.M233WASMSDK.M233_OnRecorderPause(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderResume:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderResume(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderResume:function(id){
+        window.M233WASMSDK.M233_OnRecorderResume(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderStart:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderStart(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderStart:function(id){
+        window.M233WASMSDK.M233_OnRecorderStart(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_OnRecorderStop:function(id){
-        window.ESSWASMSDK.ESS_OnRecorderStop(_ESSPointer_stringify_adaptor(id));
+    M233_OnRecorderStop:function(id){
+        window.M233WASMSDK.M233_OnRecorderStop(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_RecorderPause:function(id){
-        window.ESSWASMSDK.ESS_RecorderPause(_ESSPointer_stringify_adaptor(id));
+    M233_RecorderPause:function(id){
+        window.M233WASMSDK.M233_RecorderPause(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_RecorderResume:function(id){
-        window.ESSWASMSDK.ESS_RecorderResume(_ESSPointer_stringify_adaptor(id));
+    M233_RecorderResume:function(id){
+        window.M233WASMSDK.M233_RecorderResume(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_RecorderStart:function(id,option){
-        window.ESSWASMSDK.ESS_RecorderStart(_ESSPointer_stringify_adaptor(id),_ESSPointer_stringify_adaptor(option));
+    M233_RecorderStart:function(id,option){
+        window.M233WASMSDK.M233_RecorderStart(_M233Pointer_stringify_adaptor(id),_M233Pointer_stringify_adaptor(option));
     },
-    ESS_RecorderStop:function(id){
-        window.ESSWASMSDK.ESS_RecorderStop(_ESSPointer_stringify_adaptor(id));
+    M233_RecorderStop:function(id){
+        window.M233WASMSDK.M233_RecorderStop(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UploadFile:function(conf, callbackId){
-        window.ESSWASMSDK.ESS_UploadFile(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId));
+    M233_UploadFile:function(conf, callbackId){
+        window.M233WASMSDK.M233_UploadFile(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESSUploadTaskAbort:function(id){
-        window.ESSWASMSDK.ESSUploadTaskAbort(_ESSPointer_stringify_adaptor(id));
+    M233UploadTaskAbort:function(id){
+        window.M233WASMSDK.M233UploadTaskAbort(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUploadTaskOffHeadersReceived:function(id){
-        window.ESSWASMSDK.ESSUploadTaskOffHeadersReceived(_ESSPointer_stringify_adaptor(id));
+    M233UploadTaskOffHeadersReceived:function(id){
+        window.M233WASMSDK.M233UploadTaskOffHeadersReceived(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUploadTaskOffProgressUpdate:function(id){
-        window.ESSWASMSDK.ESSUploadTaskOffProgressUpdate(_ESSPointer_stringify_adaptor(id));
+    M233UploadTaskOffProgressUpdate:function(id){
+        window.M233WASMSDK.M233UploadTaskOffProgressUpdate(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUploadTaskOnHeadersReceived:function(id){
-        window.ESSWASMSDK.ESSUploadTaskOnHeadersReceived(_ESSPointer_stringify_adaptor(id));
+    M233UploadTaskOnHeadersReceived:function(id){
+        window.M233WASMSDK.M233UploadTaskOnHeadersReceived(_M233Pointer_stringify_adaptor(id));
     },
-    ESSUploadTaskOnProgressUpdate:function(id){
-        window.ESSWASMSDK.ESSUploadTaskOnProgressUpdate(_ESSPointer_stringify_adaptor(id));
+    M233UploadTaskOnProgressUpdate:function(id){
+        window.M233WASMSDK.M233UploadTaskOnProgressUpdate(_M233Pointer_stringify_adaptor(id));
     },
-    ESSStat: function (conf, callbackId) {
-        window.ESSWASMSDK.ESSStat(_ESSPointer_stringify_adaptor(conf), _ESSPointer_stringify_adaptor(callbackId))
+    M233Stat: function (conf, callbackId) {
+        window.M233WASMSDK.M233Stat(_M233Pointer_stringify_adaptor(conf), _M233Pointer_stringify_adaptor(callbackId))
     },
-    ESS_GetGameRecorder:function() {
-        var res = window.ESSWASMSDK.ESS_GetGameRecorder();
+    M233_GetGameRecorder:function() {
+        var res = window.M233WASMSDK.M233_GetGameRecorder();
         var bufferSize = lengthBytesUTF8(res || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_GameRecorderOff:function(id, eventType){
-        window.ESSWASMSDK.ESS_GameRecorderOff(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(eventType));
+    M233_GameRecorderOff:function(id, eventType){
+        window.M233WASMSDK.M233_GameRecorderOff(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(eventType));
     },
-    ESS_GameRecorderOn:function(id, eventType){
-        window.ESSWASMSDK.ESS_GameRecorderOn(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(eventType));
+    M233_GameRecorderOn:function(id, eventType){
+        window.M233WASMSDK.M233_GameRecorderOn(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(eventType));
     },
-    ESS_GameRecorderStart:function(id,option){
-        window.ESSWASMSDK.ESS_GameRecorderStart(_ESSPointer_stringify_adaptor(id),_ESSPointer_stringify_adaptor(option));
+    M233_GameRecorderStart:function(id,option){
+        window.M233WASMSDK.M233_GameRecorderStart(_M233Pointer_stringify_adaptor(id),_M233Pointer_stringify_adaptor(option));
     },
-    ESS_GameRecorderAbort:function(id){
-        window.ESSWASMSDK.ESS_GameRecorderAbort(_ESSPointer_stringify_adaptor(id));
+    M233_GameRecorderAbort:function(id){
+        window.M233WASMSDK.M233_GameRecorderAbort(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_GameRecorderPause:function(id){
-        window.ESSWASMSDK.ESS_GameRecorderPause(_ESSPointer_stringify_adaptor(id));
+    M233_GameRecorderPause:function(id){
+        window.M233WASMSDK.M233_GameRecorderPause(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_GameRecorderResume:function(id){
-        window.ESSWASMSDK.ESS_GameRecorderResume(_ESSPointer_stringify_adaptor(id));
+    M233_GameRecorderResume:function(id){
+        window.M233WASMSDK.M233_GameRecorderResume(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_GameRecorderStop:function(id){
-        window.ESSWASMSDK.ESS_GameRecorderStop(_ESSPointer_stringify_adaptor(id));
+    M233_GameRecorderStop:function(id){
+        window.M233WASMSDK.M233_GameRecorderStop(_M233Pointer_stringify_adaptor(id));
     },  
-    ESS_OperateGameRecorderVideo:function(option){
-        window.ESSWASMSDK.ESS_OperateGameRecorderVideo(_ESSPointer_stringify_adaptor(option));
+    M233_OperateGameRecorderVideo:function(option){
+        window.M233WASMSDK.M233_OperateGameRecorderVideo(_M233Pointer_stringify_adaptor(option));
     },
-    ESSChatCreate: function (option) {
-        var returnStr = window.ESSWASMSDK.ESSChatCreate(_ESSPointer_stringify_adaptor(option));
+    M233ChatCreate: function (option) {
+        var returnStr = window.M233WASMSDK.M233ChatCreate(_M233Pointer_stringify_adaptor(option));
         var bufferSize = lengthBytesUTF8(returnStr || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(returnStr, buffer, bufferSize);
         return buffer;
     },
-    ESSChatHide: function () {
-        window.ESSWASMSDK.ESSChatHide();
+    M233ChatHide: function () {
+        window.M233WASMSDK.M233ChatHide();
     },
-    ESSChatShow: function (option) {
-        window.ESSWASMSDK.ESSChatShow(_ESSPointer_stringify_adaptor(option));
+    M233ChatShow: function (option) {
+        window.M233WASMSDK.M233ChatShow(_M233Pointer_stringify_adaptor(option));
     },
-    ESSChatClose: function () {
-        window.ESSWASMSDK.ESSChatClose();
+    M233ChatClose: function () {
+        window.M233WASMSDK.M233ChatClose();
     },
-    ESSChatOpen: function (pageKey) {
-        window.ESSWASMSDK.ESSChatOpen(_ESSPointer_stringify_adaptor(pageKey));
+    M233ChatOpen: function (pageKey) {
+        window.M233WASMSDK.M233ChatOpen(_M233Pointer_stringify_adaptor(pageKey));
     },
-    ESSChatSetTabs: function (pageKeys) {
-        window.ESSWASMSDK.ESSChatSetTabs(_ESSPointer_stringify_adaptor(pageKeys));
+    M233ChatSetTabs: function (pageKeys) {
+        window.M233WASMSDK.M233ChatSetTabs(_M233Pointer_stringify_adaptor(pageKeys));
     },
-    ESSChatOn: function (eventType) {
-        window.ESSWASMSDK.ESSChatOn(_ESSPointer_stringify_adaptor(eventType));
+    M233ChatOn: function (eventType) {
+        window.M233WASMSDK.M233ChatOn(_M233Pointer_stringify_adaptor(eventType));
     },
-    ESSChatOff: function (eventType) {
-        window.ESSWASMSDK.ESSChatOff(_ESSPointer_stringify_adaptor(eventType));
+    M233ChatOff: function (eventType) {
+        window.M233WASMSDK.M233ChatOff(_M233Pointer_stringify_adaptor(eventType));
     },
-    ESSChatSetSignature: function (signature) {
-        window.ESSWASMSDK.ESSChatSetSignature(_ESSPointer_stringify_adaptor(signature));
+    M233ChatSetSignature: function (signature) {
+        window.M233WASMSDK.M233ChatSetSignature(_M233Pointer_stringify_adaptor(signature));
     },
-    ESSSetArrayBuffer: function (offset,callbackId){
-        window.ESSWASMSDK.ESSSetArrayBuffer(
+    M233SetArrayBuffer: function (offset,callbackId){
+        window.M233WASMSDK.M233SetArrayBuffer(
             HEAPU8,
             offset,
-            _ESSPointer_stringify_adaptor(callbackId)
+            _M233Pointer_stringify_adaptor(callbackId)
         )
     },
-    ESS_FileSystemManagerAppendFileSync:function(filePath, data, dataLength, encoding) {
-        window.ESSWASMSDK.ESS_FileSystemManagerAppendFileSync(
-            _ESSPointer_stringify_adaptor(filePath),
+    M233_FileSystemManagerAppendFileSync:function(filePath, data, dataLength, encoding) {
+        window.M233WASMSDK.M233_FileSystemManagerAppendFileSync(
+            _M233Pointer_stringify_adaptor(filePath),
             HEAPU8.slice(data, dataLength + data),
-            _ESSPointer_stringify_adaptor(encoding)
+            _M233Pointer_stringify_adaptor(encoding)
         );
     },
-    ESS_FileSystemManagerAppendFileStringSync:function(filePath, data, encoding) {
-        window.ESSWASMSDK.ESS_FileSystemManagerAppendFileStringSync(_ESSPointer_stringify_adaptor(filePath), _ESSPointer_stringify_adaptor(data), _ESSPointer_stringify_adaptor(encoding));
+    M233_FileSystemManagerAppendFileStringSync:function(filePath, data, encoding) {
+        window.M233WASMSDK.M233_FileSystemManagerAppendFileStringSync(_M233Pointer_stringify_adaptor(filePath), _M233Pointer_stringify_adaptor(data), _M233Pointer_stringify_adaptor(encoding));
     },
-    ESS_FileSystemManagerReaddirSync:function(dirPath) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerReaddirSync(_ESSPointer_stringify_adaptor(dirPath));
+    M233_FileSystemManagerReaddirSync:function(dirPath) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerReaddirSync(_M233Pointer_stringify_adaptor(dirPath));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerReadCompressedFileSync:function(option, callbackId) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerReadCompressedFileSync(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReadCompressedFileSync:function(option, callbackId) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerReadCompressedFileSync(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerClose:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerClose(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerClose:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerClose(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerFstat:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerFstat(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerFstat:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerFstat(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerFtruncate:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerFtruncate(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerFtruncate:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerFtruncate(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerGetFileInfo:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerGetFileInfo(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerGetFileInfo:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerGetFileInfo(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerGetSavedFileList:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerGetSavedFileList(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerGetSavedFileList:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerGetSavedFileList(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerOpen:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerOpen(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerOpen:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerOpen(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerRead:function(option, data, dataLength, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerRead(_ESSPointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerRead:function(option, data, dataLength, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerRead(_M233Pointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerReadCompressedFile:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerReadCompressedFile(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReadCompressedFile:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerReadCompressedFile(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerReadZipEntry:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerReadZipEntry(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReadZipEntry:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerReadZipEntry(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerReadZipEntryString:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerReadZipEntryString(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReadZipEntryString:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerReadZipEntryString(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerReaddir:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerReaddir(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReaddir:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerReaddir(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerRemoveSavedFile:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerRemoveSavedFile(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerRemoveSavedFile:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerRemoveSavedFile(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerRename:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerRename(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerRename:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerRename(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerSaveFile:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerSaveFile(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerSaveFile:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerSaveFile(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerTruncate:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerTruncate(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerTruncate:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerTruncate(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerUnzip:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerUnzip(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerUnzip:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerUnzip(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerWrite:function(option, data, dataLength, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerWrite(_ESSPointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerWrite:function(option, data, dataLength, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerWrite(_M233Pointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerWriteString:function(option, callbackId) {
-        window.ESSWASMSDK.ESS_FileSystemManagerWriteString(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerWriteString:function(option, callbackId) {
+        window.M233WASMSDK.M233_FileSystemManagerWriteString(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_FileSystemManagerRenameSync:function(oldPath, newPath) {
-        window.ESSWASMSDK.ESS_FileSystemManagerRenameSync(_ESSPointer_stringify_adaptor(oldPath), _ESSPointer_stringify_adaptor(newPath));
+    M233_FileSystemManagerRenameSync:function(oldPath, newPath) {
+        window.M233WASMSDK.M233_FileSystemManagerRenameSync(_M233Pointer_stringify_adaptor(oldPath), _M233Pointer_stringify_adaptor(newPath));
     },
-    ESS_FileSystemManagerReadSync:function(option, callbackId) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerReadSync(_ESSPointer_stringify_adaptor(option), _ESSPointer_stringify_adaptor(callbackId));
+    M233_FileSystemManagerReadSync:function(option, callbackId) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerReadSync(_M233Pointer_stringify_adaptor(option), _M233Pointer_stringify_adaptor(callbackId));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerFstatSync:function(option) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerFstatSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerFstatSync:function(option) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerFstatSync(_M233Pointer_stringify_adaptor(option));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerStatSync:function(path, recursive) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerStatSync(_ESSPointer_stringify_adaptor(path), recursive);
+    M233_FileSystemManagerStatSync:function(path, recursive) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerStatSync(_M233Pointer_stringify_adaptor(path), recursive);
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerWriteSync:function(option, data, dataLength) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerWriteSync(_ESSPointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data));
+    M233_FileSystemManagerWriteSync:function(option, data, dataLength) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerWriteSync(_M233Pointer_stringify_adaptor(option), HEAPU8.slice(data, dataLength + data));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerWriteStringSync:function(option) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerWriteStringSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerWriteStringSync:function(option) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerWriteStringSync(_M233Pointer_stringify_adaptor(option));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerOpenSync:function(option) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerOpenSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerOpenSync:function(option) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerOpenSync(_M233Pointer_stringify_adaptor(option));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerSaveFileSync:function(tempFilePath, filePath) {
-        var res = window.ESSWASMSDK.ESS_FileSystemManagerSaveFileSync(_ESSPointer_stringify_adaptor(tempFilePath), _ESSPointer_stringify_adaptor(filePath));
+    M233_FileSystemManagerSaveFileSync:function(tempFilePath, filePath) {
+        var res = window.M233WASMSDK.M233_FileSystemManagerSaveFileSync(_M233Pointer_stringify_adaptor(tempFilePath), _M233Pointer_stringify_adaptor(filePath));
         var bufferSize = lengthBytesUTF8(res) + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_FileSystemManagerCloseSync:function(option) {
-        window.ESSWASMSDK.ESS_FileSystemManagerCloseSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerCloseSync:function(option) {
+        window.M233WASMSDK.M233_FileSystemManagerCloseSync(_M233Pointer_stringify_adaptor(option));
     },
-    ESS_FileSystemManagerFtruncateSync:function(option) {
-        window.ESSWASMSDK.ESS_FileSystemManagerFtruncateSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerFtruncateSync:function(option) {
+        window.M233WASMSDK.M233_FileSystemManagerFtruncateSync(_M233Pointer_stringify_adaptor(option));
     },
-    ESS_FileSystemManagerTruncateSync:function(option) {
-        window.ESSWASMSDK.ESS_FileSystemManagerTruncateSync(_ESSPointer_stringify_adaptor(option));
+    M233_FileSystemManagerTruncateSync:function(option) {
+        window.M233WASMSDK.M233_FileSystemManagerTruncateSync(_M233Pointer_stringify_adaptor(option));
     },
-    ESSVideoSetProperty: function(id, key, value) {
-        window.ESSWASMSDK.ESSVideoSetProperty(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(key), _ESSPointer_stringify_adaptor(value));
+    M233VideoSetProperty: function(id, key, value) {
+        window.M233WASMSDK.M233VideoSetProperty(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(key), _M233Pointer_stringify_adaptor(value));
     },
-    ESS_OnNeedPrivacyAuthorization:function() {
-        window.ESSWASMSDK.ESS_OnNeedPrivacyAuthorization();
+    M233_OnNeedPrivacyAuthorization:function() {
+        window.M233WASMSDK.M233_OnNeedPrivacyAuthorization();
     },
-    ESS_PrivacyAuthorizeResolve: function(option) {
-        window.ESSWASMSDK.ESS_PrivacyAuthorizeResolve(_ESSPointer_stringify_adaptor(option));
+    M233_PrivacyAuthorizeResolve: function(option) {
+        window.M233WASMSDK.M233_PrivacyAuthorizeResolve(_M233Pointer_stringify_adaptor(option));
     },
-    ESSLaunchOperaBridge: function(req) {
-        var res = window.ESSWASMSDK.ESSLaunchOperaBridge(_ESSPointer_stringify_adaptor(req));
+    M233LaunchOperaBridge: function(req) {
+        var res = window.M233WASMSDK.M233LaunchOperaBridge(_M233Pointer_stringify_adaptor(req));
         if (res) {
             var bufferSize = lengthBytesUTF8(res) + 1;
             var buffer = _malloc(bufferSize);
@@ -2048,201 +2048,201 @@ mergeInto(LibraryManager.library, {
             return buffer;
         }
     },
-    ESSCanIUse: function(key) {
-        if (!key || !_ESSPointer_stringify_adaptor(key)) {
+    M233CanIUse: function(key) {
+        if (!key || !_M233Pointer_stringify_adaptor(key)) {
             return false;
         }
-        const keyString = _ESSPointer_stringify_adaptor(key);
+        const keyString = _M233Pointer_stringify_adaptor(key);
         return typeof tj[keyString[0].toLowerCase() + keyString.slice(1)] !== 'undefined';
     },
-    ESS_OnBLECharacteristicValueChange: function() {
-        window.ESSWASMSDK.ESS_OnBLECharacteristicValueChange();
+    M233_OnBLECharacteristicValueChange: function() {
+        window.M233WASMSDK.M233_OnBLECharacteristicValueChange();
     },
-    ESS_OffBLECharacteristicValueChange: function() {
-        window.ESSWASMSDK.ESS_OffBLECharacteristicValueChange();
+    M233_OffBLECharacteristicValueChange: function() {
+        window.M233WASMSDK.M233_OffBLECharacteristicValueChange();
     },
-    ESS_RegisterOnBLECharacteristicValueChangeCallback: function(callback) {
-        window.ESSWASMSDK.ESS_RegisterOnBLECharacteristicValueChangeCallback(callback);
+    M233_RegisterOnBLECharacteristicValueChangeCallback: function(callback) {
+        window.M233WASMSDK.M233_RegisterOnBLECharacteristicValueChangeCallback(callback);
     },
-    ESS_SetDevicePixelRatio: function(ratio) {
+    M233_SetDevicePixelRatio: function(ratio) {
         window.devicePixelRatio = ratio;
     }
 });
 
-var ESSTCPSocketLibrary = 
+var M233TCPSocketLibrary = 
 {
-    ESS_CreateTCPSocket:function() {
-        var res = window.ESSWASMSDK.ESS_CreateTCPSocket();
+    M233_CreateTCPSocket:function() {
+        var res = window.M233WASMSDK.M233_CreateTCPSocket();
         var bufferSize = lengthBytesUTF8(res || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_TCPSocketBindWifi:function(id, option) {
-        window.ESSWASMSDK.ESS_TCPSocketBindWifi(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(option));
+    M233_TCPSocketBindWifi:function(id, option) {
+        window.M233WASMSDK.M233_TCPSocketBindWifi(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(option));
     },
-    ESS_TCPSocketClose:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketClose(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketClose:function(id) {
+        window.M233WASMSDK.M233_TCPSocketClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketConnect:function(id, option) {
-        window.ESSWASMSDK.ESS_TCPSocketConnect(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(option));
+    M233_TCPSocketConnect:function(id, option) {
+        window.M233WASMSDK.M233_TCPSocketConnect(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(option));
     },
-    ESS_TCPSocketWriteString:function(id, data) {
-        window.ESSWASMSDK.ESS_TCPSocketWriteString(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(data));
+    M233_TCPSocketWriteString:function(id, data) {
+        window.M233WASMSDK.M233_TCPSocketWriteString(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(data));
     },
-    ESS_TCPSocketWriteBuffer:function(id, dataPtr, dataLength) {
-        window.ESSWASMSDK.ESS_TCPSocketWriteBuffer(_ESSPointer_stringify_adaptor(id), dataPtr, dataLength);
+    M233_TCPSocketWriteBuffer:function(id, dataPtr, dataLength) {
+        window.M233WASMSDK.M233_TCPSocketWriteBuffer(_M233Pointer_stringify_adaptor(id), dataPtr, dataLength);
     },
-    ESS_TCPSocketOffBindWifi:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOffBindWifi(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOffBindWifi:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOffBindWifi(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOffClose:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOffClose(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOffClose:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOffClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOffConnect:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOffConnect(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOffConnect:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOffConnect(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOffError:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOffError(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOffError:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOffError(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOffMessage:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOffMessage(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOffMessage:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOffMessage(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOnBindWifi:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOnBindWifi(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOnBindWifi:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOnBindWifi(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOnClose:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOnClose(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOnClose:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOnClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOnConnect:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOnConnect(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOnConnect:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOnConnect(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOnError:function(id) {
-        window.ESSWASMSDK.ESS_TCPSocketOnError(_ESSPointer_stringify_adaptor(id));
+    M233_TCPSocketOnError:function(id) {
+        window.M233WASMSDK.M233_TCPSocketOnError(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_TCPSocketOnMessage:function(id, needInfo) {
-        window.ESSWASMSDK.ESS_TCPSocketOnMessage(_ESSPointer_stringify_adaptor(id), needInfo);
+    M233_TCPSocketOnMessage:function(id, needInfo) {
+        window.M233WASMSDK.M233_TCPSocketOnMessage(_M233Pointer_stringify_adaptor(id), needInfo);
     },
-    ESS_RegisterTCPSocketOnMessageCallback:function(callback) {
-        window.ESSWASMSDK.ESS_RegisterTCPSocketOnMessageCallback(callback);
+    M233_RegisterTCPSocketOnMessageCallback:function(callback) {
+        window.M233WASMSDK.M233_RegisterTCPSocketOnMessageCallback(callback);
     },
 };
 
-mergeInto(LibraryManager.library, ESSTCPSocketLibrary);
+mergeInto(LibraryManager.library, M233TCPSocketLibrary);
 
 
-var ESSTouchLibrary = 
+var M233TouchLibrary = 
 {
-  ESS_OnTouchCancel: function() {
-      window.ESSWASMSDK.ESS_OnTouchCancel();
+  M233_OnTouchCancel: function() {
+      window.M233WASMSDK.M233_OnTouchCancel();
   },
-  ESS_OffTouchCancel: function() {
-      window.ESSWASMSDK.ESS_OffTouchCancel();
+  M233_OffTouchCancel: function() {
+      window.M233WASMSDK.M233_OffTouchCancel();
   },
-  ESS_OnTouchEnd: function() {
-      window.ESSWASMSDK.ESS_OnTouchEnd();
+  M233_OnTouchEnd: function() {
+      window.M233WASMSDK.M233_OnTouchEnd();
   },
-  ESS_OffTouchEnd: function() {
-      window.ESSWASMSDK.ESS_OffTouchEnd();
+  M233_OffTouchEnd: function() {
+      window.M233WASMSDK.M233_OffTouchEnd();
   },
-  ESS_OnTouchMove: function() {
-      window.ESSWASMSDK.ESS_OnTouchMove();
+  M233_OnTouchMove: function() {
+      window.M233WASMSDK.M233_OnTouchMove();
   },
-  ESS_OffTouchMove: function() {
-      window.ESSWASMSDK.ESS_OffTouchMove();
+  M233_OffTouchMove: function() {
+      window.M233WASMSDK.M233_OffTouchMove();
   },
-  ESS_OnTouchStart: function() {
-      window.ESSWASMSDK.ESS_OnTouchStart();
+  M233_OnTouchStart: function() {
+      window.M233WASMSDK.M233_OnTouchStart();
   },
-  ESS_OffTouchStart: function() {
-      window.ESSWASMSDK.ESS_OffTouchStart();
+  M233_OffTouchStart: function() {
+      window.M233WASMSDK.M233_OffTouchStart();
   },
-  ESS_RegisterOnTouchCancelCallback: function(callback) {
-    window.ESSWASMSDK.ESS_RegisterOnTouchCancelCallback(callback);
+  M233_RegisterOnTouchCancelCallback: function(callback) {
+    window.M233WASMSDK.M233_RegisterOnTouchCancelCallback(callback);
   },
-  ESS_RegisterOnTouchEndCallback: function(callback) {
-    window.ESSWASMSDK.ESS_RegisterOnTouchEndCallback(callback);
+  M233_RegisterOnTouchEndCallback: function(callback) {
+    window.M233WASMSDK.M233_RegisterOnTouchEndCallback(callback);
   },
-  ESS_RegisterOnTouchMoveCallback: function(callback) {
-    window.ESSWASMSDK.ESS_RegisterOnTouchMoveCallback(callback);
+  M233_RegisterOnTouchMoveCallback: function(callback) {
+    window.M233WASMSDK.M233_RegisterOnTouchMoveCallback(callback);
   },
-  ESS_RegisterOnTouchStartCallback: function(callback) {
-    window.ESSWASMSDK.ESS_RegisterOnTouchStartCallback(callback);
+  M233_RegisterOnTouchStartCallback: function(callback) {
+    window.M233WASMSDK.M233_RegisterOnTouchStartCallback(callback);
   },
 };
 
-mergeInto(LibraryManager.library, ESSTouchLibrary);
+mergeInto(LibraryManager.library, M233TouchLibrary);
 
-var ESSUDPSocketLibrary = 
+var M233UDPSocketLibrary = 
 {
-    ESS_CreateUDPSocket:function() {
-        var res = window.ESSWASMSDK.ESS_CreateUDPSocket();
+    M233_CreateUDPSocket:function() {
+        var res = window.M233WASMSDK.M233_CreateUDPSocket();
         var bufferSize = lengthBytesUTF8(res || '') + 1;
         var buffer = _malloc(bufferSize);
         stringToUTF8(res, buffer, bufferSize);
         return buffer;
     },
-    ESS_UDPSocketClose:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketClose(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketClose:function(id) {
+        window.M233WASMSDK.M233_UDPSocketClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketConnect:function(id, option) {
-        window.ESSWASMSDK.ESS_UDPSocketConnect(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(option));
+    M233_UDPSocketConnect:function(id, option) {
+        window.M233WASMSDK.M233_UDPSocketConnect(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(option));
     },
-    ESS_UDPSocketOffClose:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOffClose(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOffClose:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOffClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOffError:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOffError(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOffError:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOffError(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOffListening:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOffListening(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOffListening:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOffListening(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOffMessage:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOffMessage(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOffMessage:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOffMessage(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOnClose:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOnClose(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOnClose:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOnClose(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOnError:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOnError(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOnError:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOnError(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOnListening:function(id) {
-        window.ESSWASMSDK.ESS_UDPSocketOnListening(_ESSPointer_stringify_adaptor(id));
+    M233_UDPSocketOnListening:function(id) {
+        window.M233WASMSDK.M233_UDPSocketOnListening(_M233Pointer_stringify_adaptor(id));
     },
-    ESS_UDPSocketOnMessage:function(id, needInfo) {
-        window.ESSWASMSDK.ESS_UDPSocketOnMessage(_ESSPointer_stringify_adaptor(id), needInfo);
+    M233_UDPSocketOnMessage:function(id, needInfo) {
+        window.M233WASMSDK.M233_UDPSocketOnMessage(_M233Pointer_stringify_adaptor(id), needInfo);
     },
-    ESS_UDPSocketSendString:function(id, data, param) {
-        window.ESSWASMSDK.ESS_UDPSocketSendString(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(data), _ESSPointer_stringify_adaptor(param));
+    M233_UDPSocketSendString:function(id, data, param) {
+        window.M233WASMSDK.M233_UDPSocketSendString(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(data), _M233Pointer_stringify_adaptor(param));
     },
-    ESS_UDPSocketSendBuffer:function(id, dataPtr, dataLength, param) {
-        window.ESSWASMSDK.ESS_UDPSocketSendBuffer(_ESSPointer_stringify_adaptor(id), dataPtr, dataLength, _ESSPointer_stringify_adaptor(param));
+    M233_UDPSocketSendBuffer:function(id, dataPtr, dataLength, param) {
+        window.M233WASMSDK.M233_UDPSocketSendBuffer(_M233Pointer_stringify_adaptor(id), dataPtr, dataLength, _M233Pointer_stringify_adaptor(param));
     },
-    ESS_UDPSocketSetTTL:function(id, ttl) {
-        window.ESSWASMSDK.ESS_UDPSocketSetTTL(_ESSPointer_stringify_adaptor(id), ttl);
+    M233_UDPSocketSetTTL:function(id, ttl) {
+        window.M233WASMSDK.M233_UDPSocketSetTTL(_M233Pointer_stringify_adaptor(id), ttl);
     },
-    ESS_UDPSocketWriteString:function(id, data, param) {
-        window.ESSWASMSDK.ESS_UDPSocketWriteString(_ESSPointer_stringify_adaptor(id), _ESSPointer_stringify_adaptor(data), _ESSPointer_stringify_adaptor(param));
+    M233_UDPSocketWriteString:function(id, data, param) {
+        window.M233WASMSDK.M233_UDPSocketWriteString(_M233Pointer_stringify_adaptor(id), _M233Pointer_stringify_adaptor(data), _M233Pointer_stringify_adaptor(param));
     },
-    ESS_UDPSocketWriteBuffer:function(id, dataPtr, dataLength, param) {
-        window.ESSWASMSDK.ESS_UDPSocketWriteBuffer(_ESSPointer_stringify_adaptor(id), dataPtr, dataLength, _ESSPointer_stringify_adaptor(param));
+    M233_UDPSocketWriteBuffer:function(id, dataPtr, dataLength, param) {
+        window.M233WASMSDK.M233_UDPSocketWriteBuffer(_M233Pointer_stringify_adaptor(id), dataPtr, dataLength, _M233Pointer_stringify_adaptor(param));
     },
-    ESS_UDPSocketBind:function(id, port) {
-        var res = window.ESSWASMSDK.ESS_UDPSocketBind(_ESSPointer_stringify_adaptor(id), port);
+    M233_UDPSocketBind:function(id, port) {
+        var res = window.M233WASMSDK.M233_UDPSocketBind(_M233Pointer_stringify_adaptor(id), port);
         return res;
     },
-    ESS_RegisterUDPSocketOnMessageCallback:function(callback) {
-        window.ESSWASMSDK.ESS_RegisterUDPSocketOnMessageCallback(callback);
+    M233_RegisterUDPSocketOnMessageCallback:function(callback) {
+        window.M233WASMSDK.M233_RegisterUDPSocketOnMessageCallback(callback);
     }
 };
 
-mergeInto(LibraryManager.library, ESSUDPSocketLibrary);
+mergeInto(LibraryManager.library, M233UDPSocketLibrary);
 
 
-var ESSAssetBundleLibrary = {
-  $ESSFS: {},
+var M233AssetBundleLibrary = {
+  $M233FS: {},
 
-  ESSFSInit: function (ttl, capacity) {
+  M233FSInit: function (ttl, capacity) {
     function _instanceof(left, right) { if (right != null && typeof Symbol !== "undefined" && right[Symbol.hasInstance]) { return !!right[Symbol.hasInstance](left); } else { return left instanceof right; } }
     function _typeof(obj) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (obj) { return typeof obj; } : function (obj) { return obj && "function" == typeof Symbol && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }, _typeof(obj); }
     function _classCallCheck(instance, Constructor) { if (!_instanceof(instance, Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
@@ -2250,14 +2250,14 @@ var ESSAssetBundleLibrary = {
     function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); Object.defineProperty(Constructor, "prototype", { writable: false }); return Constructor; }
     function _toPropertyKey(arg) { var key = _toPrimitive(arg, "string"); return _typeof(key) === "symbol" ? key : String(key); }
     function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input === null) return input; var prim = input[Symbol.toPrimitive]; if (prim !== undefined) { var res = prim.call(input, hint || "default"); if (_typeof(res) !== "object") return res; throw new TypeError("@@toPrimitive must return a primitive value."); } return (hint === "string" ? String : Number)(input); }
-    var ESSMap = /*#__PURE__*/function () {
-      function ESSMap(hash, rename) {
-        _classCallCheck(this, ESSMap);
+    var M233Map = /*#__PURE__*/function () {
+      function M233Map(hash, rename) {
+        _classCallCheck(this, M233Map);
         this.hash = hash;
         this.rename = rename;
         this.size = 0;
       }
-      _createClass(ESSMap, [{
+      _createClass(M233Map, [{
         key: "get",
         value: function get(key) {
           return this.hash.get(this.rename(key));
@@ -2281,43 +2281,43 @@ var ESSAssetBundleLibrary = {
           return this.hash.delete(this.rename(key));
         }
       }]);
-      return ESSMap;
+      return M233Map;
     }();
-    ESSFS.ESSABErrorSteps = {
+    M233FS.M233ABErrorSteps = {
       "kWebRequestResponse": 0,
       "kLoadBundleFromFile": 1,
       "kCacheGet" : 2
     };
-    ESSFS.disk = new ESSMap(unityNamespace.ESSAssetBundles,unityNamespace.PathInFileOS);
-    ESSFS.msg = "";
-    ESSFS.fd2tjStream = new Map;
-    ESSFS.path2fd = new Map;
-    ESSFS.fs = tj.getFileSystemManager();
-    ESSFS.nowfd = FS.MAX_OPEN_FDS + 1;
-    ESSFS.isESSAssetBundle = function(url){
-      if(ESSFS._url2path.has(url)||url.startsWith(GameGlobal.unityNamespace.DATA_CDN)||url.startsWith('/vfs_streamingassets')){
-        return unityNamespace.isESSAssetBundle(ESSFS.url2path(url));
+    M233FS.disk = new M233Map(unityNamespace.M233AssetBundles,unityNamespace.PathInFileOS);
+    M233FS.msg = "";
+    M233FS.fd2tjStream = new Map;
+    M233FS.path2fd = new Map;
+    M233FS.fs = tj.getFileSystemManager();
+    M233FS.nowfd = FS.MAX_OPEN_FDS + 1;
+    M233FS.isM233AssetBundle = function(url){
+      if(M233FS._url2path.has(url)||url.startsWith(GameGlobal.unityNamespace.DATA_CDN)||url.startsWith('/vfs_streamingassets')){
+        return unityNamespace.isM233AssetBundle(M233FS.url2path(url));
       }
-      return unityNamespace.isESSAssetBundle(url);
+      return unityNamespace.isM233AssetBundle(url);
     }
-    ESSFS.newfd = function(){
-      return ESSFS.nowfd++;
+    M233FS.newfd = function(){
+      return M233FS.nowfd++;
     }
-    ESSFS.doESSAccess = function(path, amode){
+    M233FS.doM233Access = function(path, amode){
       if (amode & ~7) {
         return -28;
       }
       try{
-        ESSFS.fs.accessSync(path);
+        M233FS.fs.accM233Sync(path);
       } catch(e){
         return -44;
       }
       return 0
     }
     
-    var ESSFileCache = /*#__PURE__*/function () {
-      function ESSFileCache(ttl, capacity) {
-        _classCallCheck(this, ESSFileCache);
+    var M233FileCache = /*#__PURE__*/function () {
+      function M233FileCache(ttl, capacity) {
+        _classCallCheck(this, M233FileCache);
         this.ttl = ttl;
         if (capacity > 0) this.capacity = capacity;
         this.hash = new Map();
@@ -2326,7 +2326,7 @@ var ESSAssetBundleLibrary = {
         this.obsolete = "";
       }
       // record obsolete file path when file not found
-      _createClass(ESSFileCache, [{
+      _createClass(M233FileCache, [{
         key: "record",
         value: function record(path) {
           if (!this.obsolete.includes(path)) {
@@ -2341,14 +2341,14 @@ var ESSAssetBundleLibrary = {
           if (temp !== undefined) {
             if(temp.cleanable && unityNamespace.isAndroid && temp.time + this.ttl * 1000 < Date.now()){
               try {
-                var check_path = ESSFS.fd2tjStream.get(key).path
+                var check_path = M233FS.fd2tjStream.get(key).path
                 if(!GameGlobal.manager.getCachePath(check_path)){
                   throw new Error("No such file in the tj cache system")
                 }
-                ESSFS.fs.statSync(check_path)
+                M233FS.fs.statSync(check_path)
               } catch (e) {
-                GameGlobal.manager.reporter.tjAssetBundle.reportEmptyContent({stage: ESSFS.ESSABErrorSteps['kCacheGet'], path: check_path, error: !!e ? e.toString() : 'unknown'});
-                GameGlobal.manager.Logger.pluginLog('[ESSAssetBundle]Android statSync path: ' + check_path + ' error: ' + (!!e ? e.toString() : 'unknown'));
+                GameGlobal.manager.reporter.tjAssetBundle.reportEmptyContent({stage: M233FS.M233ABErrorSteps['kCacheGet'], path: check_path, error: !!e ? e.toString() : 'unknown'});
+                GameGlobal.manager.Logger.pluginLog('[M233AssetBundle]Android statSync path: ' + check_path + ' error: ' + (!!e ? e.toString() : 'unknown'));
               }
             }
             this.hash.delete(key);
@@ -2435,21 +2435,21 @@ var ESSAssetBundleLibrary = {
         }
       }
       ]);
-      return ESSFileCache;
+      return M233FileCache;
     }();
     
-    ESSFS.cache = new ESSFileCache(ttl, capacity);
+    M233FS.cache = new M233FileCache(ttl, capacity);
     if(!unityNamespace.isAndroid) {
-      ESSFS.cache.RegularCleaning(1);
+      M233FS.cache.RegularCleaning(1);
     }
 
-    ESSFS.tjstat = function(path){
+    M233FS.tjstat = function(path){
       try {
-        var fd = ESSFS.path2fd.get(path)
+        var fd = M233FS.path2fd.get(path)
         if (fd !== undefined){
           var stat = {
             mode: 33206,
-            size: ESSFS.cache.get(fd).byteLength,
+            size: M233FS.cache.get(fd).byteLength,
             dev: 1,
             ino: 1,
             nlink: 1,
@@ -2464,7 +2464,7 @@ var ESSAssetBundleLibrary = {
           stat.blocks = Math.ceil(stat.size / stat.blksize);
           return stat;
         }
-        var stat = ESSFS.fs.statSync(path);
+        var stat = M233FS.fs.statSync(path);
         // something not in tj.FileSystemManager, just fill in 0/1
         stat.dev = 1;
         stat.ino = 1;
@@ -2485,10 +2485,10 @@ var ESSAssetBundleLibrary = {
         throw e;
       }
     }
-    ESSFS._url2path = new Map();
-    ESSFS.url2path = function(url) {
-      if(ESSFS._url2path.has(url)){
-        return ESSFS._url2path.get(url);
+    M233FS._url2path = new Map();
+    M233FS.url2path = function(url) {
+      if(M233FS._url2path.has(url)){
+        return M233FS._url2path.get(url);
       }
       url = url.replaceAll(' ', '%20')
       if(url.startsWith('/vfs_streamingassets/')){
@@ -2500,37 +2500,37 @@ var ESSAssetBundleLibrary = {
       if(path.indexOf('?') > -1){
         path = path.substring(0,path.indexOf("?"));
       }
-      ESSFS._url2path.set(url, path);
+      M233FS._url2path.set(url, path);
       return path;
     };
-    ESSFS.LoadBundleFromFile = function(path){
+    M233FS.LoadBundleFromFile = function(path){
       try {
-        var res = ESSFS.fs.readFileSync(path);
+        var res = M233FS.fs.readFileSync(path);
       } catch(e) {
         var err_msg = !!e ? e.toString() : 'unknown';
       }
-      var expected_size = ESSFS.disk.get(path);
+      var expected_size = M233FS.disk.get(path);
       if(!res || res.byteLength != expected_size){
         var tjab_error = {
-          stage: ESSFS.ESSABErrorSteps['kLoadBundleFromFile'],
+          stage: M233FS.M233ABErrorSteps['kLoadBundleFromFile'],
           path: path,
           size: (!!res ? res.byteLength : 0),
           expected_size: expected_size,
           error: err_msg
         };
         GameGlobal.manager.reporter.tjAssetBundle.reportEmptyContent(tjab_error);
-        GameGlobal.manager.Logger.pluginLog('[ESSAssetBundle]readFileSync at path ' + path + ' return size ' + (!!res?res.byteLength:0) + ', different from expected size ' + expected_size + ' error: ' + err_msg);
+        GameGlobal.manager.Logger.pluginLog('[M233AssetBundle]readFileSync at path ' + path + ' return size ' + (!!res?res.byteLength:0) + ', different from expected size ' + expected_size + ' error: ' + err_msg);
         tj.setStorageSync("tjfs_unserviceable",true);
         GameGlobal.onCrash();
         return "";
       }
       return res;
     };
-    ESSFS.read = function(stream, buffer, offset, length, position){
-      var contents = ESSFS.cache.get(stream.fd);
+    M233FS.read = function(stream, buffer, offset, length, position){
+      var contents = M233FS.cache.get(stream.fd);
       if (contents === -1) {
-        var res = ESSFS.LoadBundleFromFile(stream.path);
-        ESSFS.cache.put(stream.fd, res);
+        var res = M233FS.LoadBundleFromFile(stream.path);
+        M233FS.cache.put(stream.fd, res);
         contents = res;
       }
       if (position >= stream.node.usedBytes) return 0;
@@ -2542,37 +2542,37 @@ var ESSAssetBundleLibrary = {
   },
 
   GetObsoleteFilePath: function () {
-    var bufferSize = lengthBytesUTF8(ESSFS.cache.obsolete) + 1;
+    var bufferSize = lengthBytesUTF8(M233FS.cache.obsolete) + 1;
     var buffer = _malloc(bufferSize);
-    stringToUTF8(ESSFS.cache.obsolete, buffer, bufferSize);
-    ESSFS.cache.obsolete = "";
+    stringToUTF8(M233FS.cache.obsolete, buffer, bufferSize);
+    M233FS.cache.obsolete = "";
     return buffer;
   },
 
   UnCleanbyPath: function (ptr) {
     var url = UTF8ToString(ptr);
-    var path = ESSFS.url2path(url);
-    if(!ESSFS.disk.has(path)){
-      ESSFS.disk.set(path, 0);
+    var path = M233FS.url2path(url);
+    if(!M233FS.disk.has(path)){
+      M233FS.disk.set(path, 0);
     }
   },
 
   UnloadbyPath: function (ptr) {
-    var path = ESSFS.url2path(UTF8ToString(ptr));
-    var fd = ESSFS.path2fd.get(path);
-    if(ESSFS.cache.has(fd)){
-      ESSFS.cache.delete(fd);
+    var path = M233FS.url2path(UTF8ToString(ptr));
+    var fd = M233FS.path2fd.get(path);
+    if(M233FS.cache.has(fd)){
+      M233FS.cache.delete(fd);
     }
-    if(ESSFS.disk.has(path)){
-      ESSFS.disk.delete(path);
+    if(M233FS.disk.has(path)){
+      M233FS.disk.delete(path);
     }
   },
 
-  CheckESSFSReady: function () {
-    return ESSFS.fs!==undefined;
+  CheckM233FSReady: function () {
+    return M233FS.fs!==undefined;
   },
 
-  ESSGetBundleFromXML: function(url, id, callback, needRetry){
+  M233GetBundleFromXML: function(url, id, callback, needRetry){
     needRetry = needRetry?needRetry:true;
     var _url = UTF8ToString(url);
     var _id = UTF8ToString(id);
@@ -2585,7 +2585,7 @@ var ESSAssetBundleLibrary = {
     xhr.onload = function (e) {
       if (xhr.status >= 400 && needRetry) {
         setTimeout(function () {
-          _ESSGetBundleFromXML(url, false);
+          _M233GetBundleFromXML(url, false);
         }, 1000);
         xhr=null;
         return false;
@@ -2596,13 +2596,13 @@ var ESSAssetBundleLibrary = {
         var xhrByteArray = new Uint8Array(xhr.response);
         if (xhrByteArray.length != 0) {
           var arrayBuffer = xhr.response;
-          var path = ESSFS.url2path(_url);
-          var numberfd = ESSFS.path2fd.get(path);
+          var path = M233FS.url2path(_url);
+          var numberfd = M233FS.path2fd.get(path);
           if (numberfd == undefined) {
-            numberfd = ESSFS.newfd();
-            ESSFS.path2fd.set(path, numberfd);
+            numberfd = M233FS.newfd();
+            M233FS.path2fd.set(path, numberfd);
           }
-          var tjStream = ESSFS.fd2tjStream.get(numberfd);
+          var tjStream = M233FS.fd2tjStream.get(numberfd);
           if (tjStream == undefined) {
             tjStream = {
               fd: numberfd,
@@ -2614,11 +2614,11 @@ var ESSAssetBundleLibrary = {
               node:{mode:32768,usedBytes:xhrByteArray.length},
               error: false
             };
-            tjStream.stream_ops.read = ESSFS.read;
-            ESSFS.fd2tjStream.set(numberfd, tjStream);
+            tjStream.stream_ops.read = M233FS.read;
+            M233FS.fd2tjStream.set(numberfd, tjStream);
           }
-          ESSFS.cache.put(numberfd, arrayBuffer, xhr.isReadFromCache);
-          ESSFS.disk.set(path, xhrByteArray.length);
+          M233FS.cache.put(numberfd, arrayBuffer, xhr.isReadFromCache);
+          M233FS.disk.set(path, xhrByteArray.length);
           dynCall("viii", callback, [idPtr, kWebRequestOK, 0]);
           if(xhr.isReadFromCache){
             _free(idPtr);
@@ -2630,13 +2630,13 @@ var ESSAssetBundleLibrary = {
       }
     };
     xhr.onsave = function xhr_onsave(e){
-      ESSFS.cache.cleanable(ESSFS.path2fd.get(e));
+      M233FS.cache.cleanable(M233FS.path2fd.get(e));
       _free(idPtr);
     }
     function XHRHandleError(err, code) {
       if (needRetry) {
         return setTimeout(function () {
-          _ESSGetBundleFromXML(url, false);
+          _M233GetBundleFromXML(url, false);
         }, 1e3);
       }
       if (callback) {
@@ -2663,22 +2663,22 @@ var ESSAssetBundleLibrary = {
     xhr.send();
   },
 
-  ESSGetBundleNumberInMemory: function () { 
-    return ESSFS&&ESSFS.cache&&ESSFS.cache.hash&&ESSFS.cache.hash.size; 
+  M233GetBundleNumberInMemory: function () { 
+    return M233FS&&M233FS.cache&&M233FS.cache.hash&&M233FS.cache.hash.size; 
   },
-  ESSGetBundleNumberOnDisk: function () { 
-    return ESSFS&&ESSFS.disk&&ESSFS.disk.hash&&ESSFS.disk.hash.size; 
+  M233GetBundleNumberOnDisk: function () { 
+    return M233FS&&M233FS.disk&&M233FS.disk.hash&&M233FS.disk.hash.size; 
   },
-  ESSGetBundleSizeInMemory: function () { 
-    return ESSFS&&ESSFS.cache&&ESSFS.cache.size; 
+  M233GetBundleSizeInMemory: function () { 
+    return M233FS&&M233FS.cache&&M233FS.cache.size; 
   },
-  ESSGetBundleSizeOnDisk: function () { 
-    return ESSFS&&ESSFS.disk&&ESSFS.disk.size; 
+  M233GetBundleSizeOnDisk: function () { 
+    return M233FS&&M233FS.disk&&M233FS.disk.size; 
   }
 };
 
-autoAddDeps(ESSAssetBundleLibrary, '$ESSFS');
-mergeInto(LibraryManager.library, ESSAssetBundleLibrary);
+autoAddDeps(M233AssetBundleLibrary, '$M233FS');
+mergeInto(LibraryManager.library, M233AssetBundleLibrary);
 
 var WebAesLibrary = {
   $aesManager: {
@@ -2790,7 +2790,7 @@ autoAddDeps(WebAesLibrary, "$aesManager");
 mergeInto(LibraryManager.library, WebAesLibrary);
 
 mergeInto(LibraryManager.library, {
-  _ESSPointer_stringify_adaptor:function(str){
+  _M233Pointer_stringify_adaptor:function(str){
     if (typeof UTF8ToString !== "undefined") {
         return UTF8ToString(str)
     }
@@ -2798,7 +2798,7 @@ mergeInto(LibraryManager.library, {
   },
   DumpUICallback: function (str) {
     if(typeof GameGlobal!='undefined'){
-      GameGlobal.monkeyCallback(_ESSPointer_stringify_adaptor(str));
+      GameGlobal.monkeyCallback(_M233Pointer_stringify_adaptor(str));
     }
   },
   GetScreenSizeCallback: function(width, height){
@@ -2808,7 +2808,7 @@ mergeInto(LibraryManager.library, {
   },
   GetUnityVersionCallback: function(version){
     if(typeof GameGlobal!='undefined'){
-      GameGlobal.monkeyCallback(_ESSPointer_stringify_adaptor(version));
+      GameGlobal.monkeyCallback(_M233Pointer_stringify_adaptor(version));
     }
   },
   GetUnityFrameRateCallback: function(rate){
@@ -2818,49 +2818,49 @@ mergeInto(LibraryManager.library, {
   },
   GetUnityCacheDetailCallback: function(str) {
     if(typeof GameGlobal!='undefined'){
-      GameGlobal.monkeyCallback(_ESSPointer_stringify_adaptor(str));
+      GameGlobal.monkeyCallback(_M233Pointer_stringify_adaptor(str));
     }
   },
   SetUnityUIType: function(str){
     if(typeof GameGlobal!='undefined'){
-      GameGlobal.UnityUIType = _ESSPointer_stringify_adaptor(str);
+      GameGlobal.UnityUIType = _M233Pointer_stringify_adaptor(str);
     }
   },
   DumpProfileStatsCallback: function(str){
      if(typeof GameGlobal!='undefined') {
-       GameGlobal.monkeyCallback(_ESSPointer_stringify_adaptor(str));
+       GameGlobal.monkeyCallback(_M233Pointer_stringify_adaptor(str));
      }
   }
 });
 
 
 
-var ESSGyroscopeLibrary = 
+var M233GyroscopeLibrary = 
 {
-    ESS_StartGyroscope: function(callbackId, option) {
-        window.ESSWASMSDK.ESS_StartGyroscope(_ESSPointer_stringify_adaptor(callbackId), _ESSPointer_stringify_adaptor(option));
+    M233_StartGyroscope: function(callbackId, option) {
+        window.M233WASMSDK.M233_StartGyroscope(_M233Pointer_stringify_adaptor(callbackId), _M233Pointer_stringify_adaptor(option));
     },
-    ESS_StopGyroscope: function(callbackId) {
-        window.ESSWASMSDK.ESS_StopGyroscope(_ESSPointer_stringify_adaptor(callbackId));
+    M233_StopGyroscope: function(callbackId) {
+        window.M233WASMSDK.M233_StopGyroscope(_M233Pointer_stringify_adaptor(callbackId));
     },
-    ESS_OnGyroscopeChange: function() {
-        window.ESSWASMSDK.ESS_OnGyroscopeChange();
+    M233_OnGyroscopeChange: function() {
+        window.M233WASMSDK.M233_OnGyroscopeChange();
     },
-    ESS_OffGyroscopeChange: function() {
-        window.ESSWASMSDK.ESS_OffGyroscopeChange();
+    M233_OffGyroscopeChange: function() {
+        window.M233WASMSDK.M233_OffGyroscopeChange();
     },
-    ESS_RegisterStartGyroscopeCallback: function(callback) {
-        window.ESSWASMSDK.ESS_RegisterStartGyroscopeCallback(callback);
+    M233_RegisterStartGyroscopeCallback: function(callback) {
+        window.M233WASMSDK.M233_RegisterStartGyroscopeCallback(callback);
     },
-    ESS_RegisterStopGyroscopeCallback: function(callback) {
-        window.ESSWASMSDK.ESS_RegisterStopGyroscopeCallback(callback);
+    M233_RegisterStopGyroscopeCallback: function(callback) {
+        window.M233WASMSDK.M233_RegisterStopGyroscopeCallback(callback);
     },
-    ESS_RegisterOnGyroscopeChangeCallback: function(callback) {
-        window.ESSWASMSDK.ESS_RegisterOnGyroscopeChangeCallback(callback);
+    M233_RegisterOnGyroscopeChangeCallback: function(callback) {
+        window.M233WASMSDK.M233_RegisterOnGyroscopeChangeCallback(callback);
     },
 };
 
-mergeInto(LibraryManager.library, ESSGyroscopeLibrary);
+mergeInto(LibraryManager.library, M233GyroscopeLibrary);
 
 mergeInto(LibraryManager.library, {
   _WebMD5: function(rawData, dataLength, result) {

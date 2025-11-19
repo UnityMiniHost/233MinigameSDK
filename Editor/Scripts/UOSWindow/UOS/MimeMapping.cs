@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 
-namespace ersansan.UosCdn
+namespace m233.UosCdn
 {
     public class MimeMapping
     {

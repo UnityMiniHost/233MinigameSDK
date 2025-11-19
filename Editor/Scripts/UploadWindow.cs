@@ -14,11 +14,11 @@ using UnityEngine.Networking;
 using ZXing;
 using ZXing.QrCode;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public class UploadWindow : EditorWindow
     {
-        const string HostAddress = "https://ersansantuanjie.cn/";
+        const string HostAddress = "https://minihost.tuanjie.cn/";
         private const string ConnectAppLink = "https://developer.unity.cn/connectApp/download";
         private enum TempSessionStatus
         {

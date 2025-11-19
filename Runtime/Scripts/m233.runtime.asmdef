@@ -1,5 +1,5 @@
 {
-    "name": "ersansan.runtime",
+    "name": "m233.runtime",
     "rootNamespace": "",
     "references": [
         "GUID:39e0a8d734341a748a11d45f50641371"
@@ -9,8 +9,8 @@
     "allowUnsafeCode": false,
     "overrideReferences": false,
     "precompiledReferences": [
-        "ersansan.LitJson.dll",
-        "Unity.MiniHos.FontABTool.dll"
+        "m233.LitJson.dll",
+        "Unity.MiniHost.FontABTool.dll"
     ],
     "autoReferenced": true,
     "defineConstraints": [],

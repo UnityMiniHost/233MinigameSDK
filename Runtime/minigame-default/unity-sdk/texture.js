@@ -27,7 +27,7 @@ tj.starDownloadTexture = function () {
     while (cachedDownloadTask.length > 0) {
         const task = cachedDownloadTask.shift();
         if (task) {
-            mod.ESSDownloadTexture(task.path, task.width, task.height, task.callback, task.limitType);
+            mod.M233DownloadTexture(task.path, task.width, task.height, task.callback, task.limitType);
         }
     }
 };
@@ -180,7 +180,7 @@ const mod = {
             }
         }
     },
-    ESSDownloadTexture(path, width, height, callback, limitType = false) {
+    M233DownloadTexture(path, width, height, callback, limitType = false) {
         const width4m = width % 4;
         if (width4m !== 0) {
             width += 4 - width4m;
@@ -245,7 +245,7 @@ GameGlobal.ParalleLDownloadTexture = function (filename) {
     }
 };
 export default {
-    ESSDownloadTexture: mod.ESSDownloadTexture,
+    M233DownloadTexture: mod.M233DownloadTexture,
 };
 canvasContext.addCreatedListener(() => {
     if (GameGlobal.USED_TEXTURE_COMPRESSION) {

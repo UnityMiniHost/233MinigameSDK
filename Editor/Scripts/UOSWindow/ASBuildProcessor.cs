@@ -9,7 +9,7 @@ using UnityEngine;
 using UnityEditor.UnityLinker;
 using System.Text;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal class ASBuildConstants
     {

@@ -75,8 +75,8 @@ Object.defineProperty(document, 'fullscreenEnabled', {
     configurable: true,
 });
 fix.init();
-const ESSWASMSDK = {
-        ESSInitializeSDK() {
+const M233WASMSDK = {
+        M233InitializeSDK() {
         moduleHelper.init();
         moduleHelper.send('Inited', 200);
     },
@@ -116,8 +116,8 @@ function createWXAliases(sdkObject) {
     const props = Object.getOwnPropertyNames(sdkObject);
     
     props.forEach(propName => {
-        if (propName.startsWith('ESS')) {
-            const tjPropName = propName.replace(/^ESS/, 'WX');
+        if (propName.startsWith('M233')) {
+            const tjPropName = propName.replace(/^M233/, 'WX');
             const descriptor = Object.getOwnPropertyDescriptor(sdkObject, propName);
 
             if (typeof descriptor.value === 'function') {
@@ -136,6 +136,6 @@ function createWXAliases(sdkObject) {
     return sdkObject;
 }
 
-createWXAliases(ESSWASMSDK);
+createWXAliases(M233WASMSDK);
 
-window.ESSWASMSDK = window.WXWASMSDK = GameGlobal.ESSWASMSDK = GameGlobal.WXWASMSDK = ESSWASMSDK;
+window.M233WASMSDK = window.WXWASMSDK = GameGlobal.M233WASMSDK = GameGlobal.WXWASMSDK = M233WASMSDK;

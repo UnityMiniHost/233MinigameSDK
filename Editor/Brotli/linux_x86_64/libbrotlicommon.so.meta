@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 1e516573780a52b44835a43468708a90
+guid: ce7fe85e3979d204fb23a72ab15475ee
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -12,6 +12,12 @@ PluginImporter:
   validateReferences: 1
   platformData:
   - first:
+      Android: Android
+    second:
+      enabled: 0
+      settings:
+        Is16KbAligned: false
+  - first:
       Any: 
     second:
       enabled: 0
@@ -22,6 +28,12 @@ PluginImporter:
       enabled: 1
       settings:
         DefaultValueInitialized: true
+  - first:
+      HMIAndroid: HMIAndroid
+    second:
+      enabled: 0
+      settings:
+        Is16KbAligned: false
   userData: 
   assetBundleName: 
   assetBundleVariant: 

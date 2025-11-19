@@ -3,14 +3,14 @@ import { resumeWebAudio, mkCacheDir } from './utils';
 
 mkCacheDir();
 export default {
-        ESSGetAudioCount() {
+        M233GetAudioCount() {
         return {
             innerAudio: Object.keys(audios).length,
             webAudio: WEBAudio.bufferSourceNodeLength,
             buffer: WEBAudio.audioBufferLength,
         };
     },
-        ESSSetAudioMute(value) {
+        M233SetAudioMute(value) {
         if (typeof value !== 'boolean') {
             return;
         }

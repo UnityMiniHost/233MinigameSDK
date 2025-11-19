@@ -20,7 +20,7 @@ function handleCallback(callback, id, callbackType, res) {
     GameGlobal.Module._free(idPtr);
     GameGlobal.Module._free(msgPtr);
 }
-function ESS_StartGyroscope(id, conf) {
+function M233_StartGyroscope(id, conf) {
     const config = formatJsonStr(conf);
     tj.startGyroscope({
         ...config,
@@ -35,7 +35,7 @@ function ESS_StartGyroscope(id, conf) {
         },
     });
 }
-function ESS_StopGyroscope(id, conf) {
+function M233_StopGyroscope(id, conf) {
     const config = formatJsonStr(conf);
     tj.stopGyroscope({
         ...config,
@@ -50,27 +50,27 @@ function ESS_StopGyroscope(id, conf) {
         },
     });
 }
-function ESS_OnGyroscopeChange() {
+function M233_OnGyroscopeChange() {
     tj.onGyroscopeChange(OnGyroscopeChange);
 }
-function ESS_OffGyroscopeChange() {
+function M233_OffGyroscopeChange() {
     tj.offGyroscopeChange();
 }
-function ESS_RegisterStartGyroscopeCallback(callback) {
+function M233_RegisterStartGyroscopeCallback(callback) {
     tjStartGyroscopeCallback = callback;
 }
-function ESS_RegisterStopGyroscopeCallback(callback) {
+function M233_RegisterStopGyroscopeCallback(callback) {
     tjStopGyroscopeCallback = callback;
 }
-function ESS_RegisterOnGyroscopeChangeCallback(callback) {
+function M233_RegisterOnGyroscopeChangeCallback(callback) {
     tjOnGyroscopeChangeCallback = callback;
 }
 export default {
-    ESS_StartGyroscope,
-    ESS_StopGyroscope,
-    ESS_OnGyroscopeChange,
-    ESS_OffGyroscopeChange,
-    ESS_RegisterStartGyroscopeCallback,
-    ESS_RegisterStopGyroscopeCallback,
-    ESS_RegisterOnGyroscopeChangeCallback,
+    M233_StartGyroscope,
+    M233_StopGyroscope,
+    M233_OnGyroscopeChange,
+    M233_OffGyroscopeChange,
+    M233_RegisterStartGyroscopeCallback,
+    M233_RegisterStopGyroscopeCallback,
+    M233_RegisterOnGyroscopeChangeCallback,
 };

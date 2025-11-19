@@ -6,14 +6,14 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using System.Linq;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     [InitializeOnLoad]
-    public class MiniHostBuildWindowHelper
+    public class M233BuildWindowHelper
     {
         private static SettingsHelper helper;
 
-        static MiniHostBuildWindowHelper()
+        static M233BuildWindowHelper()
         {
             helper = new SettingsHelper();
         }
@@ -42,7 +42,7 @@ namespace ersansan.editor
 //#if TUANJIE_2022_3_OR_NEWER
 //        private bool m_UpdateCDN = false;
 //#endif
-        protected virtual ESSEditorScriptObject config => UnityUtil.GetEditorConf("minihost", "Assets/ESS-WASM-SDK-V2/Editor/MiniGameConfig.asset");
+        protected virtual M233EditorScriptObject config => UnityUtil.GetEditorConf("minihost", "Assets/M233-WASM-SDK-V2/Editor/MiniGameConfig.asset");
 
         private Vector2 scrollRoot;
         private bool foldBaseInfo = true;
@@ -122,7 +122,7 @@ namespace ersansan.editor
             config.ProjectConf.assetLoadType = this.getDataPop("assetLoadType");
             config.ProjectConf.compressDataPackage = this.getDataCheckbox("compressDataPackage");
             config.ProjectConf.VideoUrl = this.getDataInput("videoUrl");
-            config.ProjectConf.Orientation = (ESSScreenOritation)this.getDataPop("orientation");
+            config.ProjectConf.Orientation = (M233ScreenOritation)this.getDataPop("orientation");
             config.ProjectConf.DST = this.getDataInput("dst");
             config.ProjectConf.bundleHashLength = int.Parse(this.getDataInput("bundleHashLength"));
             config.ProjectConf.bundlePathIdentifier = this.getDataInput("bundlePathIdentifier");

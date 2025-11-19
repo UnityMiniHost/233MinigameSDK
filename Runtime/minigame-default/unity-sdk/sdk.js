@@ -61,7 +61,7 @@ const getRealtimeLogManagerObject = getListObject(RealtimeLogManagerList, 'Realt
 const getUpdateManagerObject = getListObject(UpdateManagerList, 'UpdateManager');
 const getVideoDecoderObject = getListObject(VideoDecoderList, 'VideoDecoder');
 export default {
-    ESS_RequestPayment(conf, callbackId) {
+    M233_RequestPayment(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestPayment({
             ...config,
@@ -85,7 +85,7 @@ export default {
             },
         });
     },
-    ESS_AddCard(conf, callbackId) {
+    M233_AddCard(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.addCard({
             ...config,
@@ -109,7 +109,7 @@ export default {
             },
         });
     },
-    ESS_AuthPrivateMessage(conf, callbackId) {
+    M233_AuthPrivateMessage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.authPrivateMessage({
             ...config,
@@ -133,7 +133,7 @@ export default {
             },
         });
     },
-    ESS_Authorize(conf, callbackId) {
+    M233_Authorize(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.authorize({
             ...config,
@@ -157,7 +157,7 @@ export default {
             },
         });
     },
-    ESS_CheckIsAddedToMyMiniProgram(conf, callbackId) {
+    M233_CheckIsAddedToMyMiniProgram(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.checkIsAddedToMyMiniProgram({
             ...config,
@@ -181,7 +181,7 @@ export default {
             },
         });
     },
-    ESS_CheckSession(conf, callbackId) {
+    M233_CheckSession(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.checkSession({
             ...config,
@@ -205,7 +205,7 @@ export default {
             },
         });
     },
-    ESS_ChooseImage(conf, callbackId) {
+    M233_ChooseImage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.chooseImage({
             ...config,
@@ -229,7 +229,7 @@ export default {
             },
         });
     },
-    ESS_ChooseMedia(conf, callbackId) {
+    M233_ChooseMedia(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.chooseMedia({
             ...config,
@@ -253,7 +253,7 @@ export default {
             },
         });
     },
-    ESS_ChooseMessageFile(conf, callbackId) {
+    M233_ChooseMessageFile(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.chooseMessageFile({
             ...config,
@@ -277,7 +277,7 @@ export default {
             },
         });
     },
-    ESS_CloseBLEConnection(conf, callbackId) {
+    M233_CloseBLEConnection(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.closeBLEConnection({
             ...config,
@@ -301,7 +301,7 @@ export default {
             },
         });
     },
-    ESS_CloseBluetoothAdapter(conf, callbackId) {
+    M233_CloseBluetoothAdapter(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.closeBluetoothAdapter({
             ...config,
@@ -325,7 +325,7 @@ export default {
             },
         });
     },
-    ESS_CompressImage(conf, callbackId) {
+    M233_CompressImage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.compressImage({
             ...config,
@@ -349,7 +349,7 @@ export default {
             },
         });
     },
-    ESS_CreateBLEConnection(conf, callbackId) {
+    M233_CreateBLEConnection(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.createBLEConnection({
             ...config,
@@ -373,7 +373,7 @@ export default {
             },
         });
     },
-    ESS_CreateBLEPeripheralServer(conf, callbackId) {
+    M233_CreateBLEPeripheralServer(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.createBLEPeripheralServer({
             ...config,
@@ -397,7 +397,7 @@ export default {
             },
         });
     },
-    ESS_ExitMiniProgram(conf, callbackId) {
+    M233_ExitMiniProgram(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.exitMiniProgram({
             ...config,
@@ -421,7 +421,7 @@ export default {
             },
         });
     },
-    ESS_ExitVoIPChat(conf, callbackId) {
+    M233_ExitVoIPChat(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.exitVoIPChat({
             ...config,
@@ -445,7 +445,7 @@ export default {
             },
         });
     },
-    ESS_FaceDetect(conf, callbackId) {
+    M233_FaceDetect(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.faceDetect({
             ...config,
@@ -469,7 +469,7 @@ export default {
             },
         });
     },
-    ESS_GetAvailableAudioSources(conf, callbackId) {
+    M233_GetAvailableAudioSources(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getAvailableAudioSources({
             ...config,
@@ -493,7 +493,7 @@ export default {
             },
         });
     },
-    ESS_GetBLEDeviceCharacteristics(conf, callbackId) {
+    M233_GetBLEDeviceCharacteristics(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBLEDeviceCharacteristics({
             ...config,
@@ -517,7 +517,7 @@ export default {
             },
         });
     },
-    ESS_GetBLEDeviceRSSI(conf, callbackId) {
+    M233_GetBLEDeviceRSSI(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBLEDeviceRSSI({
             ...config,
@@ -541,7 +541,7 @@ export default {
             },
         });
     },
-    ESS_GetBLEDeviceServices(conf, callbackId) {
+    M233_GetBLEDeviceServices(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBLEDeviceServices({
             ...config,
@@ -565,7 +565,7 @@ export default {
             },
         });
     },
-    ESS_GetBLEMTU(conf, callbackId) {
+    M233_GetBLEMTU(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBLEMTU({
             ...config,
@@ -589,7 +589,7 @@ export default {
             },
         });
     },
-    ESS_GetBackgroundFetchData(conf, callbackId) {
+    M233_GetBackgroundFetchData(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBackgroundFetchData({
             ...config,
@@ -613,7 +613,7 @@ export default {
             },
         });
     },
-    ESS_GetBackgroundFetchToken(conf, callbackId) {
+    M233_GetBackgroundFetchToken(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBackgroundFetchToken({
             ...config,
@@ -637,7 +637,7 @@ export default {
             },
         });
     },
-    ESS_GetBatteryInfo(conf, callbackId) {
+    M233_GetBatteryInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBatteryInfo({
             ...config,
@@ -661,7 +661,7 @@ export default {
             },
         });
     },
-    ESS_GetBeacons(conf, callbackId) {
+    M233_GetBeacons(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBeacons({
             ...config,
@@ -685,7 +685,7 @@ export default {
             },
         });
     },
-    ESS_GetBluetoothAdapterState(conf, callbackId) {
+    M233_GetBluetoothAdapterState(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBluetoothAdapterState({
             ...config,
@@ -709,7 +709,7 @@ export default {
             },
         });
     },
-    ESS_GetBluetoothDevices(conf, callbackId) {
+    M233_GetBluetoothDevices(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getBluetoothDevices({
             ...config,
@@ -733,7 +733,7 @@ export default {
             },
         });
     },
-    ESS_GetChannelsLiveInfo(conf, callbackId) {
+    M233_GetChannelsLiveInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getChannelsLiveInfo({
             ...config,
@@ -757,7 +757,7 @@ export default {
             },
         });
     },
-    ESS_GetChannelsLiveNoticeInfo(conf, callbackId) {
+    M233_GetChannelsLiveNoticeInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getChannelsLiveNoticeInfo({
             ...config,
@@ -781,7 +781,7 @@ export default {
             },
         });
     },
-    ESS_GetClipboardData(conf, callbackId) {
+    M233_GetClipboardData(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getClipboardData({
             ...config,
@@ -805,7 +805,7 @@ export default {
             },
         });
     },
-    ESS_GetConnectedBluetoothDevices(conf, callbackId) {
+    M233_GetConnectedBluetoothDevices(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getConnectedBluetoothDevices({
             ...config,
@@ -829,7 +829,7 @@ export default {
             },
         });
     },
-    ESS_GetExtConfig(conf, callbackId) {
+    M233_GetExtConfig(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getExtConfig({
             ...config,
@@ -853,7 +853,7 @@ export default {
             },
         });
     },
-    ESS_GetFuzzyLocation(conf, callbackId) {
+    M233_GetFuzzyLocation(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getFuzzyLocation({
             ...config,
@@ -877,7 +877,7 @@ export default {
             },
         });
     },
-    ESS_GetGameClubData(conf, callbackId) {
+    M233_GetGameClubData(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getGameClubData({
             ...config,
@@ -901,7 +901,7 @@ export default {
             },
         });
     },
-    ESS_GetGroupEnterInfo(conf, callbackId) {
+    M233_GetGroupEnterInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getGroupEnterInfo({
             ...config,
@@ -925,7 +925,7 @@ export default {
             },
         });
     },
-    ESS_GetInferenceEnvInfo(conf, callbackId) {
+    M233_GetInferenceEnvInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getInferenceEnvInfo({
             ...config,
@@ -949,7 +949,7 @@ export default {
             },
         });
     },
-    ESS_GetLocalIPAddress(conf, callbackId) {
+    M233_GetLocalIPAddress(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getLocalIPAddress({
             ...config,
@@ -973,7 +973,7 @@ export default {
             },
         });
     },
-    ESS_GetNetworkType(conf, callbackId) {
+    M233_GetNetworkType(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getNetworkType({
             ...config,
@@ -997,7 +997,7 @@ export default {
             },
         });
     },
-    ESS_GetPrivacySetting(conf, callbackId) {
+    M233_GetPrivacySetting(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getPrivacySetting({
             ...config,
@@ -1021,7 +1021,7 @@ export default {
             },
         });
     },
-    ESS_GetScreenBrightness(conf, callbackId) {
+    M233_GetScreenBrightness(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getScreenBrightness({
             ...config,
@@ -1045,7 +1045,7 @@ export default {
             },
         });
     },
-    ESS_GetScreenRecordingState(conf, callbackId) {
+    M233_GetScreenRecordingState(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getScreenRecordingState({
             ...config,
@@ -1069,7 +1069,7 @@ export default {
             },
         });
     },
-    ESS_GetSetting(conf, callbackId) {
+    M233_GetSetting(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getSetting({
             ...config,
@@ -1093,7 +1093,7 @@ export default {
             },
         });
     },
-    ESS_GetShareInfo(conf, callbackId) {
+    M233_GetShareInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getShareInfo({
             ...config,
@@ -1117,7 +1117,7 @@ export default {
             },
         });
     },
-    ESS_GetStorageInfo(conf, callbackId) {
+    M233_GetStorageInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getStorageInfo({
             ...config,
@@ -1141,7 +1141,7 @@ export default {
             },
         });
     },
-    ESS_GetSystemInfo(conf, callbackId) {
+    M233_GetSystemInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getSystemInfo({
             ...config,
@@ -1165,7 +1165,7 @@ export default {
             },
         });
     },
-    ESS_GetSystemInfoAsync(conf, callbackId) {
+    M233_GetSystemInfoAsync(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getSystemInfoAsync({
             ...config,
@@ -1189,7 +1189,7 @@ export default {
             },
         });
     },
-    ESS_GetUserInfo(conf, callbackId) {
+    M233_GetUserInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getUserInfo({
             ...config,
@@ -1213,7 +1213,7 @@ export default {
             },
         });
     },
-    ESS_GetUserInteractiveStorage(conf, callbackId) {
+    M233_GetUserInteractiveStorage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getUserInteractiveStorage({
             ...config,
@@ -1237,7 +1237,7 @@ export default {
             },
         });
     },
-    ESS_GetWeRunData(conf, callbackId) {
+    M233_GetWeRunData(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getWeRunData({
             ...config,
@@ -1261,7 +1261,7 @@ export default {
             },
         });
     },
-    ESS_HideKeyboard(conf, callbackId) {
+    M233_HideKeyboard(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.hideKeyboard({
             ...config,
@@ -1285,7 +1285,7 @@ export default {
             },
         });
     },
-    ESS_HideLoading(conf, callbackId) {
+    M233_HideLoading(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.hideLoading({
             ...config,
@@ -1309,7 +1309,7 @@ export default {
             },
         });
     },
-    ESS_HideShareMenu(conf, callbackId) {
+    M233_HideShareMenu(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.hideShareMenu({
             ...config,
@@ -1333,7 +1333,7 @@ export default {
             },
         });
     },
-    ESS_HideToast(conf, callbackId) {
+    M233_HideToast(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.hideToast({
             ...config,
@@ -1357,7 +1357,7 @@ export default {
             },
         });
     },
-    ESS_InitFaceDetect(conf, callbackId) {
+    M233_InitFaceDetect(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.initFaceDetect({
             ...config,
@@ -1381,7 +1381,7 @@ export default {
             },
         });
     },
-    ESS_IsBluetoothDevicePaired(conf, callbackId) {
+    M233_IsBluetoothDevicePaired(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.isBluetoothDevicePaired({
             ...config,
@@ -1405,7 +1405,7 @@ export default {
             },
         });
     },
-    ESS_JoinVoIPChat(conf, callbackId) {
+    M233_JoinVoIPChat(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.joinVoIPChat({
             ...config,
@@ -1429,7 +1429,7 @@ export default {
             },
         });
     },
-    ESS_Login(conf, callbackId) {
+    M233_Login(conf, callbackId) {
         const config = formatJsonStr(conf);
         if (!config.timeout) {
             delete config.timeout;
@@ -1456,7 +1456,7 @@ export default {
             },
         });
     },
-    ESS_MakeBluetoothPair(conf, callbackId) {
+    M233_MakeBluetoothPair(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.makeBluetoothPair({
             ...config,
@@ -1480,7 +1480,7 @@ export default {
             },
         });
     },
-    ESS_NavigateToMiniProgram(conf, callbackId) {
+    M233_NavigateToMiniProgram(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.navigateToMiniProgram({
             ...config,
@@ -1504,7 +1504,7 @@ export default {
             },
         });
     },
-    ESS_NotifyBLECharacteristicValueChange(conf, callbackId) {
+    M233_NotifyBLECharacteristicValueChange(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.notifyBLECharacteristicValueChange({
             ...config,
@@ -1528,7 +1528,7 @@ export default {
             },
         });
     },
-    ESS_OpenAppAuthorizeSetting(conf, callbackId) {
+    M233_OpenAppAuthorizeSetting(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openAppAuthorizeSetting({
             ...config,
@@ -1552,7 +1552,7 @@ export default {
             },
         });
     },
-    ESS_OpenBluetoothAdapter(conf, callbackId) {
+    M233_OpenBluetoothAdapter(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openBluetoothAdapter({
             ...config,
@@ -1576,7 +1576,7 @@ export default {
             },
         });
     },
-    ESS_OpenCard(conf, callbackId) {
+    M233_OpenCard(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openCard({
             ...config,
@@ -1600,7 +1600,7 @@ export default {
             },
         });
     },
-    ESS_OpenChannelsActivity(conf, callbackId) {
+    M233_OpenChannelsActivity(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openChannelsActivity({
             ...config,
@@ -1624,7 +1624,7 @@ export default {
             },
         });
     },
-    ESS_OpenChannelsEvent(conf, callbackId) {
+    M233_OpenChannelsEvent(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openChannelsEvent({
             ...config,
@@ -1648,7 +1648,7 @@ export default {
             },
         });
     },
-    ESS_OpenChannelsLive(conf, callbackId) {
+    M233_OpenChannelsLive(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openChannelsLive({
             ...config,
@@ -1672,7 +1672,7 @@ export default {
             },
         });
     },
-    ESS_OpenChannelsUserProfile(conf, callbackId) {
+    M233_OpenChannelsUserProfile(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openChannelsUserProfile({
             ...config,
@@ -1696,7 +1696,7 @@ export default {
             },
         });
     },
-    ESS_OpenCustomerServiceChat(conf, callbackId) {
+    M233_OpenCustomerServiceChat(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openCustomerServiceChat({
             ...config,
@@ -1720,7 +1720,7 @@ export default {
             },
         });
     },
-    ESS_OpenCustomerServiceConversation(conf, callbackId) {
+    M233_OpenCustomerServiceConversation(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openCustomerServiceConversation({
             ...config,
@@ -1744,7 +1744,7 @@ export default {
             },
         });
     },
-    ESS_OpenPrivacyContract(conf, callbackId) {
+    M233_OpenPrivacyContract(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openPrivacyContract({
             ...config,
@@ -1768,7 +1768,7 @@ export default {
             },
         });
     },
-    ESS_OpenSetting(conf, callbackId) {
+    M233_OpenSetting(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openSetting({
             ...config,
@@ -1792,7 +1792,7 @@ export default {
             },
         });
     },
-    ESS_OpenSystemBluetoothSetting(conf, callbackId) {
+    M233_OpenSystemBluetoothSetting(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openSystemBluetoothSetting({
             ...config,
@@ -1816,7 +1816,7 @@ export default {
             },
         });
     },
-    ESS_PreviewImage(conf, callbackId) {
+    M233_PreviewImage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.previewImage({
             ...config,
@@ -1840,7 +1840,7 @@ export default {
             },
         });
     },
-    ESS_PreviewMedia(conf, callbackId) {
+    M233_PreviewMedia(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.previewMedia({
             ...config,
@@ -1864,7 +1864,7 @@ export default {
             },
         });
     },
-    ESS_ReadBLECharacteristicValue(conf, callbackId) {
+    M233_ReadBLECharacteristicValue(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.readBLECharacteristicValue({
             ...config,
@@ -1888,7 +1888,7 @@ export default {
             },
         });
     },
-    ESS_RemoveStorage(conf, callbackId) {
+    M233_RemoveStorage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.removeStorage({
             ...config,
@@ -1912,7 +1912,7 @@ export default {
             },
         });
     },
-    ESS_RemoveUserCloudStorage(conf, callbackId) {
+    M233_RemoveUserCloudStorage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.removeUserCloudStorage({
             ...config,
@@ -1936,7 +1936,7 @@ export default {
             },
         });
     },
-    ESS_ReportScene(conf, callbackId) {
+    M233_ReportScene(conf, callbackId) {
         const config = formatJsonStr(conf);
         if (GameGlobal.manager && GameGlobal.manager.setGameStage) {
             GameGlobal.manager.setGameStage(config.sceneId);
@@ -1963,7 +1963,7 @@ export default {
             },
         });
     },
-    ESS_RequestMidasFriendPayment(conf, callbackId) {
+    M233_RequestMidasFriendPayment(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestMidasFriendPayment({
             ...config,
@@ -1987,7 +1987,7 @@ export default {
             },
         });
     },
-    ESS_RequestMidasPayment(conf, callbackId) {
+    M233_RequestMidasPayment(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestMidasPayment({
             ...config,
@@ -2011,7 +2011,7 @@ export default {
             },
         });
     },
-    ESS_RequestSubscribeMessage(conf, callbackId) {
+    M233_RequestSubscribeMessage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestSubscribeMessage({
             ...config,
@@ -2035,7 +2035,7 @@ export default {
             },
         });
     },
-    ESS_RequestSubscribeSystemMessage(conf, callbackId) {
+    M233_RequestSubscribeSystemMessage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestSubscribeSystemMessage({
             ...config,
@@ -2059,7 +2059,7 @@ export default {
             },
         });
     },
-    ESS_RequirePrivacyAuthorize(conf, callbackId) {
+    M233_RequirePrivacyAuthorize(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requirePrivacyAuthorize({
             ...config,
@@ -2083,7 +2083,7 @@ export default {
             },
         });
     },
-    ESS_RestartMiniProgram(conf, callbackId) {
+    M233_RestartMiniProgram(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.restartMiniProgram({
             ...config,
@@ -2107,7 +2107,7 @@ export default {
             },
         });
     },
-    ESS_SaveFileToDisk(conf, callbackId) {
+    M233_SaveFileToDisk(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.saveFileToDisk({
             ...config,
@@ -2131,7 +2131,7 @@ export default {
             },
         });
     },
-    ESS_SaveImageToPhotosAlbum(conf, callbackId) {
+    M233_SaveImageToPhotosAlbum(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.saveImageToPhotosAlbum({
             ...config,
@@ -2155,7 +2155,7 @@ export default {
             },
         });
     },
-    ESS_ScanCode(conf, callbackId) {
+    M233_ScanCode(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.scanCode({
             ...config,
@@ -2179,7 +2179,7 @@ export default {
             },
         });
     },
-    ESS_SetBLEMTU(conf, callbackId) {
+    M233_SetBLEMTU(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setBLEMTU({
             ...config,
@@ -2203,7 +2203,7 @@ export default {
             },
         });
     },
-    ESS_SetBackgroundFetchToken(conf, callbackId) {
+    M233_SetBackgroundFetchToken(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setBackgroundFetchToken({
             ...config,
@@ -2227,7 +2227,7 @@ export default {
             },
         });
     },
-    ESS_SetClipboardData(conf, callbackId) {
+    M233_SetClipboardData(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setClipboardData({
             ...config,
@@ -2251,7 +2251,7 @@ export default {
             },
         });
     },
-    ESS_SetDeviceOrientation(conf, callbackId) {
+    M233_SetDeviceOrientation(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setDeviceOrientation({
             ...config,
@@ -2275,7 +2275,7 @@ export default {
             },
         });
     },
-    ESS_SetEnableDebug(conf, callbackId) {
+    M233_SetEnableDebug(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setEnableDebug({
             ...config,
@@ -2299,7 +2299,7 @@ export default {
             },
         });
     },
-    ESS_SetInnerAudioOption(conf, callbackId) {
+    M233_SetInnerAudioOption(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setInnerAudioOption({
             ...config,
@@ -2323,7 +2323,7 @@ export default {
             },
         });
     },
-    ESS_SetKeepScreenOn(conf, callbackId) {
+    M233_SetKeepScreenOn(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setKeepScreenOn({
             ...config,
@@ -2347,7 +2347,7 @@ export default {
             },
         });
     },
-    ESS_SetMenuStyle(conf, callbackId) {
+    M233_SetMenuStyle(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setMenuStyle({
             ...config,
@@ -2371,7 +2371,7 @@ export default {
             },
         });
     },
-    ESS_SetScreenBrightness(conf, callbackId) {
+    M233_SetScreenBrightness(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setScreenBrightness({
             ...config,
@@ -2395,7 +2395,7 @@ export default {
             },
         });
     },
-    ESS_SetStatusBarStyle(conf, callbackId) {
+    M233_SetStatusBarStyle(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setStatusBarStyle({
             ...config,
@@ -2419,7 +2419,7 @@ export default {
             },
         });
     },
-    ESS_SetUserCloudStorage(conf, callbackId) {
+    M233_SetUserCloudStorage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setUserCloudStorage({
             ...config,
@@ -2443,7 +2443,7 @@ export default {
             },
         });
     },
-    ESS_SetVisualEffectOnCapture(conf, callbackId) {
+    M233_SetVisualEffectOnCapture(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.setVisualEffectOnCapture({
             ...config,
@@ -2467,7 +2467,7 @@ export default {
             },
         });
     },
-    ESS_ShowActionSheet(conf, callbackId) {
+    M233_ShowActionSheet(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showActionSheet({
             ...config,
@@ -2491,7 +2491,7 @@ export default {
             },
         });
     },
-    ESS_ShowKeyboard(conf, callbackId) {
+    M233_ShowKeyboard(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showKeyboard({
             ...config,
@@ -2515,7 +2515,7 @@ export default {
             },
         });
     },
-    ESS_ShowLoading(conf, callbackId) {
+    M233_ShowLoading(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showLoading({
             ...config,
@@ -2539,7 +2539,7 @@ export default {
             },
         });
     },
-    ESS_ShowModal(conf, callbackId) {
+    M233_ShowModal(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showModal({
             ...config,
@@ -2563,7 +2563,7 @@ export default {
             },
         });
     },
-    ESS_ShowShareImageMenu(conf, callbackId) {
+    M233_ShowShareImageMenu(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showShareImageMenu({
             ...config,
@@ -2587,7 +2587,7 @@ export default {
             },
         });
     },
-    ESS_ShowShareMenu(conf, callbackId) {
+    M233_ShowShareMenu(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showShareMenu({
             ...config,
@@ -2611,7 +2611,7 @@ export default {
             },
         });
     },
-    ESS_ShowToast(conf, callbackId) {
+    M233_ShowToast(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.showToast({
             ...config,
@@ -2635,7 +2635,7 @@ export default {
             },
         });
     },
-    ESS_StartAccelerometer(conf, callbackId) {
+    M233_StartAccelerometer(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startAccelerometer({
             ...config,
@@ -2659,7 +2659,7 @@ export default {
             },
         });
     },
-    ESS_StartBeaconDiscovery(conf, callbackId) {
+    M233_StartBeaconDiscovery(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startBeaconDiscovery({
             ...config,
@@ -2683,7 +2683,7 @@ export default {
             },
         });
     },
-    ESS_StartBluetoothDevicesDiscovery(conf, callbackId) {
+    M233_StartBluetoothDevicesDiscovery(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startBluetoothDevicesDiscovery({
             ...config,
@@ -2707,7 +2707,7 @@ export default {
             },
         });
     },
-    ESS_StartCompass(conf, callbackId) {
+    M233_StartCompass(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startCompass({
             ...config,
@@ -2731,7 +2731,7 @@ export default {
             },
         });
     },
-    ESS_StartDeviceMotionListening(conf, callbackId) {
+    M233_StartDeviceMotionListening(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startDeviceMotionListening({
             ...config,
@@ -2755,7 +2755,7 @@ export default {
             },
         });
     },
-    ESS_StopAccelerometer(conf, callbackId) {
+    M233_StopAccelerometer(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopAccelerometer({
             ...config,
@@ -2779,7 +2779,7 @@ export default {
             },
         });
     },
-    ESS_StopBeaconDiscovery(conf, callbackId) {
+    M233_StopBeaconDiscovery(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopBeaconDiscovery({
             ...config,
@@ -2803,7 +2803,7 @@ export default {
             },
         });
     },
-    ESS_StopBluetoothDevicesDiscovery(conf, callbackId) {
+    M233_StopBluetoothDevicesDiscovery(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopBluetoothDevicesDiscovery({
             ...config,
@@ -2827,7 +2827,7 @@ export default {
             },
         });
     },
-    ESS_StopCompass(conf, callbackId) {
+    M233_StopCompass(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopCompass({
             ...config,
@@ -2851,7 +2851,7 @@ export default {
             },
         });
     },
-    ESS_StopDeviceMotionListening(conf, callbackId) {
+    M233_StopDeviceMotionListening(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopDeviceMotionListening({
             ...config,
@@ -2875,7 +2875,7 @@ export default {
             },
         });
     },
-    ESS_StopFaceDetect(conf, callbackId) {
+    M233_StopFaceDetect(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.stopFaceDetect({
             ...config,
@@ -2899,7 +2899,7 @@ export default {
             },
         });
     },
-    ESS_UpdateKeyboard(conf, callbackId) {
+    M233_UpdateKeyboard(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.updateKeyboard({
             ...config,
@@ -2923,7 +2923,7 @@ export default {
             },
         });
     },
-    ESS_UpdateShareMenu(conf, callbackId) {
+    M233_UpdateShareMenu(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.updateShareMenu({
             ...config,
@@ -2947,7 +2947,7 @@ export default {
             },
         });
     },
-    ESS_UpdateVoIPChatMuteConfig(conf, callbackId) {
+    M233_UpdateVoIPChatMuteConfig(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.updateVoIPChatMuteConfig({
             ...config,
@@ -2971,7 +2971,7 @@ export default {
             },
         });
     },
-    ESS_UpdateWeChatApp(conf, callbackId) {
+    M233_UpdateWeChatApp(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.updateWeChatApp({
             ...config,
@@ -2995,7 +2995,7 @@ export default {
             },
         });
     },
-    ESS_VibrateLong(conf, callbackId) {
+    M233_VibrateLong(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.vibrateLong({
             ...config,
@@ -3019,7 +3019,7 @@ export default {
             },
         });
     },
-    ESS_VibrateShort(conf, callbackId) {
+    M233_VibrateShort(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.vibrateShort({
             ...config,
@@ -3043,7 +3043,7 @@ export default {
             },
         });
     },
-    ESS_WriteBLECharacteristicValue(conf, callbackId) {
+    M233_WriteBLECharacteristicValue(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.writeBLECharacteristicValue({
             ...config,
@@ -3067,7 +3067,7 @@ export default {
             },
         });
     },
-    ESS_StartGameLive(conf, callbackId) {
+    M233_StartGameLive(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.startGameLive({
             ...config,
@@ -3091,7 +3091,7 @@ export default {
             },
         });
     },
-    ESS_CheckGameLiveEnabled(conf, callbackId) {
+    M233_CheckGameLiveEnabled(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.checkGameLiveEnabled({
             ...config,
@@ -3115,7 +3115,7 @@ export default {
             },
         });
     },
-    ESS_GetUserCurrentGameliveInfo(conf, callbackId) {
+    M233_GetUserCurrentGameliveInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getUserCurrentGameliveInfo({
             ...config,
@@ -3139,7 +3139,7 @@ export default {
             },
         });
     },
-    ESS_GetUserRecentGameLiveInfo(conf, callbackId) {
+    M233_GetUserRecentGameLiveInfo(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getUserRecentGameLiveInfo({
             ...config,
@@ -3163,7 +3163,7 @@ export default {
             },
         });
     },
-    ESS_GetUserGameLiveDetails(conf, callbackId) {
+    M233_GetUserGameLiveDetails(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.getUserGameLiveDetails({
             ...config,
@@ -3187,7 +3187,7 @@ export default {
             },
         });
     },
-    ESS_OpenChannelsLiveCollection(conf, callbackId) {
+    M233_OpenChannelsLiveCollection(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openChannelsLiveCollection({
             ...config,
@@ -3211,7 +3211,7 @@ export default {
             },
         });
     },
-    ESS_OpenPage(conf, callbackId) {
+    M233_OpenPage(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openPage({
             ...config,
@@ -3235,7 +3235,7 @@ export default {
             },
         });
     },
-    ESS_RequestMidasPaymentGameItem(conf, callbackId) {
+    M233_RequestMidasPaymentGameItem(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestMidasPaymentGameItem({
             ...config,
@@ -3259,7 +3259,7 @@ export default {
             },
         });
     },
-    ESS_RequestSubscribeLiveActivity(conf, callbackId) {
+    M233_RequestSubscribeLiveActivity(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.requestSubscribeLiveActivity({
             ...config,
@@ -3283,7 +3283,7 @@ export default {
             },
         });
     },
-    ESS_OpenBusinessView(conf, callbackId) {
+    M233_OpenBusinessView(conf, callbackId) {
         const config = formatJsonStr(conf);
         tj.openBusinessView({
             ...config,
@@ -3307,49 +3307,49 @@ export default {
             },
         });
     },
-    ESS_ExitPointerLock() {
+    M233_ExitPointerLock() {
         tj.exitPointerLock();
     },
-    ESS_OperateGameRecorderVideo(option) {
+    M233_OperateGameRecorderVideo(option) {
         tj.operateGameRecorderVideo(formatJsonStr(option));
     },
-    ESS_RemoveStorageSync(key) {
+    M233_RemoveStorageSync(key) {
         tj.removeStorageSync(key);
     },
-    ESS_ReportEvent(eventId, data) {
+    M233_ReportEvent(eventId, data) {
         tj.reportEvent(eventId, formatJsonStr(data));
     },
-    ESS_ReportMonitor(name, value) {
+    M233_ReportMonitor(name, value) {
         tj.reportMonitor(name, value);
     },
-    ESS_ReportPerformance(id, value, dimensions) {
+    M233_ReportPerformance(id, value, dimensions) {
         tj.reportPerformance(id, value, dimensions);
     },
-    ESS_ReportUserBehaviorBranchAnalytics(option) {
+    M233_ReportUserBehaviorBranchAnalytics(option) {
         tj.reportUserBehaviorBranchAnalytics(formatJsonStr(option));
     },
-    ESS_RequestPointerLock() {
+    M233_RequestPointerLock() {
         tj.requestPointerLock();
     },
-    ESS_ReserveChannelsLive(option) {
+    M233_ReserveChannelsLive(option) {
         tj.reserveChannelsLive(formatJsonStr(option));
     },
-    ESS_RevokeBufferURL(url) {
+    M233_RevokeBufferURL(url) {
         tj.revokeBufferURL(url);
     },
-    ESS_SetPreferredFramesPerSecond(fps) {
+    M233_SetPreferredFramesPerSecond(fps) {
         tj.setPreferredFramesPerSecond(fps);
     },
-    ESS_SetStorageSync(key, data) {
+    M233_SetStorageSync(key, data) {
         tj.setStorageSync(key, formatJsonStr(data));
     },
-    ESS_ShareAppMessage(option) {
+    M233_ShareAppMessage(option) {
         tj.shareAppMessage(formatJsonStr(option));
     },
-    ESS_TriggerGC() {
+    M233_TriggerGC() {
         tj.triggerGC();
     },
-    ESS_OnAccelerometerChange() {
+    M233_OnAccelerometerChange() {
         if (!OnAccelerometerChangeList) {
             OnAccelerometerChangeList = [];
         }
@@ -3361,12 +3361,12 @@ export default {
         OnAccelerometerChangeList.push(callback);
         tj.onAccelerometerChange(callback);
     },
-    ESS_OffAccelerometerChange() {
+    M233_OffAccelerometerChange() {
         (OnAccelerometerChangeList || []).forEach((v) => {
             tj.offAccelerometerChange(v);
         });
     },
-    ESS_OnAudioInterruptionBegin() {
+    M233_OnAudioInterruptionBegin() {
         if (!OnAudioInterruptionBeginList) {
             OnAudioInterruptionBeginList = [];
         }
@@ -3378,12 +3378,12 @@ export default {
         OnAudioInterruptionBeginList.push(callback);
         tj.onAudioInterruptionBegin(callback);
     },
-    ESS_OffAudioInterruptionBegin() {
+    M233_OffAudioInterruptionBegin() {
         (OnAudioInterruptionBeginList || []).forEach((v) => {
             tj.offAudioInterruptionBegin(v);
         });
     },
-    ESS_OnAudioInterruptionEnd() {
+    M233_OnAudioInterruptionEnd() {
         if (!OnAudioInterruptionEndList) {
             OnAudioInterruptionEndList = [];
         }
@@ -3395,12 +3395,12 @@ export default {
         OnAudioInterruptionEndList.push(callback);
         tj.onAudioInterruptionEnd(callback);
     },
-    ESS_OffAudioInterruptionEnd() {
+    M233_OffAudioInterruptionEnd() {
         (OnAudioInterruptionEndList || []).forEach((v) => {
             tj.offAudioInterruptionEnd(v);
         });
     },
-    ESS_OnBLEConnectionStateChange() {
+    M233_OnBLEConnectionStateChange() {
         if (!OnBLEConnectionStateChangeList) {
             OnBLEConnectionStateChangeList = [];
         }
@@ -3412,12 +3412,12 @@ export default {
         OnBLEConnectionStateChangeList.push(callback);
         tj.onBLEConnectionStateChange(callback);
     },
-    ESS_OffBLEConnectionStateChange() {
+    M233_OffBLEConnectionStateChange() {
         (OnBLEConnectionStateChangeList || []).forEach((v) => {
             tj.offBLEConnectionStateChange(v);
         });
     },
-    ESS_OnBLEMTUChange() {
+    M233_OnBLEMTUChange() {
         if (!OnBLEMTUChangeList) {
             OnBLEMTUChangeList = [];
         }
@@ -3429,12 +3429,12 @@ export default {
         OnBLEMTUChangeList.push(callback);
         tj.onBLEMTUChange(callback);
     },
-    ESS_OffBLEMTUChange() {
+    M233_OffBLEMTUChange() {
         (OnBLEMTUChangeList || []).forEach((v) => {
             tj.offBLEMTUChange(v);
         });
     },
-    ESS_OnBLEPeripheralConnectionStateChanged() {
+    M233_OnBLEPeripheralConnectionStateChanged() {
         if (!OnBLEPeripheralConnectionStateChangedList) {
             OnBLEPeripheralConnectionStateChangedList = [];
         }
@@ -3446,12 +3446,12 @@ export default {
         OnBLEPeripheralConnectionStateChangedList.push(callback);
         tj.onBLEPeripheralConnectionStateChanged(callback);
     },
-    ESS_OffBLEPeripheralConnectionStateChanged() {
+    M233_OffBLEPeripheralConnectionStateChanged() {
         (OnBLEPeripheralConnectionStateChangedList || []).forEach((v) => {
             tj.offBLEPeripheralConnectionStateChanged(v);
         });
     },
-    ESS_OnBackgroundFetchData() {
+    M233_OnBackgroundFetchData() {
         const callback = (res) => {
             formatResponse('OnBackgroundFetchDataListenerResult', res);
             const resStr = stringifyRes(res);
@@ -3459,7 +3459,7 @@ export default {
         };
         tj.onBackgroundFetchData(callback);
     },
-    ESS_OnBeaconServiceChange() {
+    M233_OnBeaconServiceChange() {
         if (!OnBeaconServiceChangeList) {
             OnBeaconServiceChangeList = [];
         }
@@ -3471,12 +3471,12 @@ export default {
         OnBeaconServiceChangeList.push(callback);
         tj.onBeaconServiceChange(callback);
     },
-    ESS_OffBeaconServiceChange() {
+    M233_OffBeaconServiceChange() {
         (OnBeaconServiceChangeList || []).forEach((v) => {
             tj.offBeaconServiceChange(v);
         });
     },
-    ESS_OnBeaconUpdate() {
+    M233_OnBeaconUpdate() {
         if (!OnBeaconUpdateList) {
             OnBeaconUpdateList = [];
         }
@@ -3488,12 +3488,12 @@ export default {
         OnBeaconUpdateList.push(callback);
         tj.onBeaconUpdate(callback);
     },
-    ESS_OffBeaconUpdate() {
+    M233_OffBeaconUpdate() {
         (OnBeaconUpdateList || []).forEach((v) => {
             tj.offBeaconUpdate(v);
         });
     },
-    ESS_OnBluetoothAdapterStateChange() {
+    M233_OnBluetoothAdapterStateChange() {
         if (!OnBluetoothAdapterStateChangeList) {
             OnBluetoothAdapterStateChangeList = [];
         }
@@ -3505,12 +3505,12 @@ export default {
         OnBluetoothAdapterStateChangeList.push(callback);
         tj.onBluetoothAdapterStateChange(callback);
     },
-    ESS_OffBluetoothAdapterStateChange() {
+    M233_OffBluetoothAdapterStateChange() {
         (OnBluetoothAdapterStateChangeList || []).forEach((v) => {
             tj.offBluetoothAdapterStateChange(v);
         });
     },
-    ESS_OnBluetoothDeviceFound() {
+    M233_OnBluetoothDeviceFound() {
         if (!OnBluetoothDeviceFoundList) {
             OnBluetoothDeviceFoundList = [];
         }
@@ -3522,12 +3522,12 @@ export default {
         OnBluetoothDeviceFoundList.push(callback);
         tj.onBluetoothDeviceFound(callback);
     },
-    ESS_OffBluetoothDeviceFound() {
+    M233_OffBluetoothDeviceFound() {
         (OnBluetoothDeviceFoundList || []).forEach((v) => {
             tj.offBluetoothDeviceFound(v);
         });
     },
-    ESS_OnCompassChange() {
+    M233_OnCompassChange() {
         if (!OnCompassChangeList) {
             OnCompassChangeList = [];
         }
@@ -3539,12 +3539,12 @@ export default {
         OnCompassChangeList.push(callback);
         tj.onCompassChange(callback);
     },
-    ESS_OffCompassChange() {
+    M233_OffCompassChange() {
         (OnCompassChangeList || []).forEach((v) => {
             tj.offCompassChange(v);
         });
     },
-    ESS_OnDeviceMotionChange() {
+    M233_OnDeviceMotionChange() {
         if (!OnDeviceMotionChangeList) {
             OnDeviceMotionChangeList = [];
         }
@@ -3556,12 +3556,12 @@ export default {
         OnDeviceMotionChangeList.push(callback);
         tj.onDeviceMotionChange(callback);
     },
-    ESS_OffDeviceMotionChange() {
+    M233_OffDeviceMotionChange() {
         (OnDeviceMotionChangeList || []).forEach((v) => {
             tj.offDeviceMotionChange(v);
         });
     },
-    ESS_OnDeviceOrientationChange() {
+    M233_OnDeviceOrientationChange() {
         if (!OnDeviceOrientationChangeList) {
             OnDeviceOrientationChangeList = [];
         }
@@ -3573,12 +3573,12 @@ export default {
         OnDeviceOrientationChangeList.push(callback);
         tj.onDeviceOrientationChange(callback);
     },
-    ESS_OffDeviceOrientationChange() {
+    M233_OffDeviceOrientationChange() {
         (OnDeviceOrientationChangeList || []).forEach((v) => {
             tj.offDeviceOrientationChange(v);
         });
     },
-    ESS_OnError() {
+    M233_OnError() {
         if (!OnErrorList) {
             OnErrorList = [];
         }
@@ -3590,12 +3590,12 @@ export default {
         OnErrorList.push(callback);
         tj.onError(callback);
     },
-    ESS_OffError() {
+    M233_OffError() {
         (OnErrorList || []).forEach((v) => {
             tj.offError(v);
         });
     },
-    ESS_OnHide() {
+    M233_OnHide() {
         if (!OnHideList) {
             OnHideList = [];
         }
@@ -3607,12 +3607,12 @@ export default {
         OnHideList.push(callback);
         tj.onHide(callback);
     },
-    ESS_OffHide() {
+    M233_OffHide() {
         (OnHideList || []).forEach((v) => {
             tj.offHide(v);
         });
     },
-    ESS_OnInteractiveStorageModified() {
+    M233_OnInteractiveStorageModified() {
         if (!OnInteractiveStorageModifiedList) {
             OnInteractiveStorageModifiedList = [];
         }
@@ -3623,12 +3623,12 @@ export default {
         OnInteractiveStorageModifiedList.push(callback);
         tj.onInteractiveStorageModified(callback);
     },
-    ESS_OffInteractiveStorageModified() {
+    M233_OffInteractiveStorageModified() {
         (OnInteractiveStorageModifiedList || []).forEach((v) => {
             tj.offInteractiveStorageModified(v);
         });
     },
-    ESS_OnKeyDown() {
+    M233_OnKeyDown() {
         if (!OnKeyDownList) {
             OnKeyDownList = [];
         }
@@ -3640,12 +3640,12 @@ export default {
         OnKeyDownList.push(callback);
         tj.onKeyDown(callback);
     },
-    ESS_OffKeyDown() {
+    M233_OffKeyDown() {
         (OnKeyDownList || []).forEach((v) => {
             tj.offKeyDown(v);
         });
     },
-    ESS_OnKeyUp() {
+    M233_OnKeyUp() {
         if (!OnKeyUpList) {
             OnKeyUpList = [];
         }
@@ -3657,12 +3657,12 @@ export default {
         OnKeyUpList.push(callback);
         tj.onKeyUp(callback);
     },
-    ESS_OffKeyUp() {
+    M233_OffKeyUp() {
         (OnKeyUpList || []).forEach((v) => {
             tj.offKeyUp(v);
         });
     },
-    ESS_OnKeyboardComplete() {
+    M233_OnKeyboardComplete() {
         if (!OnKeyboardCompleteList) {
             OnKeyboardCompleteList = [];
         }
@@ -3674,12 +3674,12 @@ export default {
         OnKeyboardCompleteList.push(callback);
         tj.onKeyboardComplete(callback);
     },
-    ESS_OffKeyboardComplete() {
+    M233_OffKeyboardComplete() {
         (OnKeyboardCompleteList || []).forEach((v) => {
             tj.offKeyboardComplete(v);
         });
     },
-    ESS_OnKeyboardConfirm() {
+    M233_OnKeyboardConfirm() {
         if (!OnKeyboardConfirmList) {
             OnKeyboardConfirmList = [];
         }
@@ -3691,12 +3691,12 @@ export default {
         OnKeyboardConfirmList.push(callback);
         tj.onKeyboardConfirm(callback);
     },
-    ESS_OffKeyboardConfirm() {
+    M233_OffKeyboardConfirm() {
         (OnKeyboardConfirmList || []).forEach((v) => {
             tj.offKeyboardConfirm(v);
         });
     },
-    ESS_OnKeyboardHeightChange() {
+    M233_OnKeyboardHeightChange() {
         if (!OnKeyboardHeightChangeList) {
             OnKeyboardHeightChangeList = [];
         }
@@ -3708,12 +3708,12 @@ export default {
         OnKeyboardHeightChangeList.push(callback);
         tj.onKeyboardHeightChange(callback);
     },
-    ESS_OffKeyboardHeightChange() {
+    M233_OffKeyboardHeightChange() {
         (OnKeyboardHeightChangeList || []).forEach((v) => {
             tj.offKeyboardHeightChange(v);
         });
     },
-    ESS_OnKeyboardInput() {
+    M233_OnKeyboardInput() {
         if (!OnKeyboardInputList) {
             OnKeyboardInputList = [];
         }
@@ -3725,12 +3725,12 @@ export default {
         OnKeyboardInputList.push(callback);
         tj.onKeyboardInput(callback);
     },
-    ESS_OffKeyboardInput() {
+    M233_OffKeyboardInput() {
         (OnKeyboardInputList || []).forEach((v) => {
             tj.offKeyboardInput(v);
         });
     },
-    ESS_OnMemoryWarning() {
+    M233_OnMemoryWarning() {
         if (!OnMemoryWarningList) {
             OnMemoryWarningList = [];
         }
@@ -3742,19 +3742,19 @@ export default {
         OnMemoryWarningList.push(callback);
         tj.onMemoryWarning(callback);
     },
-    ESS_OffMemoryWarning() {
+    M233_OffMemoryWarning() {
         (OnMemoryWarningList || []).forEach((v) => {
             tj.offMemoryWarning(v);
         });
     },
-    ESS_OnMessage() {
+    M233_OnMessage() {
         const callback = (res) => {
             const resStr = res;
             moduleHelper.send('_OnMessageCallback', resStr);
         };
         tj.onMessage(callback);
     },
-    ESS_OnMouseDown() {
+    M233_OnMouseDown() {
         if (!OnMouseDownList) {
             OnMouseDownList = [];
         }
@@ -3766,12 +3766,12 @@ export default {
         OnMouseDownList.push(callback);
         tj.onMouseDown(callback);
     },
-    ESS_OffMouseDown() {
+    M233_OffMouseDown() {
         (OnMouseDownList || []).forEach((v) => {
             tj.offMouseDown(v);
         });
     },
-    ESS_OnMouseMove() {
+    M233_OnMouseMove() {
         if (!OnMouseMoveList) {
             OnMouseMoveList = [];
         }
@@ -3783,12 +3783,12 @@ export default {
         OnMouseMoveList.push(callback);
         tj.onMouseMove(callback);
     },
-    ESS_OffMouseMove() {
+    M233_OffMouseMove() {
         (OnMouseMoveList || []).forEach((v) => {
             tj.offMouseMove(v);
         });
     },
-    ESS_OnMouseUp() {
+    M233_OnMouseUp() {
         if (!OnMouseUpList) {
             OnMouseUpList = [];
         }
@@ -3800,12 +3800,12 @@ export default {
         OnMouseUpList.push(callback);
         tj.onMouseUp(callback);
     },
-    ESS_OffMouseUp() {
+    M233_OffMouseUp() {
         (OnMouseUpList || []).forEach((v) => {
             tj.offMouseUp(v);
         });
     },
-    ESS_OnNetworkStatusChange() {
+    M233_OnNetworkStatusChange() {
         if (!OnNetworkStatusChangeList) {
             OnNetworkStatusChangeList = [];
         }
@@ -3817,12 +3817,12 @@ export default {
         OnNetworkStatusChangeList.push(callback);
         tj.onNetworkStatusChange(callback);
     },
-    ESS_OffNetworkStatusChange() {
+    M233_OffNetworkStatusChange() {
         (OnNetworkStatusChangeList || []).forEach((v) => {
             tj.offNetworkStatusChange(v);
         });
     },
-    ESS_OnNetworkWeakChange() {
+    M233_OnNetworkWeakChange() {
         if (!OnNetworkWeakChangeList) {
             OnNetworkWeakChangeList = [];
         }
@@ -3834,12 +3834,12 @@ export default {
         OnNetworkWeakChangeList.push(callback);
         tj.onNetworkWeakChange(callback);
     },
-    ESS_OffNetworkWeakChange() {
+    M233_OffNetworkWeakChange() {
         (OnNetworkWeakChangeList || []).forEach((v) => {
             tj.offNetworkWeakChange(v);
         });
     },
-    ESS_OnScreenRecordingStateChanged() {
+    M233_OnScreenRecordingStateChanged() {
         if (!OnScreenRecordingStateChangedList) {
             OnScreenRecordingStateChangedList = [];
         }
@@ -3851,12 +3851,12 @@ export default {
         OnScreenRecordingStateChangedList.push(callback);
         tj.onScreenRecordingStateChanged(callback);
     },
-    ESS_OffScreenRecordingStateChanged() {
+    M233_OffScreenRecordingStateChanged() {
         (OnScreenRecordingStateChangedList || []).forEach((v) => {
             tj.offScreenRecordingStateChanged(v);
         });
     },
-    ESS_OnShareMessageToFriend() {
+    M233_OnShareMessageToFriend() {
         const callback = (res) => {
             formatResponse('OnShareMessageToFriendListenerResult', res);
             const resStr = stringifyRes(res);
@@ -3864,7 +3864,7 @@ export default {
         };
         tj.onShareMessageToFriend(callback);
     },
-    ESS_OnShow() {
+    M233_OnShow() {
         if (!OnShowList) {
             OnShowList = [];
         }
@@ -3876,12 +3876,12 @@ export default {
         OnShowList.push(callback);
         tj.onShow(callback);
     },
-    ESS_OffShow() {
+    M233_OffShow() {
         (OnShowList || []).forEach((v) => {
             tj.offShow(v);
         });
     },
-    ESS_OnUnhandledRejection() {
+    M233_OnUnhandledRejection() {
         if (!OnUnhandledRejectionList) {
             OnUnhandledRejectionList = [];
         }
@@ -3893,12 +3893,12 @@ export default {
         OnUnhandledRejectionList.push(callback);
         tj.onUnhandledRejection(callback);
     },
-    ESS_OffUnhandledRejection() {
+    M233_OffUnhandledRejection() {
         (OnUnhandledRejectionList || []).forEach((v) => {
             tj.offUnhandledRejection(v);
         });
     },
-    ESS_OnUserCaptureScreen() {
+    M233_OnUserCaptureScreen() {
         if (!OnUserCaptureScreenList) {
             OnUserCaptureScreenList = [];
         }
@@ -3910,12 +3910,12 @@ export default {
         OnUserCaptureScreenList.push(callback);
         tj.onUserCaptureScreen(callback);
     },
-    ESS_OffUserCaptureScreen() {
+    M233_OffUserCaptureScreen() {
         (OnUserCaptureScreenList || []).forEach((v) => {
             tj.offUserCaptureScreen(v);
         });
     },
-    ESS_OnVoIPChatInterrupted() {
+    M233_OnVoIPChatInterrupted() {
         if (!OnVoIPChatInterruptedList) {
             OnVoIPChatInterruptedList = [];
         }
@@ -3927,12 +3927,12 @@ export default {
         OnVoIPChatInterruptedList.push(callback);
         tj.onVoIPChatInterrupted(callback);
     },
-    ESS_OffVoIPChatInterrupted() {
+    M233_OffVoIPChatInterrupted() {
         (OnVoIPChatInterruptedList || []).forEach((v) => {
             tj.offVoIPChatInterrupted(v);
         });
     },
-    ESS_OnVoIPChatMembersChanged() {
+    M233_OnVoIPChatMembersChanged() {
         if (!OnVoIPChatMembersChangedList) {
             OnVoIPChatMembersChangedList = [];
         }
@@ -3944,12 +3944,12 @@ export default {
         OnVoIPChatMembersChangedList.push(callback);
         tj.onVoIPChatMembersChanged(callback);
     },
-    ESS_OffVoIPChatMembersChanged() {
+    M233_OffVoIPChatMembersChanged() {
         (OnVoIPChatMembersChangedList || []).forEach((v) => {
             tj.offVoIPChatMembersChanged(v);
         });
     },
-    ESS_OnVoIPChatSpeakersChanged() {
+    M233_OnVoIPChatSpeakersChanged() {
         if (!OnVoIPChatSpeakersChangedList) {
             OnVoIPChatSpeakersChangedList = [];
         }
@@ -3961,12 +3961,12 @@ export default {
         OnVoIPChatSpeakersChangedList.push(callback);
         tj.onVoIPChatSpeakersChanged(callback);
     },
-    ESS_OffVoIPChatSpeakersChanged() {
+    M233_OffVoIPChatSpeakersChanged() {
         (OnVoIPChatSpeakersChangedList || []).forEach((v) => {
             tj.offVoIPChatSpeakersChanged(v);
         });
     },
-    ESS_OnVoIPChatStateChanged() {
+    M233_OnVoIPChatStateChanged() {
         if (!OnVoIPChatStateChangedList) {
             OnVoIPChatStateChangedList = [];
         }
@@ -3978,12 +3978,12 @@ export default {
         OnVoIPChatStateChangedList.push(callback);
         tj.onVoIPChatStateChanged(callback);
     },
-    ESS_OffVoIPChatStateChanged() {
+    M233_OffVoIPChatStateChanged() {
         (OnVoIPChatStateChangedList || []).forEach((v) => {
             tj.offVoIPChatStateChanged(v);
         });
     },
-    ESS_OnWheel() {
+    M233_OnWheel() {
         if (!OnWheelList) {
             OnWheelList = [];
         }
@@ -3995,12 +3995,12 @@ export default {
         OnWheelList.push(callback);
         tj.onWheel(callback);
     },
-    ESS_OffWheel() {
+    M233_OffWheel() {
         (OnWheelList || []).forEach((v) => {
             tj.offWheel(v);
         });
     },
-    ESS_OnWindowResize() {
+    M233_OnWindowResize() {
         if (!OnWindowResizeList) {
             OnWindowResizeList = [];
         }
@@ -4012,12 +4012,12 @@ export default {
         OnWindowResizeList.push(callback);
         tj.onWindowResize(callback);
     },
-    ESS_OffWindowResize() {
+    M233_OffWindowResize() {
         (OnWindowResizeList || []).forEach((v) => {
             tj.offWindowResize(v);
         });
     },
-    ESS_OnAddToFavorites() {
+    M233_OnAddToFavorites() {
         const callback = (res) => {
             const resStr = stringifyRes(res);
             moduleHelper.send('_OnAddToFavoritesCallback', resStr);
@@ -4025,7 +4025,7 @@ export default {
         };
         tj.onAddToFavorites(callback);
     },
-    ESS_OnAddToFavorites_Resolve(conf) {
+    M233_OnAddToFavorites_Resolve(conf) {
         try {
             tjOnAddToFavoritesResolveConf = formatJsonStr(conf);
             return;
@@ -4034,10 +4034,10 @@ export default {
         }
         tjOnAddToFavoritesResolveConf = {};
     },
-    ESS_OffAddToFavorites() {
+    M233_OffAddToFavorites() {
         tj.offAddToFavorites();
     },
-    ESS_OnCopyUrl() {
+    M233_OnCopyUrl() {
         const callback = (res) => {
             const resStr = stringifyRes(res);
             moduleHelper.send('_OnCopyUrlCallback', resStr);
@@ -4045,7 +4045,7 @@ export default {
         };
         tj.onCopyUrl(callback);
     },
-    ESS_OnCopyUrl_Resolve(conf) {
+    M233_OnCopyUrl_Resolve(conf) {
         try {
             tjOnCopyUrlResolveConf = formatJsonStr(conf);
             return;
@@ -4054,10 +4054,10 @@ export default {
         }
         tjOnCopyUrlResolveConf = {};
     },
-    ESS_OffCopyUrl() {
+    M233_OffCopyUrl() {
         tj.offCopyUrl();
     },
-    ESS_OnHandoff() {
+    M233_OnHandoff() {
         const callback = (res) => {
             const resStr = stringifyRes(res);
             moduleHelper.send('_OnHandoffCallback', resStr);
@@ -4065,7 +4065,7 @@ export default {
         };
         tj.onHandoff(callback);
     },
-    ESS_OnHandoff_Resolve(conf) {
+    M233_OnHandoff_Resolve(conf) {
         try {
             tjOnHandoffResolveConf = formatJsonStr(conf);
             return;
@@ -4074,10 +4074,10 @@ export default {
         }
         tjOnHandoffResolveConf = {};
     },
-    ESS_OffHandoff() {
+    M233_OffHandoff() {
         tj.offHandoff();
     },
-    ESS_OnShareTimeline() {
+    M233_OnShareTimeline() {
         const callback = (res) => {
             const resStr = stringifyRes(res);
             moduleHelper.send('_OnShareTimelineCallback', resStr);
@@ -4085,7 +4085,7 @@ export default {
         };
         tj.onShareTimeline(callback);
     },
-    ESS_OnShareTimeline_Resolve(conf) {
+    M233_OnShareTimeline_Resolve(conf) {
         try {
             tjOnShareTimelineResolveConf = formatJsonStr(conf);
             return;
@@ -4094,10 +4094,10 @@ export default {
         }
         tjOnShareTimelineResolveConf = {};
     },
-    ESS_OffShareTimeline() {
+    M233_OffShareTimeline() {
         tj.offShareTimeline();
     },
-    ESS_OnGameLiveStateChange() {
+    M233_OnGameLiveStateChange() {
         const callback = (res) => {
             formatResponse('OnGameLiveStateChangeCallbackResult', res);
             const resStr = stringifyRes(res);
@@ -4106,7 +4106,7 @@ export default {
         };
         tj.onGameLiveStateChange(callback);
     },
-    ESS_OnGameLiveStateChange_Resolve(conf) {
+    M233_OnGameLiveStateChange_Resolve(conf) {
         try {
             tjOnGameLiveStateChangeResolveConf = formatJsonStr(conf);
             return;
@@ -4115,123 +4115,123 @@ export default {
         }
         tjOnGameLiveStateChangeResolveConf = {};
     },
-    ESS_OffGameLiveStateChange() {
+    M233_OffGameLiveStateChange() {
         tj.offGameLiveStateChange();
     },
-    ESS_SetHandoffQuery(query) {
+    M233_SetHandoffQuery(query) {
         const res = tj.setHandoffQuery(formatJsonStr(query));
         return res;
     },
-    ESS_GetAccountInfoSync() {
+    M233_GetAccountInfoSync() {
         const res = tj.getAccountInfoSync();
         formatResponse('AccountInfo', res);
         return JSON.stringify(res);
     },
-    ESS_GetAppAuthorizeSetting() {
+    M233_GetAppAuthorizeSetting() {
         const res = tj.getAppAuthorizeSetting();
         formatResponse('AppAuthorizeSetting', JSON.parse(JSON.stringify(res)));
         return JSON.stringify(res);
     },
-    ESS_GetAppBaseInfo() {
+    M233_GetAppBaseInfo() {
         const res = tj.getAppBaseInfo();
         formatResponse('AppBaseInfo', res);
         return JSON.stringify(res);
     },
-    ESS_GetBatteryInfoSync() {
+    M233_GetBatteryInfoSync() {
         const res = tj.getBatteryInfoSync();
         formatResponse('GetBatteryInfoSyncResult', res);
         return JSON.stringify(res);
     },
-    ESS_GetDeviceInfo() {
+    M233_GetDeviceInfo() {
         const res = tj.getDeviceInfo();
         formatResponse('DeviceInfo', res);
         return JSON.stringify(res);
     },
-    ESS_GetEnterOptionsSync() {
+    M233_GetEnterOptionsSync() {
         const res = tj.getEnterOptionsSync();
         formatResponse('EnterOptionsGame', res);
         return JSON.stringify(res);
     },
-    ESS_GetExptInfoSync(keys) {
+    M233_GetExptInfoSync(keys) {
         const res = tj.getExptInfoSync(formatJsonStr(keys));
         formatResponse('IAnyObject', res);
         return JSON.stringify(res);
     },
-    ESS_GetExtConfigSync() {
+    M233_GetExtConfigSync() {
         const res = tj.getExtConfigSync();
         formatResponse('IAnyObject', res);
         return JSON.stringify(res);
     },
-    ESS_GetLaunchOptionsSync() {
+    M233_GetLaunchOptionsSync() {
         const res = tj.getLaunchOptionsSync();
         formatResponse('LaunchOptionsGame', res);
         return JSON.stringify(res);
     },
-    ESS_GetMenuButtonBoundingClientRect() {
+    M233_GetMenuButtonBoundingClientRect() {
         const res = tj.getMenuButtonBoundingClientRect();
         formatResponse('ClientRect', res);
         return JSON.stringify(res);
     },
-    ESS_GetStorageInfoSync() {
+    M233_GetStorageInfoSync() {
         const res = tj.getStorageInfoSync();
         formatResponse('GetStorageInfoSyncOption', res);
         return JSON.stringify(res);
     },
-    ESS_GetSystemInfoSync() {
+    M233_GetSystemInfoSync() {
         const res = tj.getSystemInfoSync();
         formatResponse('SystemInfo', res);
         return JSON.stringify(res);
     },
-    ESS_GetSystemSetting() {
+    M233_GetSystemSetting() {
         const res = tj.getSystemSetting();
         formatResponse('SystemSetting', JSON.parse(JSON.stringify(res)));
         return JSON.stringify(res);
     },
-    ESS_GetWindowInfo() {
+    M233_GetWindowInfo() {
         const res = tj.getWindowInfo();
         formatResponse('WindowInfo', res);
         return JSON.stringify(res);
     },
-    ESS_CreateImageData() {
+    M233_CreateImageData() {
         const res = tj.createImageData();
         formatResponse('ImageData', res);
         return JSON.stringify(res);
     },
-    ESS_CreatePath2D() {
+    M233_CreatePath2D() {
         const res = tj.createPath2D();
         formatResponse('Path2D', res);
         return JSON.stringify(res);
     },
-    ESS_IsPointerLocked() {
+    M233_IsPointerLocked() {
         const res = tj.isPointerLocked();
         return res;
     },
-    ESS_IsVKSupport(version) {
+    M233_IsVKSupport(version) {
         const res = tj.isVKSupport(formatJsonStr(version));
         return res;
     },
-    ESS_SetCursor(path, x, y) {
+    M233_SetCursor(path, x, y) {
         const res = tj.setCursor(formatJsonStr(path), x, y);
         return res;
     },
-    ESS_SetMessageToFriendQuery(option) {
+    M233_SetMessageToFriendQuery(option) {
         const res = tj.setMessageToFriendQuery(formatJsonStr(option));
         return res;
     },
-    ESS_GetTextLineHeight(option) {
+    M233_GetTextLineHeight(option) {
         const res = tj.getTextLineHeight(formatJsonStr(option));
         return res;
     },
-    ESS_LoadFont(path) {
+    M233_LoadFont(path) {
         const res = tj.loadFont(formatJsonStr(path));
         return res;
     },
-    ESS_GetGameLiveState() {
+    M233_GetGameLiveState() {
         const res = tj.getGameLiveState();
         formatResponse('GameLiveState', res);
         return JSON.stringify(res);
     },
-    ESS_DownloadFile(conf) {
+    M233_DownloadFile(conf) {
         const config = formatJsonStr(conf);
         const callbackId = uid();
         const obj = tj.downloadFile({
@@ -4258,44 +4258,44 @@ export default {
         DownloadTaskList[callbackId] = obj;
         return callbackId;
     },
-    ESS_CreateFeedbackButton(option) {
+    M233_CreateFeedbackButton(option) {
         const obj = tj.createFeedbackButton(formatJsonStr(option));
         const key = uid();
         FeedbackButtonList[key] = obj;
         return key;
     },
-    ESS_GetLogManager(option) {
+    M233_GetLogManager(option) {
         const obj = tj.getLogManager(formatJsonStr(option));
         const key = uid();
         LogManagerList[key] = obj;
         return key;
     },
-    ESS_GetRealtimeLogManager() {
+    M233_GetRealtimeLogManager() {
         const obj = tj.getRealtimeLogManager();
         const key = uid();
         RealtimeLogManagerList[key] = obj;
         return key;
     },
-    ESS_GetUpdateManager() {
+    M233_GetUpdateManager() {
         const obj = tj.getUpdateManager();
         const key = uid();
         UpdateManagerList[key] = obj;
         return key;
     },
-    ESS_CreateVideoDecoder() {
+    M233_CreateVideoDecoder() {
         const obj = tj.createVideoDecoder();
         const key = uid();
         VideoDecoderList[key] = obj;
         return key;
     },
-    ESS_DownloadTaskAbort(id) {
+    M233_DownloadTaskAbort(id) {
         const obj = getDownloadTaskObject(id);
         if (!obj) {
             return;
         }
         obj.abort();
     },
-    ESS_DownloadTaskOffHeadersReceived(id) {
+    M233_DownloadTaskOffHeadersReceived(id) {
         const obj = getDownloadTaskObject(id);
         if (!obj) {
             return;
@@ -4304,7 +4304,7 @@ export default {
             obj.offHeadersReceived(v);
         }, id);
     },
-    ESS_DownloadTaskOffProgressUpdate(id) {
+    M233_DownloadTaskOffProgressUpdate(id) {
         const obj = getDownloadTaskObject(id);
         if (!obj) {
             return;
@@ -4313,7 +4313,7 @@ export default {
             obj.offProgressUpdate(v);
         }, id);
     },
-    ESS_DownloadTaskOnHeadersReceived(id) {
+    M233_DownloadTaskOnHeadersReceived(id) {
         const obj = getDownloadTaskObject(id);
         if (!obj) {
             return;
@@ -4321,7 +4321,7 @@ export default {
         const callback = onEventCallback(tjDownloadTaskHeadersReceivedList, '_DownloadTaskOnHeadersReceivedCallback', id, id);
         obj.onHeadersReceived(callback);
     },
-    ESS_DownloadTaskOnProgressUpdate(id) {
+    M233_DownloadTaskOnProgressUpdate(id) {
         const obj = getDownloadTaskObject(id);
         if (!obj) {
             return;
@@ -4329,7 +4329,7 @@ export default {
         const callback = onEventCallback(tjDownloadTaskProgressUpdateList, '_DownloadTaskOnProgressUpdateCallback', id, id);
         obj.onProgressUpdate(callback);
     },
-    ESSFeedbackButtonSetProperty(id, key, value) {
+    M233FeedbackButtonSetProperty(id, key, value) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
@@ -4347,21 +4347,21 @@ export default {
             obj[key] = value;
         }
     },
-    ESS_FeedbackButtonDestroy(id) {
+    M233_FeedbackButtonDestroy(id) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
         }
         obj.destroy();
     },
-    ESS_FeedbackButtonHide(id) {
+    M233_FeedbackButtonHide(id) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
         }
         obj.hide();
     },
-    ESS_FeedbackButtonOffTap(id) {
+    M233_FeedbackButtonOffTap(id) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
@@ -4370,7 +4370,7 @@ export default {
             obj.offTap(v);
         }, id);
     },
-    ESS_FeedbackButtonOnTap(id) {
+    M233_FeedbackButtonOnTap(id) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
@@ -4378,84 +4378,84 @@ export default {
         const callback = onEventCallback(tjFeedbackButtonTapList, '_FeedbackButtonOnTapCallback', id, id);
         obj.onTap(callback);
     },
-    ESS_FeedbackButtonShow(id) {
+    M233_FeedbackButtonShow(id) {
         const obj = getFeedbackButtonObject(id);
         if (!obj) {
             return;
         }
         obj.show();
     },
-    ESS_LogManagerDebug(id, args) {
+    M233_LogManagerDebug(id, args) {
         const obj = getLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.debug(args);
     },
-    ESS_LogManagerInfo(id, args) {
+    M233_LogManagerInfo(id, args) {
         const obj = getLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.info(args);
     },
-    ESS_LogManagerLog(id, args) {
+    M233_LogManagerLog(id, args) {
         const obj = getLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.log(args);
     },
-    ESS_LogManagerWarn(id, args) {
+    M233_LogManagerWarn(id, args) {
         const obj = getLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.warn(args);
     },
-    ESS_RealtimeLogManagerAddFilterMsg(id, msg) {
+    M233_RealtimeLogManagerAddFilterMsg(id, msg) {
         const obj = getRealtimeLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.addFilterMsg(msg);
     },
-    ESS_RealtimeLogManagerError(id, args) {
+    M233_RealtimeLogManagerError(id, args) {
         const obj = getRealtimeLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.error(args);
     },
-    ESS_RealtimeLogManagerInfo(id, args) {
+    M233_RealtimeLogManagerInfo(id, args) {
         const obj = getRealtimeLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.info(args);
     },
-    ESS_RealtimeLogManagerSetFilterMsg(id, msg) {
+    M233_RealtimeLogManagerSetFilterMsg(id, msg) {
         const obj = getRealtimeLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.setFilterMsg(msg);
     },
-    ESS_RealtimeLogManagerWarn(id, args) {
+    M233_RealtimeLogManagerWarn(id, args) {
         const obj = getRealtimeLogManagerObject(id);
         if (!obj) {
             return;
         }
         obj.warn(args);
     },
-    ESS_UpdateManagerApplyUpdate(id) {
+    M233_UpdateManagerApplyUpdate(id) {
         const obj = getUpdateManagerObject(id);
         if (!obj) {
             return;
         }
         obj.applyUpdate();
     },
-    ESS_UpdateManagerOnCheckForUpdate(id) {
+    M233_UpdateManagerOnCheckForUpdate(id) {
         const obj = getUpdateManagerObject(id);
         if (!obj) {
             return;
@@ -4470,7 +4470,7 @@ export default {
         };
         obj.onCheckForUpdate(callback);
     },
-    ESS_UpdateManagerOnUpdateFailed(id) {
+    M233_UpdateManagerOnUpdateFailed(id) {
         const obj = getUpdateManagerObject(id);
         if (!obj) {
             return;
@@ -4485,7 +4485,7 @@ export default {
         };
         obj.onUpdateFailed(callback);
     },
-    ESS_UpdateManagerOnUpdateReady(id) {
+    M233_UpdateManagerOnUpdateReady(id) {
         const obj = getUpdateManagerObject(id);
         if (!obj) {
             return;
@@ -4500,42 +4500,42 @@ export default {
         };
         obj.onUpdateReady(callback);
     },
-    ESS_VideoDecoderGetFrameData(id) {
+    M233_VideoDecoderGetFrameData(id) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return JSON.stringify(formatResponse('FrameDataOptions'));
         }
         return JSON.stringify(formatResponse('FrameDataOptions', obj.getFrameData(), id));
     },
-    ESS_VideoDecoderRemove(id) {
+    M233_VideoDecoderRemove(id) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;
         }
         obj.remove();
     },
-    ESS_VideoDecoderSeek(id, position) {
+    M233_VideoDecoderSeek(id, position) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;
         }
         obj.seek(position);
     },
-    ESS_VideoDecoderStart(id, option) {
+    M233_VideoDecoderStart(id, option) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;
         }
         obj.start(formatJsonStr(option));
     },
-    ESS_VideoDecoderStop(id) {
+    M233_VideoDecoderStop(id) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;
         }
         obj.stop();
     },
-    ESS_VideoDecoderOff(id, eventName) {
+    M233_VideoDecoderOff(id, eventName) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;
@@ -4544,7 +4544,7 @@ export default {
             obj.off(eventName, v);
         }, id);
     },
-    ESS_VideoDecoderOn(id, eventName) {
+    M233_VideoDecoderOn(id, eventName) {
         const obj = getVideoDecoderObject(id);
         if (!obj) {
             return;

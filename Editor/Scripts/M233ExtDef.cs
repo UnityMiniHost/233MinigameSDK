@@ -9,12 +9,12 @@ using UnityEditor.Build;
 using UnityEngine.Rendering;
 using Debug = UnityEngine.Debug;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     [InitializeOnLoad]
-    public class ESSExtDef
+    public class M233ExtDef
     {
-        static ESSExtDef()
+        static M233ExtDef()
         {
             Init();
             UnityUtil.TjSDKEnvInit();
@@ -22,93 +22,93 @@ namespace ersansan.editor
 
         private static void Init()
         {
-            ESSExtEnvDef.pluginVersion = ESSPluginVersion.pluginVersion;
+            M233ExtEnvDef.pluginVersion = M233PluginVersion.pluginVersion;
 #if UNITY_2018_1_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2018_1_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2018_1_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2018_1_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2018_1_OR_NEWER", false);
 #endif
 
 #if UNITY_2020_1_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2020_1_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2020_1_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2020_1_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2020_1_OR_NEWER", false);
 #endif
 
 #if UNITY_2021_1_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2021_1_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2021_1_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2021_1_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2021_1_OR_NEWER", false);
 #endif
 #if UNITY_2021_2_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2021_2_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2021_2_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2021_2_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2021_2_OR_NEWER", false);
 #endif
 #if UNITY_2021_3_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2021_3_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2021_3_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2021_3_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2021_3_OR_NEWER", false);
 #endif
 #if UNITY_EDITOR_OSX
-            ESSExtEnvDef.SETDEF("UNITY_EDITOR_OSX", true);
+            M233ExtEnvDef.SETDEF("UNITY_EDITOR_OSX", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_EDITOR_OSX", false);
+            M233ExtEnvDef.SETDEF("UNITY_EDITOR_OSX", false);
 #endif
 #if UNITY_EDITOR_LINUX
-            ESSExtEnvDef.SETDEF("UNITY_EDITOR_LINUX", true);
+            M233ExtEnvDef.SETDEF("UNITY_EDITOR_LINUX", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_EDITOR_LINUX", false);
+            M233ExtEnvDef.SETDEF("UNITY_EDITOR_LINUX", false);
 #endif
 #if UNITY_2020
-            ESSExtEnvDef.SETDEF("UNITY_2020", true);
+            M233ExtEnvDef.SETDEF("UNITY_2020", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2020", false);
+            M233ExtEnvDef.SETDEF("UNITY_2020", false);
 #endif
 #if UNITY_2021
-            ESSExtEnvDef.SETDEF("UNITY_2021", true);
+            M233ExtEnvDef.SETDEF("UNITY_2021", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2021", false);
+            M233ExtEnvDef.SETDEF("UNITY_2021", false);
 #endif
 #if UNITY_2022
-            ESSExtEnvDef.SETDEF("UNITY_2022", true);
+            M233ExtEnvDef.SETDEF("UNITY_2022", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2022", false);
+            M233ExtEnvDef.SETDEF("UNITY_2022", false);
 #endif
 #if UNITY_2022_2_OR_NEWER
-            ESSExtEnvDef.SETDEF("UNITY_2022_2_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("UNITY_2022_2_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_2022_2_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("UNITY_2022_2_OR_NEWER", false);
 #endif
 #if WEIXINMINIGAME
-            ESSExtEnvDef.SETDEF("WEIXINMINIGAME", true);
+            M233ExtEnvDef.SETDEF("WEIXINMINIGAME", true);
 #else
-            ESSExtEnvDef.SETDEF("WEIXINMINIGAME", false);
+            M233ExtEnvDef.SETDEF("WEIXINMINIGAME", false);
 #endif
 #if UNITY_MINIGAME
-            ESSExtEnvDef.SETDEF("UNITY_MINIGAME", true);
+            M233ExtEnvDef.SETDEF("UNITY_MINIGAME", true);
 #else
-            ESSExtEnvDef.SETDEF("UNITY_MINIGAME", false);
+            M233ExtEnvDef.SETDEF("UNITY_MINIGAME", false);
 #endif
-#if MINIGAME_SUBPLATFORM_ERSANSAN
-            ESSExtEnvDef.SETDEF("MINIGAME_SUBPLATFORM_ERSANSAN", true);
+#if MINIGAME_SUBPLATFORM_M233
+            M233ExtEnvDef.SETDEF("MINIGAME_SUBPLATFORM_M233", true);
 #else
-            ESSExtEnvDef.SETDEF("MINIGAME_SUBPLATFORM_ERSANSAN", false);
+            M233ExtEnvDef.SETDEF("MINIGAME_SUBPLATFORM_M233", false);
 #endif
 #if TUANJIE_2022_3_OR_NEWER
-            ESSExtEnvDef.SETDEF("TUANJIE_2022_3_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("TUANJIE_2022_3_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("TUANJIE_2022_3_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("TUANJIE_2022_3_OR_NEWER", false);
 #endif
 #if PLATFORM_WEIXINMINIGAME
-            ESSExtEnvDef.SETDEF("PLATFORM_WEIXINMINIGAME", true);
+            M233ExtEnvDef.SETDEF("PLATFORM_WEIXINMINIGAME", true);
 #else
-            ESSExtEnvDef.SETDEF("PLATFORM_WEIXINMINIGAME", false);
+            M233ExtEnvDef.SETDEF("PLATFORM_WEIXINMINIGAME", false);
 #endif
 #if TUANJIE_1_6_OR_NEWER
-            ESSExtEnvDef.SETDEF("TUANJIE_1_6_OR_NEWER", true);
+            M233ExtEnvDef.SETDEF("TUANJIE_1_6_OR_NEWER", true);
 #else
-            ESSExtEnvDef.SETDEF("TUANJIE_1_6_OR_NEWER", false);
+            M233ExtEnvDef.SETDEF("TUANJIE_1_6_OR_NEWER", false);
 #endif
             RegisterController();
         }
@@ -124,12 +124,12 @@ namespace ersansan.editor
         private static string GetTjSDKRootPath()
         {
 #if UNITY_2018
-                return Path.Combine(Application.dataPath, "ESS-WASM-SDK-V2");
+                return Path.Combine(Application.dataPath, "M233-WASM-SDK-V2");
 #else
-            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(ESSExtEnvDef).Assembly);
+            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(M233ExtEnvDef).Assembly);
             if (packageInfo == null)
             {
-                return Path.Combine(Application.dataPath, "ESS-WASM-SDK-V2");
+                return Path.Combine(Application.dataPath, "M233-WASM-SDK-V2");
             }
             string packagePath = packageInfo.assetPath;
             if (packageInfo.name == "WXSDK")
@@ -146,7 +146,7 @@ namespace ersansan.editor
 #if UNITY_2018
                 return true;
 #else
-            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(ESSExtEnvDef).Assembly);
+            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(M233ExtEnvDef).Assembly);
             if (packageInfo == null)
             {
                 return true;
@@ -206,7 +206,7 @@ namespace ersansan.editor
             return null;
         }
 
-        private static object UpdateGraphicAPI(ESSEditorScriptObject config)
+        private static object UpdateGraphicAPI(M233EditorScriptObject config)
         {
             GraphicsDeviceType[] targets = new GraphicsDeviceType[] { };
             return null;
@@ -238,21 +238,21 @@ namespace ersansan.editor
 
             return scenes.ToArray();
         }
-        private static int PerformBuild(ESSEditorScriptObject config)
+        private static int PerformBuild(M233EditorScriptObject config)
         {
 #if TUANJIE_1_5_OR_NEWER
             PlayerSettings.MiniGame.emscriptenArgs =
                 " -s EXPORTED_FUNCTIONS=_sbrk,_emscripten_stack_get_base,_emscripten_stack_get_end -s ERROR_ON_UNDEFINED_SYMBOLS=0";
 #elif PLATFORM_WEIXINMINIGAME
             PlayerSettings.WeixinMiniGame.emscriptenArgs = string.Empty;
-            if (ESSExtEnvDef.GETDEF("UNITY_2021_2_OR_NEWER"))
+            if (M233ExtEnvDef.GETDEF("UNITY_2021_2_OR_NEWER"))
             {
                 PlayerSettings.WeixinMiniGame.emscriptenArgs += " -s EXPORTED_FUNCTIONS=_sbrk,_emscripten_stack_get_base,_emscripten_stack_get_end -s ERROR_ON_UNDEFINED_SYMBOLS=0";
             }
 
 #else
             PlayerSettings.WebGL.emscriptenArgs = string.Empty;
-            if (ESSExtEnvDef.GETDEF("UNITY_2021_2_OR_NEWER"))
+            if (M233ExtEnvDef.GETDEF("UNITY_2021_2_OR_NEWER"))
             {
                 PlayerSettings.WebGL.emscriptenArgs += " -s EXPORTED_FUNCTIONS=_sbrk,_emscripten_stack_get_base,_emscripten_stack_get_end -s ERROR_ON_UNDEFINED_SYMBOLS=0";
 #if UNITY_2021_2_5
@@ -570,16 +570,16 @@ namespace ersansan.editor
 
         private static void RegisterController()
         {
-            ESSExtEnvDef.RegisterAction("UnityUtil.UseIL2CPP", (args) => UseIL2CPP());
-            ESSExtEnvDef.RegisterAction("UnityUtil.GetTjSDKRootPath", (args) => GetTjSDKRootPath());
-            ESSExtEnvDef.RegisterAction("UnityUtil.IsAssets", (args) =>  IsAssets());
-            ESSExtEnvDef.RegisterAction("UnityUtil.InitExportPlayerSetting", (args) => InitExportPlayerSetting());
-            ESSExtEnvDef.RegisterAction("UnityUtil.CheckBuildTarget", (args) => CheckBuildTarget());
-            ESSExtEnvDef.RegisterAction("UnityUtil.UpdateGraphicAPI", (args) =>  UpdateGraphicAPI((ESSEditorScriptObject)args));
-            ESSExtEnvDef.RegisterAction("UnityUtil.ExceptionSupportIsNone", (args) => ExceptionSupportIsNone());
-            ESSExtEnvDef.RegisterAction("UnityUtil.PerformBuild", (args) =>  PerformBuild((ESSEditorScriptObject)args));
-            // ESSExtEnvDef.RegisterAction("UnityUtil.UploadInstantGameAssets", (args) =>  UploadInstantGameAssets(args));
-            ESSExtEnvDef.RegisterAction("UnityUtil.RunBabel", (args) =>  RunBabel((string)args));
+            M233ExtEnvDef.RegisterAction("UnityUtil.UseIL2CPP", (args) => UseIL2CPP());
+            M233ExtEnvDef.RegisterAction("UnityUtil.GetTjSDKRootPath", (args) => GetTjSDKRootPath());
+            M233ExtEnvDef.RegisterAction("UnityUtil.IsAssets", (args) =>  IsAssets());
+            M233ExtEnvDef.RegisterAction("UnityUtil.InitExportPlayerSetting", (args) => InitExportPlayerSetting());
+            M233ExtEnvDef.RegisterAction("UnityUtil.CheckBuildTarget", (args) => CheckBuildTarget());
+            M233ExtEnvDef.RegisterAction("UnityUtil.UpdateGraphicAPI", (args) =>  UpdateGraphicAPI((M233EditorScriptObject)args));
+            M233ExtEnvDef.RegisterAction("UnityUtil.ExceptionSupportIsNone", (args) => ExceptionSupportIsNone());
+            M233ExtEnvDef.RegisterAction("UnityUtil.PerformBuild", (args) =>  PerformBuild((M233EditorScriptObject)args));
+            // M233ExtEnvDef.RegisterAction("UnityUtil.UploadInstantGameAssets", (args) =>  UploadInstantGameAssets(args));
+            M233ExtEnvDef.RegisterAction("UnityUtil.RunBabel", (args) =>  RunBabel((string)args));
         }
     }
 }

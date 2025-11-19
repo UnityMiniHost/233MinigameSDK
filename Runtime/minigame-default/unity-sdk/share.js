@@ -2,12 +2,12 @@ import moduleHelper from './module-helper';
 import { formatJsonStr } from './utils';
 let shareResolve;
 export default {
-    ESSShareAppMessage(conf) {
+    M233ShareAppMessage(conf) {
         tj.shareAppMessage({
             ...formatJsonStr(conf),
         });
     },
-    ESSOnShareAppMessage(conf, isPromise) {
+    M233OnShareAppMessage(conf, isPromise) {
         tj.onShareAppMessage(() => ({
             ...formatJsonStr(conf),
             promise: isPromise
@@ -18,7 +18,7 @@ export default {
                 : null,
         }));
     },
-    ESSOnShareAppMessageResolve(conf) {
+    M233OnShareAppMessageResolve(conf) {
         if (shareResolve) {
             shareResolve(formatJsonStr(conf));
         }

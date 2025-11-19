@@ -9,9 +9,9 @@ using System.Collections.Generic;
 
 using UnityEngine;
 using UnityEngine.Profiling;
-using ersansan;
+using m233;
 
-public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandler.ESSProfileStatsScript
+public class M233ProfileStatsScript : MonoBehaviour, m233.M233SDKManagerHandler.M233ProfileStatsScript
 {
     private string statsText;
 #if UNITY_2021_2_OR_NEWER
@@ -98,7 +98,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
         m_setPassCallsRecorder = ProfilerRecorder.StartNew(ProfilerCategory.Render, "SetPass Calls Count");
         m_drawCallsRecorder = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Draw Calls Count");
         m_verticesRecorder = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Vertices Count");
-        if (ESSSDKManagerHandler.Instance.IsCloudTest())
+        if (M233SDKManagerHandler.Instance.IsCloudTest())
         {
             m_triangleRecorder = ProfilerRecorder.StartNew(ProfilerCategory.Render, "Triangles Count");
 
@@ -147,7 +147,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
         m_setPassCallsRecorder.Dispose();
         m_drawCallsRecorder.Dispose();
         m_verticesRecorder.Dispose();
-        if (ESSSDKManagerHandler.Instance.IsCloudTest())
+        if (M233SDKManagerHandler.Instance.IsCloudTest())
         {
             m_triangleRecorder.Dispose();
             m_renderTexturesCount.Dispose();
@@ -201,7 +201,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
         // var key = "targetFrameRate";
         UpdateValue("TargetFramerate", Application.targetFrameRate, sb);
         UpdateValue("FPS", fps, sb);
-        UpdateValue("FrameTime(ms)", ESSSDKManagerHandler.Instance.GetEXFrameTime(), sb, "0.00");
+        UpdateValue("FrameTime(ms)", M233SDKManagerHandler.Instance.GetEXFrameTime(), sb, "0.00");
 
         sb.AppendLine($"-------------Profiler------------");
 
@@ -222,16 +222,16 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
         UpdateValue("Vertices", m_verticesRecorder.LastValue, sb);
 #endif
         sb.AppendLine("-------------WebAssembly----------");
-        UpdateValue("TotalHeapMemory", ESSSDKManagerHandler.Instance.GetTotalMemorySize() / toMB, sb);
-        UpdateValue("DynamicMemory", ESSSDKManagerHandler.Instance.GetDynamicMemorySize() / toMB, sb);
-        UpdateValue("UsedHeap(ProfilingMemory only)", ESSSDKManagerHandler.Instance.GetUsedMemorySize() / toMB, sb);
-        UpdateValue("UnAllocatedMemory", ESSSDKManagerHandler.Instance.GetUnAllocatedMemorySize() / toMB, sb);
+        UpdateValue("TotalHeapMemory", M233SDKManagerHandler.Instance.GetTotalMemorySize() / toMB, sb);
+        UpdateValue("DynamicMemory", M233SDKManagerHandler.Instance.GetDynamicMemorySize() / toMB, sb);
+        UpdateValue("UsedHeap(ProfilingMemory only)", M233SDKManagerHandler.Instance.GetUsedMemorySize() / toMB, sb);
+        UpdateValue("UnAllocatedMemory", M233SDKManagerHandler.Instance.GetUnAllocatedMemorySize() / toMB, sb);
 
         sb.AppendLine("-------------AssetBundle----------");
-        UpdateValue("NumberInMemory", ESSSDKManagerHandler.Instance.GetBundleNumberInMemory(), sb);
-        UpdateValue("NumberOnDisk", ESSSDKManagerHandler.Instance.GetBundleNumberOnDisk(), sb);
-        UpdateValue("SizeInMemory", ESSSDKManagerHandler.Instance.GetBundleSizeInMemory() / toMB, sb);
-        UpdateValue("SizeOnDisk", ESSSDKManagerHandler.Instance.GetBundleSizeOnDisk() / toMB, sb);
+        UpdateValue("NumberInMemory", M233SDKManagerHandler.Instance.GetBundleNumberInMemory(), sb);
+        UpdateValue("NumberOnDisk", M233SDKManagerHandler.Instance.GetBundleNumberOnDisk(), sb);
+        UpdateValue("SizeInMemory", M233SDKManagerHandler.Instance.GetBundleSizeInMemory() / toMB, sb);
+        UpdateValue("SizeOnDisk", M233SDKManagerHandler.Instance.GetBundleSizeOnDisk() / toMB, sb);
 
 #if UNITY_2021_2_OR_NEWER
         // sb.AppendLine("-------------MemoryRecorder-----");
@@ -276,7 +276,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
     public void OnGUI()
     {   
         // 云测环境不展示profile stats的界面
-        if(!ESSSDKManagerHandler.Instance.IsCloudTest()) {
+        if(!M233SDKManagerHandler.Instance.IsCloudTest()) {
             GUI.backgroundColor = new Color(0, 0, 0, 0.5f);
 #if UNITY_EDITOR
             GUI.skin.button.fontSize = 10;
@@ -292,7 +292,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
 
             if (GUILayout.Button("ProfilingMemory Dump", GUILayout.ExpandWidth(false)))
             {
-                ESSSDKManagerHandler.Instance.ProfilingMemoryDump();
+                M233SDKManagerHandler.Instance.ProfilingMemoryDump();
             }
 
             GUILayout.BeginVertical(m_bgStyle);
@@ -308,7 +308,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void OnGameLaunch()
     {
-        ESSSDKManagerHandler.SetProfileStatsScript(typeof(ESSProfileStatsScript));
+        M233SDKManagerHandler.SetProfileStatsScript(typeof(M233ProfileStatsScript));
     }
 
     public string GetProfileStatsDatas()
@@ -325,7 +325,7 @@ public class ESSProfileStatsScript : MonoBehaviour, ersansan.ESSSDKManagerHandle
         _profileDatasDic.Add("SetPassCalls", m_setPassCallsRecorder.LastValue);
         _profileDatasDic.Add("DrawCalls",  m_drawCallsRecorder.LastValue);
         _profileDatasDic.Add("Vertices",  m_verticesRecorder.LastValue);
-        if (ESSSDKManagerHandler.Instance.IsCloudTest())
+        if (M233SDKManagerHandler.Instance.IsCloudTest())
         {
             _profileDatasDic.Add("Triangles",  m_triangleRecorder.LastValue);
             _profileDatasDic.Add("renderTexturesCount", m_renderTexturesCount.LastValue);

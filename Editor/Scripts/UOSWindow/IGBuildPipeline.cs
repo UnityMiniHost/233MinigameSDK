@@ -7,7 +7,7 @@ using UnityEditor.Build.Reporting;
 using UnityEngine;
 using System.Collections.Generic;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public class IGBuildPipeline
     {

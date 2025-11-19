@@ -1,7 +1,7 @@
 #if UNITY_WEBGL || WEIXINMINIGAME || UNITY_EDITOR
 using System;
 using UnityEngine;
-using ersansan;
+using m233;
 
 internal class CheckFrame : MonoBehaviour
 {
@@ -13,7 +13,7 @@ internal class CheckFrame : MonoBehaviour
         if (frameCnt == 2)
         {
 #if (UNITY_WEBGL || WEIXINMINIGAME) && !UNITY_EDITOR
-            ESSSDKManagerHandler.Instance.HideLoadingPage();
+            M233SDKManagerHandler.Instance.HideLoadingPage();
 #endif
             Destroy(this);
         }

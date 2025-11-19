@@ -38,7 +38,7 @@ const unityNamespace = {
     // 是否显示性能面板
     enableProfileStats: $ENABLE_PROFILE_STATS,
     // 是否预载微信系统字体
-    preloadESSFont: $PRELOAD_ESSFONT,
+    preloadM233Font: $PRELOAD_M233FONT,
     // iOS高性能模式定期GC间隔
     iOSAutoGCInterval: $IOS_AUTO_GC_INTERVAL,
     // 是否使用微信压缩纹理
@@ -85,17 +85,17 @@ unityNamespace.isReportableHttpError = function (_info) {
     return true;
 };
 // 判断是否是AssetBundle
-unityNamespace.isESSAssetBundle = function (path) {
-    return unityNamespace.ESSAssetBundles.has(unityNamespace.PathInFileOS(path));
+unityNamespace.isM233AssetBundle = function (path) {
+    return unityNamespace.M233AssetBundles.has(unityNamespace.PathInFileOS(path));
 };
 unityNamespace.PathInFileOS = function (path) {
     return path.replace(`${tj.env.USER_DATA_PATH}/__GAME_FILE_CACHE`, '');
 };
-unityNamespace.ESSAssetBundles = new Map();
+unityNamespace.M233AssetBundles = new Map();
 // 清理缓存时是否可被自动清理；返回true可自动清理；返回false不可自动清理
 unityNamespace.isErasableFile = function (info) {
     // 用于特定AssetBundle的缓存保持
-    if (unityNamespace.ESSAssetBundles.has(info.path)) {
+    if (unityNamespace.M233AssetBundles.has(info.path)) {
         return false;
     }
     // 达到缓存上限时，不会被自动清理的文件

@@ -1,5 +1,5 @@
 <linker>
   <assembly fullname="LitJson" preserve="all"/>
-  <assembly fullname="ersansan.runtime" preserve="all"/>
-  <assembly fullname="ersansan-plugin.runtime" preserve="all"/>
+  <assembly fullname="m233.runtime" preserve="all"/>
+  <assembly fullname="m233-plugin.runtime" preserve="all"/>
 </linker>

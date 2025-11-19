@@ -143,13 +143,13 @@ function handleGetFontData(config, forceLoad = false) {
     }
     return getFontPromise;
 }
-function ESSGetFontRawData(conf, callbackId) {
+function M233GetFontRawData(conf, callbackId) {
     const config = formatJsonStr(conf);
     const loadFromRemote = !GameGlobal.manager?.font?.getCommonFont;
-    GameGlobal.manager.TimeLogger.timeStart('ESSGetFontRawData');
+    GameGlobal.manager.TimeLogger.timeStart('M233GetFontRawData');
     handleGetFontData(config).then(() => {
         if (fontDataCache) {
-            GameGlobal.manager.font.reportGetFontCost(GameGlobal.manager.TimeLogger.timeEnd('ESSGetFontRawData'), { loadFromRemote, isReadFromCache, preloadESSFont: GameGlobal.unityNamespace.preloadESSFont });
+            GameGlobal.manager.font.reportGetFontCost(GameGlobal.manager.TimeLogger.timeEnd('M233GetFontRawData'), { loadFromRemote, isReadFromCache, preloadM233Font: GameGlobal.unityNamespace.preloadM233Font });
             const { ascent, descent, lineGap, unitsPerEm } = readMetrics(fontDataCache) || {};
             tempCacheObj[callbackId] = fontDataCache;
             moduleHelper.send('GetFontRawDataCallback', JSON.stringify({ callbackId, type: 'success', res: JSON.stringify({ byteLength: fontDataCache.byteLength, ascent, descent, lineGap, unitsPerEm }) }));
@@ -165,7 +165,7 @@ function ESSGetFontRawData(conf, callbackId) {
         GameGlobal.manager.Logger.pluginError('[font] load font error: ', err);
     });
 }
-function ESSShareFontBuffer(buffer, offset, callbackId) {
+function M233ShareFontBuffer(buffer, offset, callbackId) {
     if (typeof tempCacheObj[callbackId] === 'string') {
         GameGlobal.manager.Logger.pluginError('[font]内存写入异常');
     }
@@ -174,11 +174,11 @@ function ESSShareFontBuffer(buffer, offset, callbackId) {
 }
 export function preloadTjCommonFont() {
     
-    if (!!GameGlobal.unityNamespace.preloadESSFont && !!GameGlobal.manager?.font?.getCommonFont) {
+    if (!!GameGlobal.unityNamespace.preloadM233Font && !!GameGlobal.manager?.font?.getCommonFont) {
         handleGetFontData();
     }
 }
 export default {
-    ESSGetFontRawData,
-    ESSShareFontBuffer,
+    M233GetFontRawData,
+    M233ShareFontBuffer,
 };

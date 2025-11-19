@@ -5,11 +5,11 @@ using UnityEditor;
 using System.Collections.Generic;
 
 
-namespace ersansan.editor
+namespace m233.editor
 {
-    public class MiniHostMiniGameSettings: MiniGameSettings
+    public class M233MiniGameSettings: MiniGameSettings
     {
-        public ESSProjectConf ProjectConf;
+        public M233ProjectConf ProjectConf;
         public SDKOptions SDKOptions;
         public CompileOptions CompileOptions;
         public List<string> PlayerPrefsKeys = new List<string>();
@@ -17,13 +17,13 @@ namespace ersansan.editor
 
         public bool AutoUploadOnBuild = true;
     
-        public MiniHostMiniGameSettings(MiniGameSettingsEditor editor) : base(editor)
+        public M233MiniGameSettings(MiniGameSettingsEditor editor) : base(editor)
         {
         }
 
-        public ESSEditorScriptObject ToESSEditorScriptObject()
+        public M233EditorScriptObject ToM233EditorScriptObject()
         {
-            var scriptObject = ScriptableObject.CreateInstance<ESSEditorScriptObject>();
+            var scriptObject = ScriptableObject.CreateInstance<M233EditorScriptObject>();
     
             scriptObject.ProjectConf = this.ProjectConf;
             scriptObject.SDKOptions = this.SDKOptions;

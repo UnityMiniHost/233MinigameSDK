@@ -2,15 +2,15 @@
 using UnityEditor;
 using UnityEngine;
 
-namespace ersansan.editor
+namespace m233.editor
 {
-    public class MiniHostBuildWindow : EditorWindow
+    public class M233BuildWindow : EditorWindow
     {
         [MenuItem("233小游戏/构建", false, 10)]
         static void ShowWindow()
         {
             PackageUpdateManager.CheckUpdate();
-            var win = GetWindow(typeof(MiniHostBuildWindow), false, "构建233小游戏");
+            var win = GetWindow(typeof(M233BuildWindow), false, "构建233小游戏");
             win.minSize = new Vector2(750, 400);
             win.position = new Rect(100, 100, 750, 400);
             win.Show();
@@ -18,13 +18,13 @@ namespace ersansan.editor
 
         private void OnGUI()
         {
-            MiniHostBuildWindowHelper.OnSettingsGUI(true);
+            M233BuildWindowHelper.OnSettingsGUI(true);
             OnBuildButtonGUI();
         }
         
         public void OnDisable()
         {
-            MiniHostBuildWindowHelper.OnDisable();
+            M233BuildWindowHelper.OnDisable();
         }
 
         private void OnBuildButtonGUI()
@@ -38,7 +38,7 @@ namespace ersansan.editor
             if (toBuild)
             {
                 var selection = Selection.objects;                
-                ESSEditorScriptObject config = UnityUtil.GetEditorConf("minihost", "Assets/ESS-WASM-SDK-V2/Editor/MiniGameConfig.asset");
+                M233EditorScriptObject config = UnityUtil.GetEditorConf("minihost", "Assets/M233-WASM-SDK-V2/Editor/MiniGameConfig.asset");
                 
                 if (string.IsNullOrEmpty(config.ProjectConf.buildVersion) && string.IsNullOrEmpty(Application.version))
                 {
@@ -47,8 +47,8 @@ namespace ersansan.editor
                 }
 
                 config.buildOptions = UnityUtil.GetBuildOptions(config);
-                MiniHostBuildWindowHelper.UpdateWebGL2();
-                if (ESSConvertCore.DoExport(config) == ESSConvertCore.ESSExportError.SUCCEED)
+                M233BuildWindowHelper.UpdateWebGL2();
+                if (M233ConvertCore.DoExport(config) == M233ConvertCore.M233ExportError.SUCCEED)
                 {
                     var zipped = Path.Combine(config.ProjectConf.DST, "game.zip");
                     UnityUtil.ZipGame(zipped, Path.Combine(config.ProjectConf.DST, "minigame"));

@@ -8,7 +8,7 @@ using System.Linq;
 using System;
 
 
-namespace ersansan.editor
+namespace m233.editor
 {
     [InitializeOnLoad]
     internal sealed class UOSCDNCache

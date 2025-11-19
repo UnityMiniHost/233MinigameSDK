@@ -5,7 +5,7 @@ const tjUpdateTaskOnProgressList = {};
 const tjUpdateTaskOnHeadersList = {};
 const getObject = getListObject(uploadTaskList, 'uploadTask');
 export default {
-    ESS_UploadFile(option, callbackId) {
+    M233_UploadFile(option, callbackId) {
         const conf = formatJsonStr(option);
         const obj = tj.uploadFile({
             ...conf,
@@ -38,14 +38,14 @@ export default {
         });
         uploadTaskList[callbackId] = obj;
     },
-    ESSUploadTaskAbort(id) {
+    M233UploadTaskAbort(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.abort();
     },
-    ESSUploadTaskOffHeadersReceived(id) {
+    M233UploadTaskOffHeadersReceived(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -54,7 +54,7 @@ export default {
             obj.offHeadersReceived(v);
         }, id);
     },
-    ESSUploadTaskOffProgressUpdate(id) {
+    M233UploadTaskOffProgressUpdate(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -63,7 +63,7 @@ export default {
             obj.offProgressUpdate(v);
         }, id);
     },
-    ESSUploadTaskOnHeadersReceived(id) {
+    M233UploadTaskOnHeadersReceived(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -71,7 +71,7 @@ export default {
         const callback = onEventCallback(tjUpdateTaskOnHeadersList, '_OnHeadersReceivedCallback', id);
         obj.onHeadersReceived(callback);
     },
-    ESSUploadTaskOnProgressUpdate(id) {
+    M233UploadTaskOnProgressUpdate(id) {
         const obj = getObject(id);
         if (!obj) {
             return;

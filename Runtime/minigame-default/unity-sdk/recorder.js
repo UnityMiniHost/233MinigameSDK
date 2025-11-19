@@ -3,12 +3,12 @@ import { formatJsonStr, cacheArrayBuffer, getListObject, uid } from './utils';
 const recorderManagerList = {};
 const getObject = getListObject(recorderManagerList, 'video');
 export default {
-    ESS_GetRecorderManager() {
+    M233_GetRecorderManager() {
         const id = uid();
         recorderManagerList[id] = tj.getRecorderManager();
         return id;
     },
-    ESS_OnRecorderError(id) {
+    M233_OnRecorderError(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -22,7 +22,7 @@ export default {
         };
         obj.onError(callback);
     },
-    ESS_OnRecorderFrameRecorded(id) {
+    M233_OnRecorderFrameRecorded(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -40,7 +40,7 @@ export default {
         };
         obj.onFrameRecorded(callback);
     },
-    ESS_OnRecorderInterruptionBegin(id) {
+    M233_OnRecorderInterruptionBegin(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -54,7 +54,7 @@ export default {
         };
         obj.onInterruptionBegin(callback);
     },
-    ESS_OnRecorderInterruptionEnd(id) {
+    M233_OnRecorderInterruptionEnd(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -68,7 +68,7 @@ export default {
         };
         obj.onInterruptionEnd(callback);
     },
-    ESS_OnRecorderPause(id) {
+    M233_OnRecorderPause(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -82,7 +82,7 @@ export default {
         };
         obj.onPause(callback);
     },
-    ESS_OnRecorderResume(id) {
+    M233_OnRecorderResume(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -96,7 +96,7 @@ export default {
         };
         obj.onResume(callback);
     },
-    ESS_OnRecorderStart(id) {
+    M233_OnRecorderStart(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -110,7 +110,7 @@ export default {
         };
         obj.onStart(callback);
     },
-    ESS_OnRecorderStop(id) {
+    M233_OnRecorderStop(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -124,21 +124,21 @@ export default {
         };
         obj.onStop(callback);
     },
-    ESS_RecorderPause(id) {
+    M233_RecorderPause(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.pause();
     },
-    ESS_RecorderResume(id) {
+    M233_RecorderResume(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.resume();
     },
-    ESS_RecorderStart(id, option) {
+    M233_RecorderStart(id, option) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -146,7 +146,7 @@ export default {
         const conf = formatJsonStr(option);
         obj.start(conf);
     },
-    ESS_RecorderStop(id) {
+    M233_RecorderStop(id) {
         const obj = getObject(id);
         if (!obj) {
             return;

@@ -1,24 +1,24 @@
 let logger;
 export default {
-    ESSLogManagerDebug(str) {
+    M233LogManagerDebug(str) {
         if (!logger) {
             logger = tj.getLogManager({ level: 0 });
         }
         logger.debug(str);
     },
-    ESSLogManagerInfo(str) {
+    M233LogManagerInfo(str) {
         if (!logger) {
             logger = tj.getLogManager({ level: 0 });
         }
         logger.info(str);
     },
-    ESSLogManagerLog(str) {
+    M233LogManagerLog(str) {
         if (!logger) {
             logger = tj.getLogManager({ level: 0 });
         }
         logger.log(str);
     },
-    ESSLogManagerWarn(str) {
+    M233LogManagerWarn(str) {
         if (!logger) {
             logger = tj.getLogManager({ level: 0 });
         }

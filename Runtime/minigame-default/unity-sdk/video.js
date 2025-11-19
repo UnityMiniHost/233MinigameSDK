@@ -3,7 +3,7 @@ import { formatJsonStr, getListObject, uid } from './utils';
 const videoList = {};
 const getObject = getListObject(videoList, 'video');
 export default {
-    ESSCreateVideo(conf) {
+    M233CreateVideo(conf) {
         const id = uid();
         const params = formatJsonStr(conf);
         
@@ -13,7 +13,7 @@ export default {
         videoList[id] = tj.createVideo(params);
         return id;
     },
-    ESSVideoSetProperty(id, key, value) {
+    M233VideoSetProperty(id, key, value) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -25,14 +25,14 @@ export default {
             obj[key] = value;
         }
     },
-    ESSVideoPlay(id) {
+    M233VideoPlay(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.play();
     },
-    ESSVideoAddListener(id, key) {
+    M233VideoAddListener(id, key) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -51,7 +51,7 @@ export default {
             }
         });
     },
-    ESSVideoDestroy(id) {
+    M233VideoDestroy(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -59,42 +59,42 @@ export default {
         obj.destroy();
         GameGlobal.enableTransparentCanvas = false;
     },
-    ESSVideoExitFullScreen(id) {
+    M233VideoExitFullScreen(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.exitFullScreen();
     },
-    ESSVideoPause(id) {
+    M233VideoPause(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.pause();
     },
-    ESSVideoRequestFullScreen(id, direction) {
+    M233VideoRequestFullScreen(id, direction) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.requestFullScreen(direction);
     },
-    ESSVideoSeek(id, time) {
+    M233VideoSeek(id, time) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.seek(time);
     },
-    ESSVideoStop(id) {
+    M233VideoStop(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.stop();
     },
-    ESSVideoRemoveListener(id, key) {
+    M233VideoRemoveListener(id, key) {
         const obj = getObject(id);
         if (!obj) {
             return;

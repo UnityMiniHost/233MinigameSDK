@@ -13,7 +13,7 @@ const iconEnum = {
 };
 const getObject = getListObject(gameClubButtonList, 'gameClubButton');
 export default {
-    ESSCreateGameClubButton(conf) {
+    M233CreateGameClubButton(conf) {
         const config = formatJsonStr(conf);
         
         config.style = JSON.parse(config.styleRaw);
@@ -29,7 +29,7 @@ export default {
         gameClubButtonList[id] = tj.createGameClubButton(config);
         return id;
     },
-    ESSGameClubButtonDestroy(id) {
+    M233GameClubButtonDestroy(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -39,21 +39,21 @@ export default {
             delete gameClubButtonList[id];
         }
     },
-    ESSGameClubButtonHide(id) {
+    M233GameClubButtonHide(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.hide();
     },
-    ESSGameClubButtonShow(id) {
+    M233GameClubButtonShow(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.show();
     },
-    ESSGameClubButtonAddListener(id, key) {
+    M233GameClubButtonAddListener(id, key) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -65,7 +65,7 @@ export default {
             }));
         });
     },
-    ESSGameClubButtonRemoveListener(id, key) {
+    M233GameClubButtonRemoveListener(id, key) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -73,7 +73,7 @@ export default {
         obj[key]();
     },
     
-    ESSGameClubButtonSetProperty(id, key, value) {
+    M233GameClubButtonSetProperty(id, key, value) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -81,7 +81,7 @@ export default {
         obj[key] = value;
     },
     
-    ESSGameClubStyleChangeInt(id, key, value) {
+    M233GameClubStyleChangeInt(id, key, value) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -89,7 +89,7 @@ export default {
         obj.style[key] = value;
     },
     
-    ESSGameClubStyleChangeStr(id, key, value) {
+    M233GameClubStyleChangeStr(id, key, value) {
         const obj = getObject(id);
         if (!obj) {
             return;

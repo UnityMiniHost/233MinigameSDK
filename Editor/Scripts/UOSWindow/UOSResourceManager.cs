@@ -1,8 +1,8 @@
 #if TUANJIE_2022_3_OR_NEWER
 
-using ersansan.UosCdn;
+using m233.UosCdn;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     internal struct SimpleBadge
     {

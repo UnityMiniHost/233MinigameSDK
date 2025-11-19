@@ -2,7 +2,7 @@
 using System.Text;
 using UnityEngine.Networking;
 
-namespace ersansan.editor
+namespace m233.editor
 {
     public static class WebRequestUtils
     {

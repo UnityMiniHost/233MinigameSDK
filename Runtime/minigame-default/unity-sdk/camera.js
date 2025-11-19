@@ -3,7 +3,7 @@ import { formatJsonStr, cacheArrayBuffer, getListObject } from './utils';
 const cameraList = {};
 const getObject = getListObject(cameraList, 'camera');
 export default {
-    ESSCameraCreateCamera(conf, callbackId) {
+    M233CameraCreateCamera(conf, callbackId) {
         const obj = tj.createCamera({
             ...formatJsonStr(conf),
             success(res) {
@@ -30,28 +30,28 @@ export default {
         });
         cameraList[callbackId] = obj;
     },
-    ESSCameraCloseFrameChange(id) {
+    M233CameraCloseFrameChange(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.closeFrameChange();
     },
-    ESSCameraDestroy(id) {
+    M233CameraDestroy(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.destroy();
     },
-    ESSCameraListenFrameChange(id) {
+    M233CameraListenFrameChange(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
         }
         obj.listenFrameChange();
     },
-    ESSCameraOnAuthCancel(id) {
+    M233CameraOnAuthCancel(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -65,7 +65,7 @@ export default {
         };
         obj.onAuthCancel(callback);
     },
-    ESSCameraOnCameraFrame(id) {
+    M233CameraOnCameraFrame(id) {
         const obj = getObject(id);
         if (!obj) {
             return;
@@ -83,7 +83,7 @@ export default {
         };
         obj.onCameraFrame(callback);
     },
-    ESSCameraOnStop(id) {
+    M233CameraOnStop(id) {
         const obj = getObject(id);
         if (!obj) {
             return;

@@ -24,53 +24,53 @@ const OnTouchMove = (res) => {
 const OnTouchStart = (res) => {
     handleTouchEvent(res, tjOnTouchStartCallback);
 };
-function ESS_OnTouchCancel() {
+function M233_OnTouchCancel() {
     tj.onTouchCancel(OnTouchCancel);
 }
-function ESS_OffTouchCancel() {
+function M233_OffTouchCancel() {
     tj.offTouchCancel(OnTouchCancel);
 }
-function ESS_OnTouchEnd() {
+function M233_OnTouchEnd() {
     tj.onTouchEnd(OnTouchEnd);
 }
-function ESS_OffTouchEnd() {
+function M233_OffTouchEnd() {
     tj.offTouchEnd(OnTouchEnd);
 }
-function ESS_OnTouchMove() {
+function M233_OnTouchMove() {
     tj.onTouchMove(OnTouchMove);
 }
-function ESS_OffTouchMove() {
+function M233_OffTouchMove() {
     tj.offTouchMove(OnTouchMove);
 }
-function ESS_OnTouchStart() {
+function M233_OnTouchStart() {
     tj.onTouchStart(OnTouchStart);
 }
-function ESS_OffTouchStart() {
+function M233_OffTouchStart() {
     tj.offTouchStart(OnTouchStart);
 }
-function ESS_RegisterOnTouchCancelCallback(callback) {
+function M233_RegisterOnTouchCancelCallback(callback) {
     tjOnTouchCancelCallback = callback;
 }
-function ESS_RegisterOnTouchEndCallback(callback) {
+function M233_RegisterOnTouchEndCallback(callback) {
     tjOnTouchEndCallback = callback;
 }
-function ESS_RegisterOnTouchMoveCallback(callback) {
+function M233_RegisterOnTouchMoveCallback(callback) {
     tjOnTouchMoveCallback = callback;
 }
-function ESS_RegisterOnTouchStartCallback(callback) {
+function M233_RegisterOnTouchStartCallback(callback) {
     tjOnTouchStartCallback = callback;
 }
 export default {
-    ESS_OnTouchCancel,
-    ESS_OffTouchCancel,
-    ESS_OnTouchEnd,
-    ESS_OffTouchEnd,
-    ESS_OnTouchMove,
-    ESS_OffTouchMove,
-    ESS_OnTouchStart,
-    ESS_OffTouchStart,
-    ESS_RegisterOnTouchCancelCallback,
-    ESS_RegisterOnTouchEndCallback,
-    ESS_RegisterOnTouchMoveCallback,
-    ESS_RegisterOnTouchStartCallback,
+    M233_OnTouchCancel,
+    M233_OffTouchCancel,
+    M233_OnTouchEnd,
+    M233_OffTouchEnd,
+    M233_OnTouchMove,
+    M233_OffTouchMove,
+    M233_OnTouchStart,
+    M233_OffTouchStart,
+    M233_RegisterOnTouchCancelCallback,
+    M233_RegisterOnTouchEndCallback,
+    M233_RegisterOnTouchMoveCallback,
+    M233_RegisterOnTouchStartCallback,
 };
