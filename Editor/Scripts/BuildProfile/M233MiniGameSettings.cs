@@ -30,7 +30,7 @@ namespace m233.editor
             scriptObject.CompileOptions = this.CompileOptions;
             scriptObject.PlayerPrefsKeys = new List<string>(this.PlayerPrefsKeys);
             scriptObject.FontOptions = this.FontOptions;
-            scriptObject.AutoUploadOnBuild = this.AutoUploadOnBuild;
+            // scriptObject.AutoUploadOnBuild = this.AutoUploadOnBuild;
 
             return scriptObject;
         }

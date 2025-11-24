@@ -22,7 +22,7 @@ namespace m233.editor
     {
         public override string GetSubplatformName()
         {
-            return "Ersansan:233小游戏";
+            return "MetaApp233:233小游戏";
         }
 
         public override MiniGameSettings GetSubplatformSettings()
@@ -32,7 +32,7 @@ namespace m233.editor
         
         public override string GetSubplatformLink()
         {
-            return "https://ersansantuanjie.cn/help/docs/welcome";
+            return "https://doc.233leyuan.com/";
         }
 
         public override string GetSubplatformTooltip()

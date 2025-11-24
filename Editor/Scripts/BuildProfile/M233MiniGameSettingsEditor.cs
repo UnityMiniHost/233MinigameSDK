@@ -107,7 +107,7 @@ namespace m233.editor
                 this.formInput("buildDescription", "描述");
                 this.formInput("memorySize", "预分配堆大小", "单位MB，预分配内存值，超休闲游戏256/中轻度496/重度游戏768，需预估游戏最大UnityHeap值以防止内存自动扩容带来的峰值尖刺。");
                 this.formCheckbox("iOSPerformancePlus", "IOSHighPerformance+", "是否在iOS平台使用 Tuanjie 233小游戏的高性能+渲染方案，有助于提升渲染兼容性、降低WebContent进程内存。");
-                this.formCheckbox("AutoUploadOnBuild", "自动上传至宿主平台", "请先到https://ersansantuanjie.cn网站下载Connect APP并扫码体验小游戏。查看用户手册。");
+                // this.formCheckbox("AutoUploadOnBuild", "自动上传至宿主平台", "请先到https://ersansantuanjie.cn网站下载Connect APP并扫码体验小游戏。查看用户手册。");
                 EditorGUILayout.EndVertical();
             }
             
@@ -236,7 +236,7 @@ namespace m233.editor
             this.setData("enableRenderAnalysis", CompileOptions.FindPropertyRelative("enableRenderAnalysis").boolValue);
             this.setData("brotliMT", CompileOptions.FindPropertyRelative("brotliMT").boolValue);
             
-            this.setData("AutoUploadOnBuild", miniGameProperty.FindPropertyRelative("AutoUploadOnBuild").boolValue);
+            // this.setData("AutoUploadOnBuild", miniGameProperty.FindPropertyRelative("AutoUploadOnBuild").boolValue);
             this.setData("buildVersion", ProjectConf.FindPropertyRelative("buildVersion").stringValue);
             this.setData("buildDescription", ProjectConf.FindPropertyRelative("buildDescription").stringValue);
         }
@@ -296,7 +296,7 @@ namespace m233.editor
             CompileOptions.FindPropertyRelative("enableRenderAnalysis").boolValue = this.getDataCheckbox("enableRenderAnalysis");
             CompileOptions.FindPropertyRelative("brotliMT").boolValue = this.getDataCheckbox("brotliMT");
 
-            miniGameProperty.FindPropertyRelative("AutoUploadOnBuild").boolValue = this.getDataCheckbox("AutoUploadOnBuild");
+            // miniGameProperty.FindPropertyRelative("AutoUploadOnBuild").boolValue = this.getDataCheckbox("AutoUploadOnBuild");
             ProjectConf.FindPropertyRelative("buildVersion").stringValue = this.getDataInput("buildVersion");
             ProjectConf.FindPropertyRelative("buildDescription").stringValue = this.getDataInput("buildDescription");
             serializedObject.ApplyModifiedProperties();
