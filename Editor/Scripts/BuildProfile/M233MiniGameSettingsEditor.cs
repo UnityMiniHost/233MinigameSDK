@@ -83,8 +83,6 @@ namespace m233.editor
                     this.setData("dst", dst);
                     GUILayout.EndHorizontal();
                 }
-
-                GuiUtil.DrawDescription();
                 
                 GUILayout.BeginHorizontal();
                 string targetBg = "bgImageSrc";
