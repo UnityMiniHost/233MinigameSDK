@@ -428,7 +428,7 @@ export default {
             resArray = res;
         }
         else {
-            resArray = [res];
+            resArray = [{path:path, stats: res}];
         }
         return JSON.stringify(resArray);
     },
