@@ -414,7 +414,7 @@ namespace m233.editor
             loadingIcon = AssetDatabase.LoadAssetAtPath<Texture>(this.getDataInput("bgImageSrc"));
             scrollRoot = EditorGUILayout.BeginScrollView(scrollRoot);
 
-            foldBaseInfo = EditorGUILayout.Foldout(foldBaseInfo, "233小游戏");
+            foldBaseInfo = EditorGUILayout.Foldout(foldBaseInfo, "233乐园");
             if (foldBaseInfo)
             {
                 EditorGUILayout.BeginVertical("frameBox", GUILayout.ExpandWidth(true));
@@ -496,7 +496,7 @@ namespace m233.editor
                 this.formInput("buildVersion", "*版本");
                 this.formInput("buildDescription", "描述");
                 this.formInput("memorySize", "预分配堆大小", "单位MB，预分配内存值，超休闲游戏256/中轻度496/重度游戏768，需预估游戏最大UnityHeap值以防止内存自动扩容带来的峰值尖刺。");
-                this.formCheckbox("iOSPerformancePlus", "IOSHighPerformance+", "是否在iOS平台使用 Tuanjie 233小游戏的高性能+渲染方案，有助于提升渲染兼容性、降低WebContent进程内存。");
+                this.formCheckbox("iOSPerformancePlus", "IOSHighPerformance+", "是否在iOS平台使用 Tuanjie 233乐园的高性能+渲染方案，有助于提升渲染兼容性、降低WebContent进程内存。");
                 // this.formCheckbox("AutoUploadOnBuild", "自动上传至宿主平台", "查看用户手册。");
                 EditorGUILayout.EndVertical();
             }
@@ -552,12 +552,12 @@ namespace m233.editor
 
     public class GuiUtil
     {
-        public static string m_AppIdDocLink = "https://ersansantuanjie.cn/help/docs/quickstart/create-game";
+        public static string m_AppIdDocLink = "https://doc.233leyuan.com/";
         private static Texture2D questionMarkIcon;
 
         public static void DrawGameIDField()
         {
-            if (GUILayout.Button(new GUIContent("Game ID", "请登录https://ersansantuanjie.cn控制台查看您的Game ID。点击查看用户手册"), EditorStyles.label,
+            if (GUILayout.Button(new GUIContent("Game ID", "请登录https://minihost.tuanjie.cn控制台查看您的Game ID。点击查看用户手册"), EditorStyles.label,
                     GUILayout.Width(140)))
             {
                 Application.OpenURL(m_AppIdDocLink);

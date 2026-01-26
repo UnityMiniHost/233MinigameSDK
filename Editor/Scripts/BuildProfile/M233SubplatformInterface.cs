@@ -22,7 +22,7 @@ namespace m233.editor
     {
         public override string GetSubplatformName()
         {
-            return "MetaApp233:233小游戏";
+            return "MetaApp233:233乐园";
         }
 
         public override MiniGameSettings GetSubplatformSettings()
@@ -37,7 +37,7 @@ namespace m233.editor
 
         public override string GetSubplatformTooltip()
         {
-            return "点击查看更多关于233小游戏";
+            return "点击查看更多关于233乐园";
         }
         
         private static bool MiniGameHostBuildPreprocess(BuildProfile buildProfile)
