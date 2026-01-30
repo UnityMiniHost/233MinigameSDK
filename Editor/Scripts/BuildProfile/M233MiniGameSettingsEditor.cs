@@ -132,7 +132,6 @@ namespace m233.editor
                 GUILayout.EndHorizontal();
 
                 this.formCheckbox("deleteStreamingAssets", "Clear Streaming Assets");
-                this.formCheckbox("showMonitorSuggestModal", "显示优化建议弹窗");
                 EditorGUILayout.EndVertical();
             }
 

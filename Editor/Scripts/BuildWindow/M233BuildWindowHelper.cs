@@ -522,7 +522,6 @@ namespace m233.editor
                 GuiUtil.DrawWebGl2();
                 this.formCheckbox("deleteStreamingAssets", "Clear Streaming Assets");
                 this.formCheckbox("cleanBuild", "Clean WebGL Build");
-                this.formCheckbox("showMonitorSuggestModal", "显示优化建议弹窗");
                 EditorGUILayout.EndVertical();
             }
 
