@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
  - Renamed `233小游戏` as `233乐园`
  - Updated the default coverview background image for games
  - Removed useless `showMonitorSuggestModal` option
+ - Fix `UnityWebRequest.ResponseHeader` on specific Unity Editor version
 
 ## [1.0.0] - 2025-11-14
 ### Added
