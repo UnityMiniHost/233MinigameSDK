@@ -1,11 +1,11 @@
 {
   "name": "cn.tuanjie.m233",
   "displayName": "233 Mini Host Tool",
-  "description":  "233小游戏宿主插件使得开发者可以上传自己构建好的游戏",
+  "description":  "233乐园宿主插件使得开发者可以上传自己构建好的游戏",
   "author": { 
     "name": "You San Di Technology (Shanghai) Co., LTd." 
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "2019.4",
   "category": "minigame",
   "keywords": [

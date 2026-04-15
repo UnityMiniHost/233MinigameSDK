@@ -95,12 +95,12 @@ namespace m233.editor
         private const Int64 SESSION_EXPIRE_IN_MS = 3 * 60 * 1000;
         private const int RECORD_CLEAN_IN_HOURS = 24 * 7;
 
-        // [MenuItem("233小游戏/上传历史", false, 20)]
+        // [MenuItem("233乐园/上传历史", false, 20)]
         static void ShowWindow()
         {
             // davidray: todo
             // PackageUpdateManager.CheckUpdate();
-            // var win = GetWindow(typeof(UploadWindow), false, "233小游戏上传记录");
+            // var win = GetWindow(typeof(UploadWindow), false, "233乐园上传记录");
             // win.minSize = new Vector2(700, 500);
             // win.position = new Rect(100, 100, 600, 500);
             // win.Show();
@@ -110,7 +110,7 @@ namespace m233.editor
         {
             bool hasInstance = HasOpenInstances<UploadWindow>();
             
-            var win = (UploadWindow)GetWindow(typeof(UploadWindow), false, "233小游戏上传记录");
+            var win = (UploadWindow)GetWindow(typeof(UploadWindow), false, "233乐园上传记录");
             if (!hasInstance)
             {
                 win.minSize = new Vector2(700, 500);
