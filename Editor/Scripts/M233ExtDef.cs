@@ -110,6 +110,12 @@ namespace m233.editor
 #else
             M233ExtEnvDef.SETDEF("TUANJIE_1_6_OR_NEWER", false);
 #endif
+
+#if TUANJIE_EMSCRIPTEN_3_1_39
+            M233ExtEnvDef.SETDEF("TUANJIE_EMSCRIPTEN_3_1_39", true);
+#else
+            M233ExtEnvDef.SETDEF("TUANJIE_EMSCRIPTEN_3_1_39", false);
+#endif
             RegisterController();
         }
         
