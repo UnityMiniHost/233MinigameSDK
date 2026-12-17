@@ -146,6 +146,12 @@ namespace m233.editor
             M233MiniGameSettings settings = profile.miniGameSettings as M233MiniGameSettings;
             if (settings is not null)
             {
+                if (settings.ProjectConf.assetLoadType == 0 && string.IsNullOrWhiteSpace(settings.ProjectConf.CDN))
+                {
+                    Debug.LogError("首包资源选择 CDN 加载时，CDN 地址不能为空。请填写 CDN 地址，或将首包资源加载方式切换为“小游戏包内”。");
+                    return BuildMiniGameError.PlayerBuildFailed;
+                }
+
                 var selection = Selection.objects;
                 M233EditorScriptObject config = settings.ToM233EditorScriptObject();
                 
