@@ -6,6 +6,12 @@ All notable changes to this package will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+### Fixed
+- Fix MetaApp233 Build Profile builds with project-relative output paths while preserving portable paths in profile assets (TJMG-10007).
+- Report Build Profile export failures as build failures instead of success.
+
 ## [1.0.13] - 2025-10-13
 ### Fixed
 - Fix UOS Window when using `Addressable`
