@@ -25,7 +25,8 @@ namespace m233.editor
         {
             var scriptObject = ScriptableObject.CreateInstance<M233EditorScriptObject>();
     
-            scriptObject.ProjectConf = this.ProjectConf;
+            // Export uses a resolved build path without changing the serialized profile settings.
+            scriptObject.ProjectConf = JsonUtility.FromJson<M233ProjectConf>(JsonUtility.ToJson(this.ProjectConf));
             scriptObject.SDKOptions = this.SDKOptions;
             scriptObject.CompileOptions = this.CompileOptions;
             scriptObject.PlayerPrefsKeys = new List<string>(this.PlayerPrefsKeys);
