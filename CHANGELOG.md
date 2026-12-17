@@ -6,6 +6,11 @@ All notable changes to this package will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+### Fixed
+- Add a CDN address tooltip explaining manual resource deployment, and require a CDN address only when the first data package is loaded from CDN.
+
 ## [1.0.13] - 2025-10-13
 ### Fixed
 - Fix UOS Window when using `Addressable`
