@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
  - Updated the default coverview background image for games
  - Removed useless `showMonitorSuggestModal` option
  - Fix `UnityWebRequest.ResponseHeader` on specific Unity Editor version
+### Fixed
+- Add a CDN address tooltip explaining manual resource deployment, and require a CDN address only when the first data package is loaded from CDN.
+- Fix MetaApp233 Build Profile builds with project-relative output paths while preserving portable paths in profile assets (TJMG-10007).
+- Report Build Profile export failures as build failures instead of success.
 
 ## [1.0.0] - 2025-11-14
 ### Added
