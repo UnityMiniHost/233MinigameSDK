@@ -40,7 +40,7 @@ namespace m233.editor
             {
                 if (package.name != PackageName) continue;
                 EditorUtility.DisplayDialog("提示",
-                    "233小游戏 \"cn.tuanjie.ersansan.host\" 已经更新为 \"cn.tuanjie.ersansan\"，旧版本包和配置文件将会自动移除。",
+                    "233乐园 \"cn.tuanjie.ersansan.host\" 已经更新为 \"cn.tuanjie.m233\"，旧版本包和配置文件将会自动移除。",
                     "好的");
 
                 Client.Remove(package.name);

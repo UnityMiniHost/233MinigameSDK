@@ -55,7 +55,7 @@ namespace m233.editor
 		}
 
 		// davidray: todo
-		// [MenuItem("233小游戏/检查更新", false, 1000)]
+		// [MenuItem("233乐园/检查更新", false, 1000)]
 		// public static void ShowWindow()
 		// {
 		// 	CheckUpdate(true);
@@ -125,7 +125,7 @@ namespace m233.editor
 
 			// 	if (result > 0)
 			// 	{
-			// 		if (EditorUtility.DisplayDialog("233小游戏插件更新提示", $@"有新版本可用：{latestVersion} （当前版本：{currentVersion}），是否更新插件？", "是[推荐]", "否"))
+			// 		if (EditorUtility.DisplayDialog("233乐园插件更新提示", $@"有新版本可用：{latestVersion} （当前版本：{currentVersion}），是否更新插件？", "是[推荐]", "否"))
 			// 		{
 			// 			addRequest = Client.Add($"{packageName}@{latestVersion}");
 			// 			EditorApplication.update += UpdateProgress;
@@ -133,7 +133,7 @@ namespace m233.editor
 			// 	}
 			// 	else if(isWindow)
 			// 	{
-			// 		EditorUtility.DisplayDialog("233小游戏插件更新提示", $"版本一致，无需更新。", "好的");
+			// 		EditorUtility.DisplayDialog("233乐园插件更新提示", $"版本一致，无需更新。", "好的");
 			// 	}
 			// }
 			// else

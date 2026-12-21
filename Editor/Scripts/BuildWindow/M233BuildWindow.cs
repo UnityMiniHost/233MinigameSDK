@@ -6,11 +6,11 @@ namespace m233.editor
 {
     public class M233BuildWindow : EditorWindow
     {
-        [MenuItem("233小游戏/构建", false, 10)]
+        [MenuItem("233乐园/构建", false, 10)]
         static void ShowWindow()
         {
             PackageUpdateManager.CheckUpdate();
-            var win = GetWindow(typeof(M233BuildWindow), false, "构建233小游戏");
+            var win = GetWindow(typeof(M233BuildWindow), false, "构建233乐园");
             win.minSize = new Vector2(750, 400);
             win.position = new Rect(100, 100, 750, 400);
             win.Show();
