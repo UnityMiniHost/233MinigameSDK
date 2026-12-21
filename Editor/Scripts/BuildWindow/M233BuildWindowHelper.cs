@@ -39,9 +39,6 @@ namespace m233.editor
         private Dictionary<string, string> formInputData = new Dictionary<string, string>();
         private Dictionary<string, int> formIntPopupData = new Dictionary<string, int>();
         private Dictionary<string, bool> formCheckboxData = new Dictionary<string, bool>();
-//#if TUANJIE_2022_3_OR_NEWER
-//        private bool m_UpdateCDN = false;
-//#endif
         protected virtual M233EditorScriptObject config => UnityUtil.GetEditorConf("minihost", "Assets/M233-WASM-SDK-V2/Editor/MiniGameConfig.asset");
 
         private Vector2 scrollRoot;
@@ -66,6 +63,7 @@ namespace m233.editor
         {
             this.setData("projectName", PlayerSettings.productName);
             this.setData("appid",  config.ProjectConf.Appid);
+            this.setData("cdn", config.ProjectConf.CDN);
 
             this.setData("assetLoadType", config.ProjectConf.assetLoadType);
             this.setData("compressDataPackage", config.ProjectConf.compressDataPackage);
@@ -234,27 +232,6 @@ namespace m233.editor
                 formIntPopupData.Add(target, value);
             }
         }
-
-#if TUANJIE_2022_3_OR_NEWER
-        public void formCDNInput(string target, string label)
-        {
-            if (!formInputData.ContainsKey(target))
-            {
-                formInputData[target] = "";
-            }
-
-            GUILayout.BeginHorizontal();
-            EditorGUILayout.LabelField(string.Empty, GUILayout.Width(10));
-            GUILayout.Label(label, GUILayout.Width(140));
-            formInputData[target] = GUILayout.TextField(formInputData[target], GUILayout.MaxWidth(EditorGUIUtility.currentViewWidth - 305));
-            // davidray: todo
-            // if (GUILayout.Button(new GUIContent("同步自UOS CDN"), GUILayout.Width(110)))
-            // {
-            //     m_UpdateCDN = true;
-            // }
-            GUILayout.EndHorizontal();
-        }
-#endif
 
         public void formInput(string target, string label, string help = null)
         {
@@ -488,11 +465,7 @@ namespace m233.editor
                 this.formCheckbox("compressDataPackage", "压缩首包资源(?)", "将首包资源Brotli压缩, 降低资源大小. 注意: 首次启动耗时可能会增加200ms, 仅推荐使用小游戏分包加载时节省包体大小使用");
                 this.formIntPopup("orientation", "游戏方向", new[] { "纵向", "横向" }, new[] { 0, 1 });
                 
-#if TUANJIE_2022_3_OR_NEWER
-                this.formCDNInput("cdn", "CDN地址");
-#else
-                this.formInput("cdn", "CDN地址");
-#endif
+                this.formInput("cdn", "CDN地址(?)", "此地址用于游戏运行时下载资源，构建不会自动上传资源。首包资源选择 CDN 加载时，请填写此地址，并手动上传构建生成的首包及相关资源，保持目录结构一致；选择“小游戏包内”时，首包随游戏包交付，CDN 地址可以留空。");
                 this.formInput("buildVersion", "*版本");
                 this.formInput("buildDescription", "描述");
                 this.formInput("memorySize", "预分配堆大小", "单位MB，预分配内存值，超休闲游戏256/中轻度496/重度游戏768，需预估游戏最大UnityHeap值以防止内存自动扩容带来的峰值尖刺。");
