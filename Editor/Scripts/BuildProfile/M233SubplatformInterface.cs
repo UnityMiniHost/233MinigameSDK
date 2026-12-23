@@ -22,7 +22,7 @@ namespace m233.editor
     {
         public override string GetSubplatformName()
         {
-            return "MetaApp233:233小游戏";
+            return "MetaApp233:233乐园";
         }
 
         public override MiniGameSettings GetSubplatformSettings()
@@ -37,7 +37,7 @@ namespace m233.editor
 
         public override string GetSubplatformTooltip()
         {
-            return "点击查看更多关于233小游戏";
+            return "点击查看更多关于233乐园";
         }
         
         private static bool MiniGameHostBuildPreprocess(BuildProfile buildProfile)
@@ -144,11 +144,31 @@ namespace m233.editor
             }
             
             M233MiniGameSettings settings = profile.miniGameSettings as M233MiniGameSettings;
-            if (settings is not null)
+            if (settings is null)
             {
-                var selection = Selection.objects;
-                M233EditorScriptObject config = settings.ToM233EditorScriptObject();
-                
+                Debug.LogError("M233MiniGameSettings is null");
+                return BuildMiniGameError.PlayerBuildFailed;
+            }
+
+            if (settings.ProjectConf.assetLoadType == 0 && string.IsNullOrWhiteSpace(settings.ProjectConf.CDN))
+            {
+                Debug.LogError("首包资源选择 CDN 加载时，CDN 地址不能为空。请填写 CDN 地址，或将首包资源加载方式切换为“小游戏包内”。");
+                return BuildMiniGameError.PlayerBuildFailed;
+            }
+
+            var buildPath = profile.buildPath;
+            if (string.IsNullOrWhiteSpace(buildPath))
+            {
+                Debug.LogError("Build Path is empty!");
+                return BuildMiniGameError.PlayerBuildFailed;
+            }
+
+            var selection = Selection.objects;
+            M233EditorScriptObject config = settings.ToM233EditorScriptObject();
+            try
+            {
+                config.ProjectConf.DST = buildPath;
+
                 if (string.IsNullOrEmpty(config.ProjectConf.buildVersion) && string.IsNullOrEmpty(Application.version))
                 {
                     Debug.LogError("版本不能为空。请填写版本，或者在 Player Settings 中填写 Version.");
@@ -156,23 +176,27 @@ namespace m233.editor
                 }
                 
                 config.buildOptions = options;
-                if (M233ConvertCore.DoExport(config) == M233ConvertCore.M233ExportError.SUCCEED)
+                var exportResult = M233ConvertCore.DoExport(config);
+                if (exportResult != M233ConvertCore.M233ExportError.SUCCEED)
                 {
-                    var zipped = Path.Combine(settings.ProjectConf.DST, "game.zip");
-                    UnityUtil.ZipGame(zipped, Path.Combine(settings.ProjectConf.DST, "minigame"));
-                    // davidray: todo
-                    // if (settings.AutoUploadOnBuild)
-                    // {
-                    //     UploadWindow.ShowWindow(zipped);
-                    // }
+                    Debug.LogError($"DoExport failed with error: {exportResult}");
+                    return BuildMiniGameError.PlayerBuildFailed;
                 }
-                Selection.objects = selection;
+
+                var zipped = Path.Combine(config.ProjectConf.DST, "game.zip");
+                UnityUtil.ZipGame(zipped, Path.Combine(config.ProjectConf.DST, "minigame"));
+                // davidray: todo
+                // if (settings.AutoUploadOnBuild)
+                // {
+                //     UploadWindow.ShowWindow(zipped);
+                // }
+                return BuildMiniGameError.Succeeded;
             }
-            else
+            finally
             {
-                Debug.Log("M233MiniGameSettingsEditor is null");
+                Selection.objects = selection;
+                UnityEngine.Object.DestroyImmediate(config);
             }
-            return BuildMiniGameError.Succeeded;
         }
     }
 }

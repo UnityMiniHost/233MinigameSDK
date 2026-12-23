@@ -11,7 +11,7 @@ namespace m233.editor
         ASConfigUI m_ConfigUI;
 
         /*
-        [MenuItem("233小游戏/UOS CDN", false, 15)]
+        [MenuItem("233乐园/UOS CDN", false, 15)]
         static void CreateWindow()
         {
             var window = GetWindow<ASMainWindow>();

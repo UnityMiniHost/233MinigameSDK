@@ -6,11 +6,11 @@ namespace m233.editor
 {
     public class M233BuildWindow : EditorWindow
     {
-        [MenuItem("233小游戏/构建", false, 10)]
+        [MenuItem("233乐园/构建", false, 10)]
         static void ShowWindow()
         {
             PackageUpdateManager.CheckUpdate();
-            var win = GetWindow(typeof(M233BuildWindow), false, "构建233小游戏");
+            var win = GetWindow(typeof(M233BuildWindow), false, "构建233乐园");
             win.minSize = new Vector2(750, 400);
             win.position = new Rect(100, 100, 750, 400);
             win.Show();
@@ -39,6 +39,12 @@ namespace m233.editor
             {
                 var selection = Selection.objects;                
                 M233EditorScriptObject config = UnityUtil.GetEditorConf("minihost", "Assets/M233-WASM-SDK-V2/Editor/MiniGameConfig.asset");
+
+                if (config.ProjectConf.assetLoadType == 0 && string.IsNullOrWhiteSpace(config.ProjectConf.CDN))
+                {
+                    Debug.LogError("首包资源选择 CDN 加载时，CDN 地址不能为空。请填写 CDN 地址，或将首包资源加载方式切换为“小游戏包内”。");
+                    return;
+                }
                 
                 if (string.IsNullOrEmpty(config.ProjectConf.buildVersion) && string.IsNullOrEmpty(Application.version))
                 {

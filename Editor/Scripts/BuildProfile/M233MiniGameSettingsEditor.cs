@@ -15,8 +15,6 @@ namespace m233.editor
         protected bool foldInstantGame = false;
         protected Texture loadingIcon;
         
-        protected bool m_UpdateCDN = false;
-        
         private Dictionary<string, string> formInputData = new Dictionary<string, string>();
         private Dictionary<string, int> formIntPopupData = new Dictionary<string, int>();
         private Dictionary<string, bool> formCheckboxData = new Dictionary<string, bool>();
@@ -31,7 +29,7 @@ namespace m233.editor
             loadData(serializedObject, miniGameProperty);
             scrollRoot = EditorGUILayout.BeginScrollView(scrollRoot);
 
-            foldBaseInfo = EditorGUILayout.Foldout(foldBaseInfo, "233小游戏配置");
+            foldBaseInfo = EditorGUILayout.Foldout(foldBaseInfo, "233乐园配置");
             if (foldBaseInfo)
             {
                 EditorGUILayout.BeginVertical("frameBox", GUILayout.ExpandWidth(true));
@@ -100,11 +98,11 @@ namespace m233.editor
                 this.formIntPopup("assetLoadType", "首包资源加载方式", new[] { "CDN", "小游戏包内" }, new[] { 0, 1 });
                 this.formCheckbox("compressDataPackage", "压缩首包资源(?)", "将首包资源Brotli压缩, 降低资源大小. 注意: 首次启动耗时可能会增加200ms, 仅推荐使用小游戏分包加载时节省包体大小使用");
                 this.formIntPopup("orientation", "游戏方向", new[] { "纵向", "横向" }, new[] { 0, 1});
-                this.formCDNInput("cdn", "CDN地址");
+                this.formInput("cdn", "CDN地址(?)", "此地址用于游戏运行时下载资源，构建不会自动上传资源。首包资源选择 CDN 加载时，请填写此地址，并手动上传构建生成的首包及相关资源，保持目录结构一致；选择“小游戏包内”时，首包随游戏包交付，CDN 地址可以留空。");
                 this.formInput("buildVersion", "*版本");
                 this.formInput("buildDescription", "描述");
                 this.formInput("memorySize", "预分配堆大小", "单位MB，预分配内存值，超休闲游戏256/中轻度496/重度游戏768，需预估游戏最大UnityHeap值以防止内存自动扩容带来的峰值尖刺。");
-                this.formCheckbox("iOSPerformancePlus", "IOSHighPerformance+", "是否在iOS平台使用 Tuanjie 233小游戏的高性能+渲染方案，有助于提升渲染兼容性、降低WebContent进程内存。");
+                this.formCheckbox("iOSPerformancePlus", "IOSHighPerformance+", "是否在iOS平台使用 Tuanjie 233乐园的高性能+渲染方案，有助于提升渲染兼容性、降低WebContent进程内存。");
                 // this.formCheckbox("AutoUploadOnBuild", "自动上传至宿主平台", "查看用户手册。");
                 EditorGUILayout.EndVertical();
             }
@@ -132,7 +130,6 @@ namespace m233.editor
                 GUILayout.EndHorizontal();
 
                 this.formCheckbox("deleteStreamingAssets", "Clear Streaming Assets");
-                this.formCheckbox("showMonitorSuggestModal", "显示优化建议弹窗");
                 EditorGUILayout.EndVertical();
             }
 
@@ -170,21 +167,6 @@ namespace m233.editor
             serializedObject.UpdateIfRequiredOrScript();
 
             var ProjectConf = miniGameProperty.FindPropertyRelative("ProjectConf");
-            if (m_UpdateCDN && ProjectConf.FindPropertyRelative("CDN").stringValue != getCDNPath(miniGameProperty)) 
-            {
-                m_UpdateCDN = false;
-                ProjectConf.FindPropertyRelative("CDN").stringValue = getCDNPath(miniGameProperty);
-                if (!ProjectConf.FindPropertyRelative("bundlePathIdentifier").stringValue.Contains("AS;"))
-                {
-                    ProjectConf.FindPropertyRelative("bundlePathIdentifier").stringValue += "AS;";
-                }
-                if (!ProjectConf.FindPropertyRelative("bundlePathIdentifier").stringValue.Contains("CUS/CustomAB;"))
-                {
-                    ProjectConf.FindPropertyRelative("bundlePathIdentifier").stringValue += "CUS/CustomAB;";
-                }
-                ProjectConf.FindPropertyRelative("dataFileSubPrefix").stringValue = "CUS";
-            }
-
             this.setData("projectName", PlayerSettings.productName);
             this.setData("appid", ProjectConf.FindPropertyRelative("Appid").stringValue);
             this.setData("cdn", ProjectConf.FindPropertyRelative("CDN").stringValue);
@@ -300,16 +282,6 @@ namespace m233.editor
             serializedObject.ApplyModifiedProperties();
         }
 
-        private string getCDNPath(SerializedProperty miniGameProperty)
-        {
-            var ProjectConf = miniGameProperty.FindPropertyRelative("ProjectConf");
-            string uosBucketUuid = ProjectConf.FindPropertyRelative("uosBucketUuid").stringValue;
-            string uosBucket = ProjectConf.FindPropertyRelative("uosBucket").stringValue;
-            string uosBadge = ProjectConf.FindPropertyRelative("uosBadge").stringValue;
-
-            return UOSConfig.GenerateCDNPath(uosBucketUuid, uosBucket, uosBadge);
-        }
-
         public string getDataInput(string target)
         {
             if (this.formInputData.ContainsKey(target))
@@ -380,26 +352,6 @@ namespace m233.editor
             }
         }
 
-        public void formCDNInput(string target, string label)
-        {
-            if (!formInputData.ContainsKey(target))
-            {
-                formInputData[target] = "";
-            }
-
-            GUILayout.BeginHorizontal();
-            EditorGUILayout.LabelField(string.Empty, GUILayout.Width(10));
-            GUILayout.Label(label, GUILayout.Width(140));
-            formInputData[target] = GUILayout.TextField(formInputData[target], GUILayout.MaxWidth(EditorGUIUtility.currentViewWidth - 305));
-
-            // davidray: todo
-            // if (GUILayout.Button(new GUIContent("同步自UOS CDN"), GUILayout.Width(110)))
-            // {
-            //     m_UpdateCDN = true;
-            // }
-            GUILayout.EndHorizontal();
-        }
-        
         public void formInput(string target, string label, string help = null)
         {
             if (!formInputData.ContainsKey(target))
